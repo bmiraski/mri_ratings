@@ -1671,7 +1671,12 @@
    "loggedAt": "2026-11-27T18:33:05Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Iowa State"
+   "team": "Iowa State",
+   "actual": 5.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 1.5,
+   "clv": 0.0
   },
   {
    "game_id": 378732,
@@ -1683,7 +1688,12 @@
    "loggedAt": "2026-11-27T18:33:05Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Tennessee"
+   "team": "Tennessee",
+   "actual": 20.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 3.5,
+   "clv": 0.0
   },
   {
    "game_id": 378734,
@@ -1695,7 +1705,12 @@
    "loggedAt": "2026-11-27T18:33:05Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Alabama"
+   "team": "Alabama",
+   "actual": -6.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 1.0
   },
   {
    "game_id": 372952,
@@ -1707,7 +1722,12 @@
    "loggedAt": "2026-11-27T18:33:05Z",
    "strategy": "dog",
    "side": "home",
-   "team": "North Carolina"
+   "team": "North Carolina",
+   "actual": -13.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -3.5,
+   "clv": 0.0
   },
   {
    "game_id": 375381,
@@ -1719,7 +1739,60 @@
    "loggedAt": "2026-11-27T18:33:05Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Texas A&M"
+   "team": "Texas A&M",
+   "actual": 2.0,
+   "result": "win",
+   "units": 0.909,
+   "close": -1.5,
+   "clv": 0.0
+  },
+  {
+   "game_id": 375393,
+   "day": "2026-11-28",
+   "home": "Kansas City",
+   "away": "Southeast Missouri State",
+   "predicted": -4.3,
+   "taken": 1.5,
+   "loggedAt": "2026-11-28T17:15:19Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Southeast Missouri State"
+  },
+  {
+   "game_id": 372969,
+   "day": "2026-11-28",
+   "home": "Air Force",
+   "away": "Brown",
+   "predicted": -2.2,
+   "taken": 2.5,
+   "loggedAt": "2026-11-28T17:15:19Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Brown"
+  },
+  {
+   "game_id": 372962,
+   "day": "2026-11-28",
+   "home": "Gardner-Webb",
+   "away": "North Carolina Central",
+   "predicted": -3.3,
+   "taken": 2.5,
+   "loggedAt": "2026-11-28T17:15:19Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "North Carolina Central"
+  },
+  {
+   "game_id": 375420,
+   "day": "2026-11-28",
+   "home": "UNC Asheville",
+   "away": "Georgia Southern",
+   "predicted": 0.7,
+   "taken": -1.5,
+   "loggedAt": "2026-11-28T17:15:19Z",
+   "strategy": "dog",
+   "side": "home",
+   "team": "UNC Asheville"
   }
  ]
 }

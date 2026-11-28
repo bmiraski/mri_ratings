@@ -2,14 +2,44 @@
   "season": 2026,
   "current": {
     "partial": true,
-    "gamesPlayed": 3,
+    "gamesPlayed": 16,
     "missingPregame": 0,
-    "games": 3,
-    "upsets": null,
-    "expectedUpsets": 20.13,
-    "z": null,
-    "shocks": [],
-    "note": "not_enough_games"
+    "games": 16,
+    "upsets": 2,
+    "expectedUpsets": 4.431,
+    "z": -0.28723698316246105,
+    "shocks": [
+      {
+        "gameId": 401862838,
+        "winner": "Temple",
+        "loser": "Memphis",
+        "pregameWinProb": 0.11299999999999999,
+        "winnerScore": 35,
+        "loserScore": 31,
+        "homeScore": 31,
+        "awayScore": 35
+      },
+      {
+        "gameId": 401866471,
+        "winner": "Miami (OH)",
+        "loser": "Western Michigan",
+        "pregameWinProb": 0.263,
+        "winnerScore": 28,
+        "loserScore": 24,
+        "homeScore": 24,
+        "awayScore": 28
+      },
+      {
+        "gameId": 401866473,
+        "winner": "Toledo",
+        "loser": "Ohio",
+        "pregameWinProb": 0.558,
+        "winnerScore": 34,
+        "loserScore": 31,
+        "homeScore": 31,
+        "awayScore": 34
+      }
+    ]
   },
   "archive": {
     "calibration": {
