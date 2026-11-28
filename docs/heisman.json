@@ -14,14 +14,39 @@
   "players": [
     {
       "rank": 1,
+      "player": "Darian Mensah",
+      "team": "Miami (FL)",
+      "position": "QB",
+      "group": "QB",
+      "win": 0.5169,
+      "finalist": 0.952,
+      "change": 0.0249,
+      "rankChange": 0,
+      "line": {
+        "passYds": 3755,
+        "passTd": 34,
+        "rushYds": 164,
+        "rushTd": 2,
+        "recYds": 0,
+        "recTd": 0
+      },
+      "pace": 4200,
+      "teamRank": 6,
+      "teamRecord": "11\u20131",
+      "teamTop4": 0.529,
+      "winIfTop4": 0.6133156948704004,
+      "winIfNot": 0.4087534426445942
+    },
+    {
+      "rank": 2,
       "player": "Devon Dampier",
       "team": "Utah",
       "position": "QB",
       "group": "QB",
-      "win": 0.454,
-      "finalist": 0.9077,
-      "change": 0.2418,
-      "rankChange": 1,
+      "win": 0.3177,
+      "finalist": 0.8957,
+      "change": 0.1055,
+      "rankChange": 0,
       "line": {
         "passYds": 2928,
         "passTd": 29,
@@ -31,36 +56,11 @@
         "recTd": 0
       },
       "pace": 3890,
-      "teamRank": 9,
+      "teamRank": 10,
       "teamRecord": "12\u20130",
-      "teamTop4": 0.8,
-      "winIfTop4": 0.505345865321808,
-      "winIfNot": 0.2483278329161591
-    },
-    {
-      "rank": 2,
-      "player": "Darian Mensah",
-      "team": "Miami (FL)",
-      "position": "QB",
-      "group": "QB",
-      "win": 0.3148,
-      "finalist": 0.7909,
-      "change": -0.1772,
-      "rankChange": -1,
-      "line": {
-        "passYds": 3324,
-        "passTd": 29,
-        "rushYds": 168,
-        "rushTd": 2,
-        "recYds": 0,
-        "recTd": 0
-      },
-      "pace": 4030,
-      "teamRank": 6,
-      "teamRecord": "10\u20131",
-      "teamTop4": 0.477,
-      "winIfTop4": 0.39323919277735414,
-      "winIfNot": 0.243247482491051
+      "teamTop4": 0.799,
+      "winIfTop4": 0.36242549771588295,
+      "winIfNot": 0.14027919637012512
     },
     {
       "rank": 3,
@@ -68,24 +68,24 @@
       "team": "Ohio State",
       "position": "WR/TE",
       "group": "REC",
-      "win": 0.0328,
-      "finalist": 0.3886,
-      "change": -0.0137,
+      "win": 0.03,
+      "finalist": 0.4553,
+      "change": -0.0165,
       "rankChange": 0,
       "line": {
         "passYds": 0,
         "passTd": 0,
         "rushYds": 7,
         "rushTd": 0,
-        "recYds": 1482,
-        "recTd": 17
+        "recYds": 1572,
+        "recTd": 20
       },
-      "pace": 1600,
+      "pace": 1580,
       "teamRank": 5,
-      "teamRecord": "7\u20134",
+      "teamRecord": "8\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.03282530631202317
+      "winIfNot": 0.029989363601848187
     },
     {
       "rank": 4,
@@ -93,9 +93,9 @@
       "team": "Wake Forest",
       "position": "QB",
       "group": "QB",
-      "win": 0.0316,
-      "finalist": 0.1301,
-      "change": -0.0018,
+      "win": 0.0227,
+      "finalist": 0.1221,
+      "change": -0.0107,
       "rankChange": 2,
       "line": {
         "passYds": 2701,
@@ -108,9 +108,9 @@
       "pace": 3530,
       "teamRank": 14,
       "teamRecord": "10\u20131",
-      "teamTop4": 0.079,
-      "winIfTop4": 0.09364934059447548,
-      "winIfNot": 0.026307732402851038
+      "teamTop4": 0.066,
+      "winIfTop4": 0.07890262990434638,
+      "winIfNot": 0.018779637155985233
     },
     {
       "rank": 5,
@@ -118,9 +118,9 @@
       "team": "Oklahoma State",
       "position": "QB",
       "group": "QB",
-      "win": 0.0269,
-      "finalist": 0.1432,
-      "change": -0.0141,
+      "win": 0.0158,
+      "finalist": 0.1247,
+      "change": -0.0252,
       "rankChange": -1,
       "line": {
         "passYds": 3533,
@@ -131,47 +131,22 @@
         "recTd": 1
       },
       "pace": 3980,
-      "teamRank": 42,
+      "teamRank": 43,
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.026873463100952465
+      "winIfNot": 0.01584129697189461
     },
     {
       "rank": 6,
-      "player": "Malachi Toney",
-      "team": "Miami (FL)",
-      "position": "WR/TE",
-      "group": "REC",
-      "win": 0.0237,
-      "finalist": 0.1739,
-      "change": -0.0143,
-      "rankChange": -1,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 61,
-        "rushTd": 0,
-        "recYds": 1027,
-        "recTd": 13
-      },
-      "pace": 1250,
-      "teamRank": 6,
-      "teamRecord": "10\u20131",
-      "teamTop4": 0.477,
-      "winIfTop4": 0.03336161272464569,
-      "winIfNot": 0.014986275926279335
-    },
-    {
-      "rank": 7,
       "player": "Noah Fifita",
       "team": "Arizona",
       "position": "QB",
       "group": "QB",
-      "win": 0.0177,
-      "finalist": 0.1194,
-      "change": -0.0069,
-      "rankChange": 0,
+      "win": 0.0104,
+      "finalist": 0.092,
+      "change": -0.0142,
+      "rankChange": 1,
       "line": {
         "passYds": 3456,
         "passTd": 26,
@@ -185,16 +160,16 @@
       "teamRecord": "8\u20133",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.017674388860438837
+      "winIfNot": 0.010419743953506427
     },
     {
-      "rank": 8,
+      "rank": 7,
       "player": "Arch Manning",
       "team": "Texas",
       "position": "QB",
       "group": "QB",
-      "win": 0.0123,
-      "finalist": 0.1129,
+      "win": 0.0098,
+      "finalist": 0.1134,
       "change": null,
       "rankChange": null,
       "line": {
@@ -209,8 +184,33 @@
       "teamRank": 3,
       "teamRecord": "10\u20132",
       "teamTop4": 1.0,
-      "winIfTop4": 0.01233458340702511,
+      "winIfTop4": 0.009801626608278569,
       "winIfNot": null
+    },
+    {
+      "rank": 8,
+      "player": "Malachi Toney",
+      "team": "Miami (FL)",
+      "position": "WR/TE",
+      "group": "REC",
+      "win": 0.0093,
+      "finalist": 0.1176,
+      "change": -0.0287,
+      "rankChange": -3,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 61,
+        "rushTd": 0,
+        "recYds": 1027,
+        "recTd": 13
+      },
+      "pace": 1170,
+      "teamRank": 6,
+      "teamRecord": "11\u20131",
+      "teamTop4": 0.529,
+      "winIfTop4": 0.011548334107349673,
+      "winIfNot": 0.006719125044272198
     },
     {
       "rank": 9,
@@ -218,9 +218,9 @@
       "team": "Duke",
       "position": "RB",
       "group": "RB",
-      "win": 0.0109,
-      "finalist": 0.107,
-      "change": -0.0038,
+      "win": 0.0086,
+      "finalist": 0.1073,
+      "change": -0.0061,
       "rankChange": -1,
       "line": {
         "passYds": 44,
@@ -235,7 +235,7 @@
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.0108726479934352
+      "winIfNot": 0.008556058498772815
     },
     {
       "rank": 10,
@@ -243,9 +243,9 @@
       "team": "Wake Forest",
       "position": "WR/TE",
       "group": "REC",
-      "win": 0.0091,
-      "finalist": 0.067,
-      "change": -0.0039,
+      "win": 0.0081,
+      "finalist": 0.0707,
+      "change": -0.0049,
       "rankChange": -1,
       "line": {
         "passYds": 0,
@@ -258,9 +258,9 @@
       "pace": 1350,
       "teamRank": 14,
       "teamRecord": "10\u20131",
-      "teamTop4": 0.079,
-      "winIfTop4": 0.03935412912324804,
-      "winIfNot": 0.006556274870943334
+      "teamTop4": 0.066,
+      "winIfTop4": 0.03932988335626428,
+      "winIfNot": 0.005865269107259327
     },
     {
       "rank": 11,
@@ -268,9 +268,9 @@
       "team": "Texas State",
       "position": "QB",
       "group": "QB",
-      "win": 0.0089,
-      "finalist": 0.0344,
-      "change": -0.0021,
+      "win": 0.0066,
+      "finalist": 0.0304,
+      "change": -0.0044,
       "rankChange": 0,
       "line": {
         "passYds": 2624,
@@ -281,11 +281,11 @@
         "recTd": 0
       },
       "pace": 3720,
-      "teamRank": 41,
+      "teamRank": 42,
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.008949871113234227
+      "winIfNot": 0.0065622363088729445
     },
     {
       "rank": 12,
@@ -293,9 +293,9 @@
       "team": "Alabama",
       "position": "QB",
       "group": "QB",
-      "win": 0.0066,
-      "finalist": 0.0342,
-      "change": -0.0047,
+      "win": 0.0047,
+      "finalist": 0.0297,
+      "change": -0.0066,
       "rankChange": -2,
       "line": {
         "passYds": 2480,
@@ -308,70 +308,20 @@
       "pace": 3040,
       "teamRank": 4,
       "teamRecord": "9\u20132",
-      "teamTop4": 0.391,
-      "winIfTop4": 0.011205066995219387,
-      "winIfNot": 0.003567092914627653
+      "teamTop4": 0.297,
+      "winIfTop4": 0.009415563274462484,
+      "winIfNot": 0.0026542590517912696
     },
     {
       "rank": 13,
-      "player": "J'Koby Williams",
-      "team": "Texas Tech",
-      "position": "RB",
-      "group": "RB",
-      "win": 0.0052,
-      "finalist": 0.0261,
-      "change": 0.0016,
-      "rankChange": 6,
-      "line": {
-        "passYds": -6,
-        "passTd": 0,
-        "rushYds": 1207,
-        "rushTd": 9,
-        "recYds": 312,
-        "recTd": 1
-      },
-      "pace": 1620,
-      "teamRank": 15,
-      "teamRecord": "11\u20131",
-      "teamTop4": 0.092,
-      "winIfTop4": 0.021714725246706156,
-      "winIfNot": 0.0035262928241761244
-    },
-    {
-      "rank": 14,
-      "player": "Dylan Riley",
-      "team": "Boise State",
-      "position": "RB",
-      "group": "RB",
-      "win": 0.0045,
-      "finalist": 0.0268,
-      "change": -0.0012,
-      "rankChange": -1,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 1360,
-        "rushTd": 11,
-        "recYds": 317,
-        "recTd": 2
-      },
-      "pace": 1930,
-      "teamRank": 37,
-      "teamRecord": "9\u20132",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 0.00453218977575825
-    },
-    {
-      "rank": 15,
       "player": "Charlie Becker",
       "team": "Indiana",
       "position": "WR/TE",
       "group": "REC",
-      "win": 0.0042,
-      "finalist": 0.0266,
-      "change": -0.0023,
-      "rankChange": -3,
+      "win": 0.0039,
+      "finalist": 0.0304,
+      "change": -0.0026,
+      "rankChange": -1,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -385,20 +335,120 @@
       "teamRecord": "9\u20132",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.004231882723516263
+      "winIfNot": 0.0038947455978467394
+    },
+    {
+      "rank": 14,
+      "player": "J'Koby Williams",
+      "team": "Texas Tech",
+      "position": "RB",
+      "group": "RB",
+      "win": 0.0039,
+      "finalist": 0.0261,
+      "change": 0.0003,
+      "rankChange": 5,
+      "line": {
+        "passYds": -6,
+        "passTd": 0,
+        "rushYds": 1207,
+        "rushTd": 9,
+        "recYds": 312,
+        "recTd": 1
+      },
+      "pace": 1620,
+      "teamRank": 15,
+      "teamRecord": "11\u20131",
+      "teamTop4": 0.09,
+      "winIfTop4": 0.01566507124583815,
+      "winIfNot": 0.002719891057204993
+    },
+    {
+      "rank": 15,
+      "player": "Dylan Riley",
+      "team": "Boise State",
+      "position": "RB",
+      "group": "RB",
+      "win": 0.0035,
+      "finalist": 0.0268,
+      "change": -0.0022,
+      "rankChange": -2,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 1360,
+        "rushTd": 11,
+        "recYds": 317,
+        "recTd": 2
+      },
+      "pace": 1930,
+      "teamRank": 36,
+      "teamRecord": "9\u20132",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 0.0035235373762430955
     }
   ],
   "field": [
     {
       "rank": 16,
+      "player": "C.J. Carr",
+      "team": "Notre Dame",
+      "position": "QB",
+      "group": "QB",
+      "win": 0.003,
+      "finalist": 0.0231,
+      "change": -0.0009,
+      "rankChange": 2,
+      "line": {
+        "passYds": 2966,
+        "passTd": 27,
+        "rushYds": 100,
+        "rushTd": 4,
+        "recYds": -5,
+        "recTd": 0
+      },
+      "pace": 3060,
+      "teamRank": 2,
+      "teamRecord": "11\u20131",
+      "teamTop4": 0.165,
+      "winIfTop4": 0.0049396293675535745,
+      "winIfNot": 0.0025954675765718104
+    },
+    {
+      "rank": 17,
+      "player": "Braden Pegan",
+      "team": "Utah",
+      "position": "WR/TE",
+      "group": "REC",
+      "win": 0.0029,
+      "finalist": 0.0243,
+      "change": 0.0016,
+      "rankChange": 8,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 23,
+        "rushTd": 1,
+        "recYds": 852,
+        "recTd": 11
+      },
+      "pace": 940,
+      "teamRank": 10,
+      "teamRecord": "12\u20130",
+      "teamTop4": 0.799,
+      "winIfTop4": 0.0033892940186301844,
+      "winIfNot": 0.0008773430296213406
+    },
+    {
+      "rank": 18,
       "player": "DeSean Bishop",
       "team": "Tennessee",
       "position": "RB",
       "group": "RB",
-      "win": 0.0036,
-      "finalist": 0.0211,
-      "change": -0.0014,
-      "rankChange": -2,
+      "win": 0.0027,
+      "finalist": 0.0199,
+      "change": -0.0023,
+      "rankChange": -4,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -410,59 +460,9 @@
       "pace": 1420,
       "teamRank": 8,
       "teamRecord": "9\u20132",
-      "teamTop4": 0.059,
-      "winIfTop4": 0.014054017696828389,
-      "winIfNot": 0.002918269239657244
-    },
-    {
-      "rank": 17,
-      "player": "Sam Leavitt",
-      "team": "LSU",
-      "position": "QB",
-      "group": "QB",
-      "win": 0.0036,
-      "finalist": 0.0211,
-      "change": -0.0012,
-      "rankChange": -2,
-      "line": {
-        "passYds": 3017,
-        "passTd": 20,
-        "rushYds": 328,
-        "rushTd": 8,
-        "recYds": 0,
-        "recTd": 0
-      },
-      "pace": 3610,
-      "teamRank": 10,
-      "teamRecord": "6\u20135",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 0.0035709948320146426
-    },
-    {
-      "rank": 18,
-      "player": "Lincoln Kienholz",
-      "team": "Louisville",
-      "position": "QB",
-      "group": "QB",
-      "win": 0.0034,
-      "finalist": 0.0139,
-      "change": -0.0007,
-      "rankChange": -2,
-      "line": {
-        "passYds": 2739,
-        "passTd": 20,
-        "rushYds": 392,
-        "rushTd": 11,
-        "recYds": 0,
-        "recTd": 0
-      },
-      "pace": 3410,
-      "teamRank": 20,
-      "teamRecord": "8\u20133",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 0.003433426554372259
+      "teamTop4": 0.057,
+      "winIfTop4": 0.010449238878042312,
+      "winIfNot": 0.002264294070073212
     },
     {
       "rank": 19,
@@ -470,9 +470,9 @@
       "team": "Utah",
       "position": "RB",
       "group": "RB",
-      "win": 0.0033,
-      "finalist": 0.0247,
-      "change": -0.0007,
+      "win": 0.0024,
+      "finalist": 0.0196,
+      "change": -0.0016,
       "rankChange": -2,
       "line": {
         "passYds": 0,
@@ -483,72 +483,47 @@
         "recTd": 5
       },
       "pace": 1130,
-      "teamRank": 9,
+      "teamRank": 10,
       "teamRecord": "12\u20130",
-      "teamTop4": 0.8,
-      "winIfTop4": 0.003856810585259488,
-      "winIfNot": 0.0013065186330670807
+      "teamTop4": 0.799,
+      "winIfTop4": 0.002799955109927031,
+      "winIfNot": 0.0007186237277172521
     },
     {
       "rank": 20,
-      "player": "Braden Pegan",
-      "team": "Utah",
-      "position": "WR/TE",
-      "group": "REC",
-      "win": 0.0031,
-      "finalist": 0.023,
-      "change": 0.0018,
-      "rankChange": 5,
+      "player": "Sam Leavitt",
+      "team": "LSU",
+      "position": "QB",
+      "group": "QB",
+      "win": 0.0023,
+      "finalist": 0.0161,
+      "change": -0.0025,
+      "rankChange": -5,
       "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 23,
-        "rushTd": 1,
-        "recYds": 852,
-        "recTd": 11
+        "passYds": 3248,
+        "passTd": 21,
+        "rushYds": 369,
+        "rushTd": 8,
+        "recYds": 0,
+        "recTd": 0
       },
-      "pace": 940,
+      "pace": 3620,
       "teamRank": 9,
-      "teamRecord": "12\u20130",
-      "teamTop4": 0.8,
-      "winIfTop4": 0.003624972324739943,
-      "winIfNot": 0.0012220130303422856
+      "teamRecord": "7\u20135",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 0.002291411454554336
     },
     {
       "rank": 21,
-      "player": "C.J. Carr",
-      "team": "Notre Dame",
-      "position": "QB",
-      "group": "QB",
-      "win": 0.0031,
-      "finalist": 0.0178,
-      "change": -0.0008,
-      "rankChange": -3,
-      "line": {
-        "passYds": 2697,
-        "passTd": 24,
-        "rushYds": 87,
-        "rushTd": 3,
-        "recYds": -5,
-        "recTd": 0
-      },
-      "pace": 3000,
-      "teamRank": 2,
-      "teamRecord": "10\u20131",
-      "teamTop4": 0.101,
-      "winIfTop4": 0.005632986045735864,
-      "winIfNot": 0.0028564320300226865
-    },
-    {
-      "rank": 22,
       "player": "Trinidad Chambliss",
       "team": "Ole Miss",
       "position": "QB",
       "group": "QB",
-      "win": 0.0022,
-      "finalist": 0.0118,
-      "change": -0.0008,
-      "rankChange": -2,
+      "win": 0.0017,
+      "finalist": 0.0129,
+      "change": -0.0013,
+      "rankChange": -1,
       "line": {
         "passYds": 3090,
         "passTd": 26,
@@ -562,18 +537,18 @@
       "teamRecord": "8\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.002162454521823768
+      "winIfNot": 0.0017400211065225538
     },
     {
-      "rank": 23,
+      "rank": 22,
       "player": "Caleb Hawkins",
       "team": "Oklahoma State",
       "position": "RB",
       "group": "RB",
-      "win": 0.002,
-      "finalist": 0.0112,
-      "change": -0.0006,
-      "rankChange": -2,
+      "win": 0.0016,
+      "finalist": 0.0113,
+      "change": -0.001,
+      "rankChange": -1,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -583,11 +558,36 @@
         "recTd": 3
       },
       "pace": 1910,
-      "teamRank": 42,
+      "teamRank": 43,
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.002018372490855931
+      "winIfNot": 0.0016324853635239123
+    },
+    {
+      "rank": 23,
+      "player": "Lincoln Kienholz",
+      "team": "Louisville",
+      "position": "QB",
+      "group": "QB",
+      "win": 0.001,
+      "finalist": 0.0076,
+      "change": -0.0031,
+      "rankChange": -7,
+      "line": {
+        "passYds": 2889,
+        "passTd": 21,
+        "rushYds": 483,
+        "rushTd": 12,
+        "recYds": 0,
+        "recTd": 0
+      },
+      "pace": 3400,
+      "teamRank": 21,
+      "teamRecord": "8\u20134",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 0.0010223968542772282
     },
     {
       "rank": 24,
@@ -595,9 +595,9 @@
       "team": "SMU",
       "position": "QB",
       "group": "QB",
-      "win": 0.0013,
-      "finalist": 0.0072,
-      "change": -0.0004,
+      "win": 0.001,
+      "finalist": 0.0069,
+      "change": -0.0007,
       "rankChange": -2,
       "line": {
         "passYds": 3208,
@@ -612,43 +612,18 @@
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.0013218860090337661
+      "winIfNot": 0.0009531919709576171
     },
     {
       "rank": 25,
-      "player": "Wayne Knight",
-      "team": "UCLA",
-      "position": "RB",
-      "group": "RB",
-      "win": 0.0012,
-      "finalist": 0.0063,
-      "change": -0.0004,
-      "rankChange": -2,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 875,
-        "rushTd": 13,
-        "recYds": 195,
-        "recTd": 2
-      },
-      "pace": 1220,
-      "teamRank": 17,
-      "teamRecord": "10\u20131",
-      "teamTop4": 0.001,
-      "winIfTop4": null,
-      "winIfNot": 0.0012085784470432627
-    },
-    {
-      "rank": 26,
       "player": "Jayden Maiava",
       "team": "USC",
       "position": "QB",
       "group": "QB",
-      "win": 0.0011,
-      "finalist": 0.0065,
-      "change": -0.0003,
-      "rankChange": -2,
+      "win": 0.0009,
+      "finalist": 0.0055,
+      "change": -0.0005,
+      "rankChange": -1,
       "line": {
         "passYds": 3073,
         "passTd": 23,
@@ -658,22 +633,72 @@
         "recTd": 0
       },
       "pace": 3250,
-      "teamRank": 18,
+      "teamRank": 17,
       "teamRecord": "8\u20133",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.00113076841819084
+      "winIfNot": 0.0008583901175521073
+    },
+    {
+      "rank": 26,
+      "player": "Wayne Knight",
+      "team": "UCLA",
+      "position": "RB",
+      "group": "RB",
+      "win": 0.0008,
+      "finalist": 0.0057,
+      "change": -0.0008,
+      "rankChange": -3,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 875,
+        "rushTd": 13,
+        "recYds": 195,
+        "recTd": 2
+      },
+      "pace": 1220,
+      "teamRank": 18,
+      "teamRecord": "10\u20131",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 0.0008380876518690179
     },
     {
       "rank": 27,
+      "player": "Nolan James Jr.",
+      "team": "Notre Dame",
+      "position": "RB",
+      "group": "RB",
+      "win": 0.0007,
+      "finalist": 0.0045,
+      "change": -0.0003,
+      "rankChange": 1,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 787,
+        "rushTd": 12,
+        "recYds": 192,
+        "recTd": 4
+      },
+      "pace": 980,
+      "teamRank": 2,
+      "teamRecord": "11\u20131",
+      "teamTop4": 0.165,
+      "winIfTop4": 0.001108940064845134,
+      "winIfNot": 0.0005841875662442631
+    },
+    {
+      "rank": 28,
       "player": "Bear Bachmeier",
       "team": "BYU",
       "position": "QB",
       "group": "QB",
-      "win": 0.0008,
-      "finalist": 0.0046,
-      "change": -0.0004,
-      "rankChange": -1,
+      "win": 0.0006,
+      "finalist": 0.004,
+      "change": -0.0006,
+      "rankChange": -2,
       "line": {
         "passYds": 2299,
         "passTd": 14,
@@ -687,43 +712,43 @@
       "teamRecord": "9\u20132",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.0008027023855489293
-    },
-    {
-      "rank": 28,
-      "player": "Nolan James Jr.",
-      "team": "Notre Dame",
-      "position": "RB",
-      "group": "RB",
-      "win": 0.0007,
-      "finalist": 0.0044,
-      "change": -0.0003,
-      "rankChange": 0,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 742,
-        "rushTd": 11,
-        "recYds": 170,
-        "recTd": 3
-      },
-      "pace": 990,
-      "teamRank": 2,
-      "teamRecord": "10\u20131",
-      "teamTop4": 0.101,
-      "winIfTop4": 0.0013403497358020022,
-      "winIfNot": 0.0006794880143168457
+      "winIfNot": 0.0006072150594519382
     },
     {
       "rank": 29,
+      "player": "Collin Dixon",
+      "team": "Illinois",
+      "position": "WR/TE",
+      "group": "REC",
+      "win": 0.0005,
+      "finalist": 0.0032,
+      "change": -0.0002,
+      "rankChange": 1,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 15,
+        "rushTd": 0,
+        "recYds": 1170,
+        "recTd": 14
+      },
+      "pace": 1180,
+      "teamRank": 40,
+      "teamRecord": "6\u20136",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 0.00048209475910128034
+    },
+    {
+      "rank": 30,
       "player": "Conner Weigman",
       "team": "Houston",
       "position": "QB",
       "group": "QB",
-      "win": 0.0006,
-      "finalist": 0.0029,
-      "change": -0.0001,
-      "rankChange": 2,
+      "win": 0.0005,
+      "finalist": 0.0032,
+      "change": -0.0002,
+      "rankChange": 1,
       "line": {
         "passYds": 2551,
         "passTd": 25,
@@ -737,43 +762,68 @@
       "teamRecord": "8\u20133",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.0005875019696421675
-    },
-    {
-      "rank": 30,
-      "player": "Collin Dixon",
-      "team": "Illinois",
-      "position": "WR/TE",
-      "group": "REC",
-      "win": 0.0006,
-      "finalist": 0.003,
-      "change": -0.0001,
-      "rankChange": 0,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 15,
-        "rushTd": 0,
-        "recYds": 1083,
-        "recTd": 13
-      },
-      "pace": 1180,
-      "teamRank": 39,
-      "teamRecord": "6\u20135",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 0.0005704724266621664
+      "winIfNot": 0.00045582395040622063
     },
     {
       "rank": 31,
+      "player": "Mark Fletcher Jr.",
+      "team": "Miami (FL)",
+      "position": "RB",
+      "group": "RB",
+      "win": 0.0005,
+      "finalist": 0.0035,
+      "change": -0.0006,
+      "rankChange": -4,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 652,
+        "rushTd": 13,
+        "recYds": 132,
+        "recTd": 1
+      },
+      "pace": 840,
+      "teamRank": 6,
+      "teamRecord": "11\u20131",
+      "teamTop4": 0.529,
+      "winIfTop4": 0.000565630765219851,
+      "winIfNot": 0.0003287490650945454
+    },
+    {
+      "rank": 32,
+      "player": "Bo Jackson",
+      "team": "Ohio State",
+      "position": "RB",
+      "group": "RB",
+      "win": 0.0004,
+      "finalist": 0.0027,
+      "change": 0.0,
+      "rankChange": 4,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 1021,
+        "rushTd": 12,
+        "recYds": 264,
+        "recTd": 1
+      },
+      "pace": 1280,
+      "teamRank": 5,
+      "teamRecord": "8\u20134",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 0.0004479365616747288
+    },
+    {
+      "rank": 33,
       "player": "Rasean Jones",
       "team": "Boise State",
       "position": "WR/TE",
       "group": "REC",
-      "win": 0.0005,
-      "finalist": 0.0024,
-      "change": -0.0001,
-      "rankChange": 2,
+      "win": 0.0004,
+      "finalist": 0.0029,
+      "change": -0.0002,
+      "rankChange": 0,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -783,22 +833,22 @@
         "recTd": 8
       },
       "pace": 1140,
-      "teamRank": 37,
+      "teamRank": 36,
       "teamRecord": "9\u20132",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.0004905670878451551
+      "winIfNot": 0.00042222960074685264
     },
     {
-      "rank": 32,
+      "rank": 34,
       "player": "Jamal Roberts",
       "team": "Missouri",
       "position": "RB",
       "group": "RB",
-      "win": 0.0005,
-      "finalist": 0.0025,
-      "change": -0.0001,
-      "rankChange": 0,
+      "win": 0.0004,
+      "finalist": 0.0026,
+      "change": -0.0002,
+      "rankChange": -2,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -812,18 +862,18 @@
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.00048314308807291165
+      "winIfNot": 0.00038026091265583355
     },
     {
-      "rank": 33,
+      "rank": 35,
       "player": "Torrance Burgess Jr.",
       "team": "Texas State",
       "position": "RB",
       "group": "RB",
-      "win": 0.0004,
-      "finalist": 0.002,
-      "change": -0.0002,
-      "rankChange": 1,
+      "win": 0.0003,
+      "finalist": 0.0021,
+      "change": -0.0003,
+      "rankChange": -1,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -833,72 +883,97 @@
         "recTd": 0
       },
       "pace": 1700,
-      "teamRank": 41,
+      "teamRank": 42,
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.00043422867646841963
-    },
-    {
-      "rank": 34,
-      "player": "Jadan Baugh",
-      "team": "Florida",
-      "position": "RB",
-      "group": "RB",
-      "win": 0.0004,
-      "finalist": 0.0017,
-      "change": -0.0,
-      "rankChange": 5,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 1058,
-        "rushTd": 17,
-        "recYds": 92,
-        "recTd": 0
-      },
-      "pace": 1150,
-      "teamRank": 21,
-      "teamRecord": "8\u20134",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 0.00035230392832389697
-    },
-    {
-      "rank": 35,
-      "player": "Austin Simmons",
-      "team": "Missouri",
-      "position": "QB",
-      "group": "QB",
-      "win": 0.0003,
-      "finalist": 0.0017,
-      "change": -0.0001,
-      "rankChange": 0,
-      "line": {
-        "passYds": 2676,
-        "passTd": 25,
-        "rushYds": 24,
-        "rushTd": 0,
-        "recYds": 0,
-        "recTd": 0
-      },
-      "pace": 2920,
-      "teamRank": 22,
-      "teamRecord": "7\u20134",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 0.00030635449682502275
+      "winIfNot": 0.00034785765414924847
     },
     {
       "rank": 36,
+      "player": "Cooper Barkate",
+      "team": "Miami (FL)",
+      "position": "WR/TE",
+      "group": "REC",
+      "win": 0.0003,
+      "finalist": 0.0023,
+      "change": null,
+      "rankChange": null,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 0,
+        "rushTd": 0,
+        "recYds": 783,
+        "recTd": 8
+      },
+      "pace": 840,
+      "teamRank": 6,
+      "teamRecord": "11\u20131",
+      "teamTop4": 0.529,
+      "winIfTop4": 0.0003791411339710358,
+      "winIfNot": 0.00021822560473233802
+    },
+    {
+      "rank": 37,
+      "player": "Dilin Jones",
+      "team": "LSU",
+      "position": "RB",
+      "group": "RB",
+      "win": 0.0003,
+      "finalist": 0.0021,
+      "change": 0.0,
+      "rankChange": 7,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 1074,
+        "rushTd": 10,
+        "recYds": 288,
+        "recTd": 0
+      },
+      "pace": 1360,
+      "teamRank": 9,
+      "teamRecord": "7\u20135",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 0.0003007859162107871
+    },
+    {
+      "rank": 38,
+      "player": "Jordan Faison",
+      "team": "Notre Dame",
+      "position": "WR/TE",
+      "group": "REC",
+      "win": 0.0002,
+      "finalist": 0.0016,
+      "change": null,
+      "rankChange": null,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 28,
+        "rushTd": 0,
+        "recYds": 836,
+        "recTd": 8
+      },
+      "pace": 860,
+      "teamRank": 2,
+      "teamRecord": "11\u20131",
+      "teamTop4": 0.165,
+      "winIfTop4": 0.00040244255492143566,
+      "winIfNot": 0.0002115592932220528
+    },
+    {
+      "rank": 39,
       "player": "Anthony Colandrea",
       "team": "Nebraska",
       "position": "QB",
       "group": "QB",
-      "win": 0.0003,
-      "finalist": 0.0013,
-      "change": -0.0004,
-      "rankChange": -7,
+      "win": 0.0002,
+      "finalist": 0.0014,
+      "change": -0.0005,
+      "rankChange": -10,
       "line": {
         "passYds": 2649,
         "passTd": 21,
@@ -912,18 +987,18 @@
       "teamRecord": "7\u20135",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.00029254278052860417
+      "winIfNot": 0.0002417121321921858
     },
     {
-      "rank": 37,
+      "rank": 40,
       "player": "Isaiah Mizell",
       "team": "Arizona",
       "position": "WR/TE",
       "group": "REC",
-      "win": 0.0003,
-      "finalist": 0.0013,
-      "change": -0.0001,
-      "rankChange": 1,
+      "win": 0.0002,
+      "finalist": 0.0014,
+      "change": -0.0002,
+      "rankChange": -2,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -937,18 +1012,43 @@
       "teamRecord": "8\u20133",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.000288196682166319
+      "winIfNot": 0.00024059432494301087
     },
     {
-      "rank": 38,
+      "rank": 41,
+      "player": "Austin Simmons",
+      "team": "Missouri",
+      "position": "QB",
+      "group": "QB",
+      "win": 0.0002,
+      "finalist": 0.0015,
+      "change": -0.0002,
+      "rankChange": -6,
+      "line": {
+        "passYds": 2676,
+        "passTd": 25,
+        "rushYds": 24,
+        "rushTd": 0,
+        "recYds": 0,
+        "recTd": 0
+      },
+      "pace": 2920,
+      "teamRank": 22,
+      "teamRecord": "7\u20134",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 0.00024016624558766998
+    },
+    {
+      "rank": 42,
       "player": "Lanorris Sellers",
       "team": "South Carolina",
       "position": "QB",
       "group": "QB",
-      "win": 0.0003,
-      "finalist": 0.0013,
-      "change": -0.0,
-      "rankChange": 8,
+      "win": 0.0002,
+      "finalist": 0.0015,
+      "change": -0.0001,
+      "rankChange": 4,
       "line": {
         "passYds": 2187,
         "passTd": 17,
@@ -958,68 +1058,18 @@
         "recTd": 0
       },
       "pace": 3080,
-      "teamRank": 26,
+      "teamRank": 27,
       "teamRecord": "6\u20135",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.0002854940137413843
+      "winIfNot": 0.00021861733951311713
     },
     {
-      "rank": 39,
-      "player": "Tre Richardson",
-      "team": "Louisville",
-      "position": "WR/TE",
-      "group": "REC",
-      "win": 0.0003,
-      "finalist": 0.0012,
-      "change": -0.0001,
-      "rankChange": 2,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 174,
-        "rushTd": 2,
-        "recYds": 822,
-        "recTd": 5
-      },
-      "pace": 1080,
-      "teamRank": 20,
-      "teamRecord": "8\u20133",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 0.00026451963856345787
-    },
-    {
-      "rank": 40,
-      "player": "Bo Jackson",
-      "team": "Ohio State",
+      "rank": 43,
+      "player": "Jadan Baugh",
+      "team": "Florida",
       "position": "RB",
       "group": "RB",
-      "win": 0.0003,
-      "finalist": 0.0013,
-      "change": -0.0001,
-      "rankChange": -4,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 851,
-        "rushTd": 9,
-        "recYds": 195,
-        "recTd": 1
-      },
-      "pace": 1130,
-      "teamRank": 5,
-      "teamRecord": "7\u20134",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 0.00025681084557630613
-    },
-    {
-      "rank": 41,
-      "player": "Dakorien Moore",
-      "team": "Oregon",
-      "position": "WR/TE",
-      "group": "REC",
       "win": 0.0002,
       "finalist": 0.0012,
       "change": -0.0002,
@@ -1027,45 +1077,20 @@
       "line": {
         "passYds": 0,
         "passTd": 0,
-        "rushYds": 5,
-        "rushTd": 0,
-        "recYds": 757,
-        "recTd": 9
+        "rushYds": 1058,
+        "rushTd": 17,
+        "recYds": 92,
+        "recTd": 0
       },
-      "pace": 850,
-      "teamRank": 7,
-      "teamRecord": "8\u20133",
-      "teamTop4": 0.002,
-      "winIfTop4": null,
-      "winIfNot": 0.00024210499123819521
-    },
-    {
-      "rank": 42,
-      "player": "Byrum Brown",
-      "team": "Auburn",
-      "position": "QB",
-      "group": "QB",
-      "win": 0.0002,
-      "finalist": 0.0012,
-      "change": -0.0001,
-      "rankChange": 0,
-      "line": {
-        "passYds": 2032,
-        "passTd": 15,
-        "rushYds": 646,
-        "rushTd": 9,
-        "recYds": 5,
-        "recTd": 1
-      },
-      "pace": 2900,
-      "teamRank": 29,
-      "teamRecord": "7\u20134",
+      "pace": 1150,
+      "teamRank": 20,
+      "teamRecord": "8\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.00023217561694477618
+      "winIfNot": 0.0001997510319883403
     },
     {
-      "rank": 43,
+      "rank": 44,
       "player": "Nick Marsh",
       "team": "Indiana",
       "position": "WR/TE",
@@ -1073,7 +1098,7 @@
       "win": 0.0002,
       "finalist": 0.0012,
       "change": -0.0002,
-      "rankChange": -3,
+      "rankChange": -4,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -1087,93 +1112,118 @@
       "teamRecord": "9\u20132",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.0002294295823358173
-    },
-    {
-      "rank": 44,
-      "player": "Dilin Jones",
-      "team": "LSU",
-      "position": "RB",
-      "group": "RB",
-      "win": 0.0002,
-      "finalist": 0.001,
-      "change": -0.0001,
-      "rankChange": 0,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 890,
-        "rushTd": 8,
-        "recYds": 275,
-        "recTd": 0
-      },
-      "pace": 1260,
-      "teamRank": 10,
-      "teamRecord": "6\u20135",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 0.00022020128031691847
+      "winIfNot": 0.00018184119976031647
     },
     {
       "rank": 45,
+      "player": "Dakorien Moore",
+      "team": "Oregon",
+      "position": "WR/TE",
+      "group": "REC",
+      "win": 0.0002,
+      "finalist": 0.0012,
+      "change": -0.0002,
+      "rankChange": -8,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 5,
+        "rushTd": 0,
+        "recYds": 757,
+        "recTd": 9
+      },
+      "pace": 850,
+      "teamRank": 7,
+      "teamRecord": "8\u20133",
+      "teamTop4": 0.001,
+      "winIfTop4": null,
+      "winIfNot": 0.0001798938483180824
+    },
+    {
+      "rank": 46,
+      "player": "Byrum Brown",
+      "team": "Auburn",
+      "position": "QB",
+      "group": "QB",
+      "win": 0.0002,
+      "finalist": 0.0011,
+      "change": -0.0001,
+      "rankChange": -4,
+      "line": {
+        "passYds": 2032,
+        "passTd": 15,
+        "rushYds": 646,
+        "rushTd": 9,
+        "recYds": 5,
+        "recTd": 1
+      },
+      "pace": 2900,
+      "teamRank": 29,
+      "teamRecord": "7\u20134",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 0.00017953824032883032
+    },
+    {
+      "rank": 47,
+      "player": "Tre Richardson",
+      "team": "Louisville",
+      "position": "WR/TE",
+      "group": "REC",
+      "win": 0.0001,
+      "finalist": 0.0007,
+      "change": -0.0003,
+      "rankChange": -6,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 194,
+        "rushTd": 2,
+        "recYds": 855,
+        "recTd": 6
+      },
+      "pace": 1060,
+      "teamRank": 21,
+      "teamRecord": "8\u20134",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 0.00014527259954132975
+    },
+    {
+      "rank": 48,
       "player": "Jackson Harris",
       "team": "LSU",
       "position": "WR/TE",
       "group": "REC",
-      "win": 0.0002,
-      "finalist": 0.001,
-      "change": -0.0001,
-      "rankChange": 0,
+      "win": 0.0001,
+      "finalist": 0.0008,
+      "change": -0.0002,
+      "rankChange": -3,
       "line": {
         "passYds": 41,
         "passTd": 1,
         "rushYds": 0,
         "rushTd": 0,
-        "recYds": 871,
+        "recYds": 925,
         "recTd": 9
       },
-      "pace": 980,
-      "teamRank": 10,
-      "teamRecord": "6\u20135",
+      "pace": 970,
+      "teamRank": 9,
+      "teamRecord": "7\u20135",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.00021365287513282097
+      "winIfNot": 0.0001345628545301035
     },
     {
-      "rank": 46,
-      "player": "Kenny Johnson",
-      "team": "Texas Tech",
-      "position": "WR/TE",
-      "group": "REC",
-      "win": 0.0002,
-      "finalist": 0.0009,
-      "change": null,
-      "rankChange": null,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 0,
-        "rushTd": 0,
-        "recYds": 803,
-        "recTd": 6
-      },
-      "pace": 860,
-      "teamRank": 15,
-      "teamRecord": "11\u20131",
-      "teamTop4": 0.092,
-      "winIfTop4": 0.0007809235905096386,
-      "winIfNot": 0.00012453975115853702
-    },
-    {
-      "rank": 47,
+      "rank": 49,
       "player": "Justin Bowick",
       "team": "Oklahoma State",
       "position": "WR/TE",
       "group": "REC",
       "win": 0.0001,
-      "finalist": 0.0008,
+      "finalist": 0.0007,
       "change": -0.0001,
-      "rankChange": 2,
+      "rankChange": 0,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -1183,39 +1233,14 @@
         "recTd": 10
       },
       "pace": 1040,
-      "teamRank": 42,
+      "teamRank": 43,
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.00014593242644025942
+      "winIfNot": 0.0001230831237548926
     },
     {
-      "rank": 48,
-      "player": "Isaac Brown",
-      "team": "Louisville",
-      "position": "RB",
-      "group": "RB",
-      "win": 0.0001,
-      "finalist": 0.0006,
-      "change": -0.0001,
-      "rankChange": 0,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 834,
-        "rushTd": 8,
-        "recYds": 177,
-        "recTd": 2
-      },
-      "pace": 1100,
-      "teamRank": 20,
-      "teamRecord": "8\u20133",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 0.00011850716716481848
-    },
-    {
-      "rank": 49,
+      "rank": 50,
       "player": "Legend Glasker",
       "team": "BYU",
       "position": "WR/TE",
@@ -1223,7 +1248,7 @@
       "win": 0.0001,
       "finalist": 0.0005,
       "change": -0.0001,
-      "rankChange": 1,
+      "rankChange": 0,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -1237,18 +1262,18 @@
       "teamRecord": "9\u20132",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 0.00011004175044440978
+      "winIfNot": 8.26057178724932e-05
     },
     {
-      "rank": 50,
+      "rank": 51,
       "player": "Amare Thomas",
       "team": "Houston",
       "position": "WR/TE",
       "group": "REC",
       "win": 0.0001,
-      "finalist": 0.0003,
+      "finalist": 0.0005,
       "change": -0.0,
-      "rankChange": 1,
+      "rankChange": 0,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -1262,18 +1287,18 @@
       "teamRecord": "8\u20133",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 9.08706437591635e-05
+      "winIfNot": 7.281413249992245e-05
     },
     {
-      "rank": 51,
+      "rank": 52,
       "player": "Cayden Lee",
       "team": "Missouri",
       "position": "WR/TE",
       "group": "REC",
       "win": 0.0001,
-      "finalist": 0.0004,
+      "finalist": 0.0005,
       "change": -0.0,
-      "rankChange": 1,
+      "rankChange": 0,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -1287,32 +1312,7 @@
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 8.045095865615316e-05
-    },
-    {
-      "rank": 52,
-      "player": "Kendrick Raphael",
-      "team": "SMU",
-      "position": "RB",
-      "group": "RB",
-      "win": 0.0001,
-      "finalist": 0.0004,
-      "change": -0.0,
-      "rankChange": 5,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 914,
-        "rushTd": 10,
-        "recYds": 171,
-        "recTd": 1
-      },
-      "pace": 1170,
-      "teamRank": 38,
-      "teamRecord": "7\u20134",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 7.593020346235593e-05
+      "winIfNot": 6.236375300778e-05
     },
     {
       "rank": 53,
@@ -1321,7 +1321,7 @@
       "position": "WR/TE",
       "group": "REC",
       "win": 0.0001,
-      "finalist": 0.0004,
+      "finalist": 0.0003,
       "change": -0.0,
       "rankChange": 2,
       "line": {
@@ -1337,43 +1337,18 @@
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 7.380104442104919e-05
+      "winIfNot": 5.723191644136063e-05
     },
     {
       "rank": 54,
-      "player": "Deuce Alexander",
-      "team": "Ole Miss",
-      "position": "WR/TE",
-      "group": "REC",
-      "win": 0.0001,
-      "finalist": 0.0004,
-      "change": -0.0,
-      "rankChange": 0,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 45,
-        "rushTd": 0,
-        "recYds": 854,
-        "recTd": 7
-      },
-      "pace": 900,
-      "teamRank": 11,
-      "teamRecord": "8\u20134",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 7.070446450770615e-05
-    },
-    {
-      "rank": 55,
       "player": "Makhi Hughes",
       "team": "Houston",
       "position": "RB",
       "group": "RB",
       "win": 0.0001,
-      "finalist": 0.0003,
+      "finalist": 0.0004,
       "change": -0.0,
-      "rankChange": 4,
+      "rankChange": 5,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -1387,10 +1362,85 @@
       "teamRecord": "8\u20133",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 6.589542885628786e-05
+      "winIfNot": 5.231450808826538e-05
+    },
+    {
+      "rank": 55,
+      "player": "Kendrick Raphael",
+      "team": "SMU",
+      "position": "RB",
+      "group": "RB",
+      "win": 0.0001,
+      "finalist": 0.0003,
+      "change": -0.0,
+      "rankChange": 2,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 914,
+        "rushTd": 10,
+        "recYds": 171,
+        "recTd": 1
+      },
+      "pace": 1170,
+      "teamRank": 38,
+      "teamRecord": "7\u20134",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 5.216187558801732e-05
     },
     {
       "rank": 56,
+      "player": "Deuce Alexander",
+      "team": "Ole Miss",
+      "position": "WR/TE",
+      "group": "REC",
+      "win": 0.0001,
+      "finalist": 0.0003,
+      "change": -0.0,
+      "rankChange": -2,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 45,
+        "rushTd": 0,
+        "recYds": 854,
+        "recTd": 7
+      },
+      "pace": 900,
+      "teamRank": 11,
+      "teamRecord": "8\u20134",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 5.195862246682542e-05
+    },
+    {
+      "rank": 57,
+      "player": "Isaac Brown",
+      "team": "Louisville",
+      "position": "RB",
+      "group": "RB",
+      "win": 0.0,
+      "finalist": 0.0003,
+      "change": -0.0002,
+      "rankChange": -9,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 834,
+        "rushTd": 8,
+        "recYds": 177,
+        "recTd": 2
+      },
+      "pace": 1020,
+      "teamRank": 21,
+      "teamRecord": "8\u20134",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 4.8246424418014864e-05
+    },
+    {
+      "rank": 58,
       "player": "Wyatt Young",
       "team": "Oklahoma State",
       "position": "WR/TE",
@@ -1398,7 +1448,7 @@
       "win": 0.0,
       "finalist": 0.0002,
       "change": -0.0001,
-      "rankChange": 5,
+      "rankChange": 3,
       "line": {
         "passYds": 5,
         "passTd": 1,
@@ -1408,47 +1458,47 @@
         "recTd": 8
       },
       "pace": 920,
-      "teamRank": 42,
+      "teamRank": 43,
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 4.99135792093278e-05
+      "winIfNot": 4.0140769046100075e-05
     },
     {
-      "rank": 57,
-      "player": "Griffin Wilde",
+      "rank": 59,
+      "player": "Caleb Komolafe",
       "team": "Northwestern",
-      "position": "WR/TE",
-      "group": "REC",
+      "position": "RB",
+      "group": "RB",
       "win": 0.0,
       "finalist": 0.0003,
-      "change": -0.0001,
-      "rankChange": -1,
+      "change": 0.0,
+      "rankChange": 3,
       "line": {
         "passYds": 0,
         "passTd": 0,
-        "rushYds": 0,
-        "rushTd": 0,
-        "recYds": 920,
-        "recTd": 6
+        "rushYds": 933,
+        "rushTd": 6,
+        "recYds": 179,
+        "recTd": 0
       },
-      "pace": 990,
-      "teamRank": 27,
-      "teamRecord": "6\u20135",
+      "pace": 1110,
+      "teamRank": 26,
+      "teamRecord": "7\u20135",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 4.943727888209498e-05
+      "winIfNot": 3.624326548752475e-05
     },
     {
-      "rank": 58,
+      "rank": 60,
       "player": "Chris Lawson",
       "team": "Washington",
       "position": "WR/TE",
       "group": "REC",
       "win": 0.0,
-      "finalist": 0.0003,
+      "finalist": 0.0002,
       "change": -0.0001,
-      "rankChange": -5,
+      "rankChange": -7,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -1462,14 +1512,14 @@
       "teamRecord": "7\u20134",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 4.542827303913275e-05
+      "winIfNot": 3.5832983014514066e-05
     },
     {
-      "rank": 59,
-      "player": "Caleb Komolafe",
-      "team": "Northwestern",
-      "position": "RB",
-      "group": "RB",
+      "rank": 61,
+      "player": "Jordan Shipp",
+      "team": "North Carolina",
+      "position": "WR/TE",
+      "group": "REC",
       "win": 0.0,
       "finalist": 0.0002,
       "change": 0.0,
@@ -1477,20 +1527,45 @@
       "line": {
         "passYds": 0,
         "passTd": 0,
-        "rushYds": 806,
-        "rushTd": 5,
-        "recYds": 181,
-        "recTd": 0
+        "rushYds": 0,
+        "rushTd": 0,
+        "recYds": 1010,
+        "recTd": 6
       },
-      "pace": 1070,
-      "teamRank": 27,
-      "teamRecord": "6\u20135",
+      "pace": 1010,
+      "teamRank": 41,
+      "teamRecord": "6\u20136",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 3.3193278868130125e-05
+      "winIfNot": 2.97631066461669e-05
     },
     {
-      "rank": 60,
+      "rank": 62,
+      "player": "Griffin Wilde",
+      "team": "Northwestern",
+      "position": "WR/TE",
+      "group": "REC",
+      "win": 0.0,
+      "finalist": 0.0002,
+      "change": -0.0001,
+      "rankChange": -6,
+      "line": {
+        "passYds": 0,
+        "passTd": 0,
+        "rushYds": 0,
+        "rushTd": 0,
+        "recYds": 956,
+        "recTd": 6
+      },
+      "pace": 960,
+      "teamRank": 26,
+      "teamRecord": "7\u20135",
+      "teamTop4": 0.0,
+      "winIfTop4": null,
+      "winIfNot": 2.640627125087016e-05
+    },
+    {
+      "rank": 63,
       "player": "Jamal Rule",
       "team": "Nebraska",
       "position": "RB",
@@ -1512,16 +1587,16 @@
       "teamRecord": "7\u20135",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 2.7861883166034235e-05
+      "winIfNot": 2.2614185415963135e-05
     },
     {
-      "rank": 61,
+      "rank": 64,
       "player": "Kiefer Sibley",
       "team": "New Mexico",
       "position": "RB",
       "group": "RB",
       "win": 0.0,
-      "finalist": 0.0002,
+      "finalist": 0.0001,
       "change": null,
       "rankChange": null,
       "line": {
@@ -1533,47 +1608,22 @@
         "recTd": 0
       },
       "pace": 1030,
-      "teamRank": 43,
+      "teamRank": 44,
       "teamRecord": "10\u20132",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 2.6537268107519984e-05
+      "winIfNot": 2.055565475854779e-05
     },
     {
-      "rank": 62,
-      "player": "Scottre Humphrey",
-      "team": "New Mexico",
-      "position": "RB",
-      "group": "RB",
-      "win": 0.0,
-      "finalist": 0.0002,
-      "change": null,
-      "rankChange": null,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 762,
-        "rushTd": 14,
-        "recYds": 19,
-        "recTd": 0
-      },
-      "pace": 840,
-      "teamRank": 43,
-      "teamRecord": "10\u20132",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 2.319452630000384e-05
-    },
-    {
-      "rank": 63,
+      "rank": 65,
       "player": "Gavin Freeman",
       "team": "Baylor",
       "position": "WR/TE",
       "group": "REC",
       "win": 0.0,
-      "finalist": 0.0001,
+      "finalist": 0.0002,
       "change": 0.0,
-      "rankChange": 0,
+      "rankChange": -2,
       "line": {
         "passYds": 0,
         "passTd": 0,
@@ -1583,134 +1633,84 @@
         "recTd": 3
       },
       "pace": 970,
-      "teamRank": 32,
+      "teamRank": 33,
       "teamRecord": "6\u20135",
       "teamTop4": 0.0,
       "winIfTop4": null,
-      "winIfNot": 2.205817762159697e-05
-    },
-    {
-      "rank": 64,
-      "player": "Yamir Knight",
-      "team": "SMU",
-      "position": "WR/TE",
-      "group": "REC",
-      "win": 0.0,
-      "finalist": 0.0001,
-      "change": 0.0,
-      "rankChange": 1,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 13,
-        "rushTd": 0,
-        "recYds": 785,
-        "recTd": 6
-      },
-      "pace": 860,
-      "teamRank": 38,
-      "teamRecord": "7\u20134",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 1.6807129575106724e-05
-    },
-    {
-      "rank": 65,
-      "player": "Jordan Shipp",
-      "team": "North Carolina",
-      "position": "WR/TE",
-      "group": "REC",
-      "win": 0.0,
-      "finalist": 0.0001,
-      "change": 0.0,
-      "rankChange": -1,
-      "line": {
-        "passYds": 0,
-        "passTd": 0,
-        "rushYds": 0,
-        "rushTd": 0,
-        "recYds": 852,
-        "recTd": 4
-      },
-      "pace": 920,
-      "teamRank": 45,
-      "teamRecord": "5\u20136",
-      "teamTop4": 0.0,
-      "winIfTop4": null,
-      "winIfNot": 1.342772487023092e-05
+      "winIfNot": 1.6018863023175345e-05
     }
   ],
-  "rest": 0.0368,
+  "rest": 0.0281,
   "byPosition": {
-    "QB": 0.89,
-    "RB": 0.034,
-    "WR/TE": 0.076
+    "QB": 0.916,
+    "RB": 0.027,
+    "WR/TE": 0.057
   },
   "byTeam": {
-    "Utah": {
-      "player": "Devon Dampier",
-      "win": 0.454,
-      "position": "QB"
-    },
     "Miami (FL)": {
       "player": "Darian Mensah",
-      "win": 0.3148,
+      "win": 0.5169,
+      "position": "QB"
+    },
+    "Utah": {
+      "player": "Devon Dampier",
+      "win": 0.3177,
       "position": "QB"
     },
     "Ohio State": {
       "player": "Jeremiah Smith",
-      "win": 0.0328,
+      "win": 0.03,
       "position": "WR/TE"
     },
     "Wake Forest": {
       "player": "Giovanni Lopez",
-      "win": 0.0316,
+      "win": 0.0227,
       "position": "QB"
     },
     "Oklahoma State": {
       "player": "Drew Mestemaker",
-      "win": 0.0269,
+      "win": 0.0158,
       "position": "QB"
     },
     "Arizona": {
       "player": "Noah Fifita",
-      "win": 0.0177,
+      "win": 0.0104,
       "position": "QB"
     },
     "Texas": {
       "player": "Arch Manning",
-      "win": 0.0123,
+      "win": 0.0098,
       "position": "QB"
     },
     "Duke": {
       "player": "Nate Sheppard",
-      "win": 0.0109,
+      "win": 0.0086,
       "position": "RB"
     },
     "Texas State": {
       "player": "Brad Jackson",
-      "win": 0.0089,
+      "win": 0.0066,
       "position": "QB"
     },
     "Alabama": {
       "player": "Keelon Russell",
-      "win": 0.0066,
+      "win": 0.0047,
       "position": "QB"
+    },
+    "Indiana": {
+      "player": "Charlie Becker",
+      "win": 0.0039,
+      "position": "WR/TE"
     },
     "Texas Tech": {
       "player": "J'Koby Williams",
-      "win": 0.0052,
+      "win": 0.0039,
       "position": "RB"
     },
     "Boise State": {
       "player": "Dylan Riley",
-      "win": 0.0045,
+      "win": 0.0035,
       "position": "RB"
-    },
-    "Indiana": {
-      "player": "Charlie Becker",
-      "win": 0.0042,
-      "position": "WR/TE"
     }
   },
   "winners": {
@@ -1738,63 +1738,63 @@
   },
   "reach": [
     {
-      "player": "Devon Dampier",
-      "team": "Utah",
-      "position": "QB",
-      "finalist": 0.9077,
-      "win": 0.454
-    },
-    {
       "player": "Darian Mensah",
       "team": "Miami (FL)",
       "position": "QB",
-      "finalist": 0.7909,
-      "win": 0.3148
+      "finalist": 0.952,
+      "win": 0.5169
+    },
+    {
+      "player": "Devon Dampier",
+      "team": "Utah",
+      "position": "QB",
+      "finalist": 0.8957,
+      "win": 0.3177
     },
     {
       "player": "Jeremiah Smith",
       "team": "Ohio State",
       "position": "WR/TE",
-      "finalist": 0.3886,
-      "win": 0.0328
-    },
-    {
-      "player": "Malachi Toney",
-      "team": "Miami (FL)",
-      "position": "WR/TE",
-      "finalist": 0.1739,
-      "win": 0.0237
+      "finalist": 0.4553,
+      "win": 0.03
     },
     {
       "player": "Drew Mestemaker",
       "team": "Oklahoma State",
       "position": "QB",
-      "finalist": 0.1432,
-      "win": 0.0269
+      "finalist": 0.1247,
+      "win": 0.0158
     },
     {
       "player": "Giovanni Lopez",
       "team": "Wake Forest",
       "position": "QB",
-      "finalist": 0.1301,
-      "win": 0.0316
+      "finalist": 0.1221,
+      "win": 0.0227
     },
     {
-      "player": "Noah Fifita",
-      "team": "Arizona",
-      "position": "QB",
-      "finalist": 0.1194,
-      "win": 0.0177
+      "player": "Malachi Toney",
+      "team": "Miami (FL)",
+      "position": "WR/TE",
+      "finalist": 0.1176,
+      "win": 0.0093
     },
     {
       "player": "Arch Manning",
       "team": "Texas",
       "position": "QB",
-      "finalist": 0.1129,
-      "win": 0.0123
+      "finalist": 0.1134,
+      "win": 0.0098
+    },
+    {
+      "player": "Nate Sheppard",
+      "team": "Duke",
+      "position": "RB",
+      "finalist": 0.1073,
+      "win": 0.0086
     }
   ],
-  "expectedFinalists": 3.3,
+  "expectedFinalists": 3.4,
   "defenders": {
     "seasons": 14,
     "count": 4,
@@ -1828,12 +1828,12 @@
         "interceptions": 2
       },
       {
-        "player": "Ben Roberts",
-        "team": "Texas Tech",
+        "player": "Braydon Brus",
+        "team": "Northwestern",
         "position": "LB",
-        "tackles": 101,
-        "sacks": 1.5,
-        "interceptions": 2
+        "tackles": 95,
+        "sacks": 4.0,
+        "interceptions": 1
       }
     ]
   },

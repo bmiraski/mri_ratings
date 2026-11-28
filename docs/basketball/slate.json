@@ -21,11 +21,11 @@
             "ACC",
             "CAA"
           ],
-          "predicted": 25.4,
-          "homeWinProbability": 0.989,
+          "predicted": 25.5,
+          "homeWinProbability": 0.99,
           "market": 19.5,
           "open": 22.5,
-          "edge": 2.9,
+          "edge": 3.0,
           "played": false,
           "tracked": {}
         },
@@ -42,11 +42,11 @@
             "Big East",
             "Metro"
           ],
-          "predicted": 19.0,
-          "homeWinProbability": 0.958,
+          "predicted": 16.5,
+          "homeWinProbability": 0.934,
           "market": 15.5,
           "open": 17.5,
-          "edge": 1.5,
+          "edge": -1.0,
           "played": false,
           "tracked": {}
         },
@@ -63,11 +63,11 @@
             "Ivy",
             "Summit"
           ],
-          "predicted": 3.0,
-          "homeWinProbability": 0.606,
+          "predicted": 2.4,
+          "homeWinProbability": 0.585,
           "market": 2.5,
           "open": 2.5,
-          "edge": 0.5,
+          "edge": -0.1,
           "played": false,
           "tracked": {},
           "event": {
@@ -76,6 +76,35 @@
             "region": null,
             "round": null,
             "label": "Seahawk Classic",
+            "detail": null
+          }
+        },
+        {
+          "id": 375415,
+          "date": "2026-11-28",
+          "dateLabel": "Sat, Nov 28",
+          "time": "1:00\u202fPM ET",
+          "sort": "1300",
+          "home": "Colgate",
+          "away": "Vermont",
+          "neutral": true,
+          "conferences": [
+            "Am. East",
+            "Patriot"
+          ],
+          "predicted": 4.0,
+          "homeWinProbability": 0.643,
+          "market": 3.5,
+          "open": 1.5,
+          "edge": 2.5,
+          "played": false,
+          "tracked": {},
+          "event": {
+            "kind": "event",
+            "name": "The Island Invitational",
+            "region": null,
+            "round": null,
+            "label": "The Island Invitational",
             "detail": null
           }
         },
@@ -92,42 +121,13 @@
             "ACC",
             "SWAC"
           ],
-          "predicted": 24.4,
-          "homeWinProbability": 0.987,
-          "market": 26.5,
+          "predicted": 24.1,
+          "homeWinProbability": 0.986,
+          "market": 27.5,
           "open": 27.5,
-          "edge": -3.1,
+          "edge": -3.4,
           "played": false,
           "tracked": {}
-        },
-        {
-          "id": 375415,
-          "date": "2026-11-28",
-          "dateLabel": "Sat, Nov 28",
-          "time": "1:00\u202fPM ET",
-          "sort": "1300",
-          "home": "Colgate",
-          "away": "Vermont",
-          "neutral": true,
-          "conferences": [
-            "Am. East",
-            "Patriot"
-          ],
-          "predicted": 3.6,
-          "homeWinProbability": 0.629,
-          "market": 3.5,
-          "open": 1.5,
-          "edge": 2.1,
-          "played": false,
-          "tracked": {},
-          "event": {
-            "kind": "event",
-            "name": "The Island Invitational",
-            "region": null,
-            "round": null,
-            "label": "The Island Invitational",
-            "detail": null
-          }
         },
         {
           "id": 378138,
@@ -142,32 +142,11 @@
             "Horizon",
             "MVC"
           ],
-          "predicted": 6.2,
-          "homeWinProbability": 0.714,
+          "predicted": 6.8,
+          "homeWinProbability": 0.733,
           "market": 6.5,
           "open": 6.5,
-          "edge": -0.3,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 375414,
-          "date": "2026-11-28",
-          "dateLabel": "Sat, Nov 28",
-          "time": "1:00\u202fPM ET",
-          "sort": "1300",
-          "home": "Purdue Fort Wayne",
-          "away": "Wofford",
-          "neutral": false,
-          "conferences": [
-            "Horizon",
-            "SoCon"
-          ],
-          "predicted": 3.2,
-          "homeWinProbability": 0.613,
-          "market": 2.5,
-          "open": 1.5,
-          "edge": 1.7,
+          "edge": 0.3,
           "played": false,
           "tracked": {}
         },
@@ -184,11 +163,11 @@
             "Big South",
             "CAA"
           ],
-          "predicted": 6.7,
-          "homeWinProbability": 0.727,
+          "predicted": 9.4,
+          "homeWinProbability": 0.804,
           "market": 2.5,
           "open": 1.5,
-          "edge": 5.2,
+          "edge": 7.9,
           "played": false,
           "tracked": {},
           "event": {
@@ -199,6 +178,27 @@
             "label": "Capital Thanksgiving Classic",
             "detail": null
           }
+        },
+        {
+          "id": 375414,
+          "date": "2026-11-28",
+          "dateLabel": "Sat, Nov 28",
+          "time": "1:00\u202fPM ET",
+          "sort": "1300",
+          "home": "Purdue Fort Wayne",
+          "away": "Wofford",
+          "neutral": false,
+          "conferences": [
+            "Horizon",
+            "SoCon"
+          ],
+          "predicted": 2.9,
+          "homeWinProbability": 0.604,
+          "market": 1.5,
+          "open": 1.5,
+          "edge": 1.4,
+          "played": false,
+          "tracked": {}
         },
         {
           "id": 372962,
@@ -213,11 +213,11 @@
             "Big South",
             "MEAC"
           ],
-          "predicted": -3.3,
-          "homeWinProbability": 0.381,
+          "predicted": -1.2,
+          "homeWinProbability": 0.457,
           "market": 2.5,
           "open": -1.5,
-          "edge": -1.8,
+          "edge": 0.3,
           "played": false,
           "tracked": {
             "dog": "North Carolina Central"
@@ -236,11 +236,11 @@
             "Patriot",
             "WCC"
           ],
-          "predicted": 3.1,
-          "homeWinProbability": 0.61,
+          "predicted": 3.9,
+          "homeWinProbability": 0.637,
           "market": 10.5,
           "open": 9.5,
-          "edge": -6.4,
+          "edge": -5.6,
           "played": false,
           "tracked": {},
           "event": {
@@ -265,11 +265,11 @@
             "Big Ten",
             "SWAC"
           ],
-          "predicted": 35.8,
+          "predicted": 36.2,
           "homeWinProbability": 0.999,
-          "market": 33.5,
+          "market": 32.5,
           "open": 30.5,
-          "edge": 5.3,
+          "edge": 5.7,
           "played": false,
           "tracked": {}
         },
@@ -286,11 +286,11 @@
             "Big South",
             "SoCon"
           ],
-          "predicted": 30.5,
-          "homeWinProbability": 0.997,
+          "predicted": 27.3,
+          "homeWinProbability": 0.993,
           "market": 25.5,
           "open": 28.5,
-          "edge": 2.0,
+          "edge": -1.2,
           "played": false,
           "tracked": {}
         },
@@ -307,32 +307,11 @@
             "A-10",
             "Metro"
           ],
-          "predicted": 18.4,
-          "homeWinProbability": 0.953,
+          "predicted": 20.3,
+          "homeWinProbability": 0.967,
           "market": 22.5,
           "open": 19.5,
-          "edge": -1.1,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 375390,
-          "date": "2026-11-28",
-          "dateLabel": "Sat, Nov 28",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Columbia",
-          "away": "North Florida",
-          "neutral": false,
-          "conferences": [
-            "ASUN",
-            "Ivy"
-          ],
-          "predicted": 17.7,
-          "homeWinProbability": 0.946,
-          "market": 13.5,
-          "open": 16.5,
-          "edge": 1.2,
+          "edge": 0.8,
           "played": false,
           "tracked": {}
         },
@@ -349,11 +328,32 @@
             "A-10",
             "Ivy"
           ],
-          "predicted": -2.8,
-          "homeWinProbability": 0.401,
+          "predicted": -3.7,
+          "homeWinProbability": 0.369,
           "market": -1.5,
           "open": -2.5,
-          "edge": -0.3,
+          "edge": -1.2,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 375390,
+          "date": "2026-11-28",
+          "dateLabel": "Sat, Nov 28",
+          "time": "2:00\u202fPM ET",
+          "sort": "1400",
+          "home": "Columbia",
+          "away": "North Florida",
+          "neutral": false,
+          "conferences": [
+            "ASUN",
+            "Ivy"
+          ],
+          "predicted": 14.2,
+          "homeWinProbability": 0.901,
+          "market": 12.5,
+          "open": 16.5,
+          "edge": -2.3,
           "played": false,
           "tracked": {}
         },
@@ -370,11 +370,11 @@
             "Southland",
             "Sun Belt"
           ],
-          "predicted": 11.8,
-          "homeWinProbability": 0.858,
-          "market": 6.5,
+          "predicted": 14.2,
+          "homeWinProbability": 0.901,
+          "market": 7.5,
           "open": 9.5,
-          "edge": 2.3,
+          "edge": 4.7,
           "played": false,
           "tracked": {}
         },
@@ -391,11 +391,11 @@
             "SoCon",
             "Sun Belt"
           ],
-          "predicted": 2.5,
-          "homeWinProbability": 0.588,
+          "predicted": 4.8,
+          "homeWinProbability": 0.668,
           "market": 5.5,
           "open": 3.5,
-          "edge": -1.0,
+          "edge": 1.3,
           "played": false,
           "tracked": {}
         },
@@ -412,11 +412,11 @@
             "MVC",
             "NEC"
           ],
-          "predicted": 16.1,
-          "homeWinProbability": 0.928,
+          "predicted": 12.2,
+          "homeWinProbability": 0.867,
           "market": 13.5,
           "open": 14.5,
-          "edge": 1.6,
+          "edge": -2.3,
           "played": false,
           "tracked": {}
         },
@@ -433,11 +433,11 @@
             "Big South",
             "Big West"
           ],
-          "predicted": 5.5,
-          "homeWinProbability": 0.691,
+          "predicted": 4.5,
+          "homeWinProbability": 0.658,
           "market": 2.5,
           "open": 1.5,
-          "edge": 4.0,
+          "edge": 3.0,
           "played": false,
           "tracked": {}
         },
@@ -454,11 +454,11 @@
             "MAC",
             "OVC"
           ],
-          "predicted": -5.0,
-          "homeWinProbability": 0.324,
+          "predicted": -5.4,
+          "homeWinProbability": 0.311,
           "market": -2.5,
           "open": -3.5,
-          "edge": -1.5,
+          "edge": -1.9,
           "played": false,
           "tracked": {}
         },
@@ -475,11 +475,11 @@
             "NEC",
             "Patriot"
           ],
-          "predicted": 0.0,
-          "homeWinProbability": 0.501,
-          "market": -1.5,
+          "predicted": 0.1,
+          "homeWinProbability": 0.504,
+          "market": 1.5,
           "open": 1.5,
-          "edge": -1.5,
+          "edge": -1.4,
           "played": false,
           "tracked": {},
           "event": {
@@ -504,11 +504,11 @@
             "Big South",
             "Sun Belt"
           ],
-          "predicted": 0.7,
-          "homeWinProbability": 0.525,
+          "predicted": 1.3,
+          "homeWinProbability": 0.546,
           "market": -1.5,
           "open": 1.5,
-          "edge": -0.8,
+          "edge": -0.2,
           "played": false,
           "tracked": {
             "dog": "UNC Asheville"
@@ -527,11 +527,11 @@
             "CAA",
             "MEAC"
           ],
-          "predicted": 7.8,
-          "homeWinProbability": 0.762,
+          "predicted": 8.1,
+          "homeWinProbability": 0.771,
           "market": 10.5,
           "open": 11.5,
-          "edge": -3.7,
+          "edge": -3.4,
           "played": false,
           "tracked": {}
         },
@@ -548,11 +548,11 @@
             "Metro",
             "NEC"
           ],
-          "predicted": 5.2,
-          "homeWinProbability": 0.681,
+          "predicted": 6.3,
+          "homeWinProbability": 0.718,
           "market": 1.5,
           "open": 1.5,
-          "edge": 3.7,
+          "edge": 4.8,
           "played": false,
           "tracked": {},
           "event": {
@@ -577,13 +577,15 @@
             "MEAC",
             "Metro"
           ],
-          "predicted": 1.0,
-          "homeWinProbability": 0.535,
-          "market": 2.5,
+          "predicted": -3.8,
+          "homeWinProbability": 0.365,
+          "market": 1.5,
           "open": 2.5,
-          "edge": -1.5,
+          "edge": -6.3,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "dog": "Manhattan"
+          }
         },
         {
           "id": 378144,
@@ -598,11 +600,11 @@
             "CAA",
             "CUSA"
           ],
-          "predicted": 4.1,
-          "homeWinProbability": 0.646,
+          "predicted": 4.3,
+          "homeWinProbability": 0.651,
           "market": 4.5,
           "open": 6.5,
-          "edge": -2.4,
+          "edge": -2.2,
           "played": false,
           "tracked": {},
           "event": {
@@ -648,11 +650,11 @@
             "MAC",
             "MVC"
           ],
-          "predicted": 1.5,
-          "homeWinProbability": 0.553,
-          "market": 3.5,
+          "predicted": 1.3,
+          "homeWinProbability": 0.547,
+          "market": 4.5,
           "open": 4.5,
-          "edge": -3.0,
+          "edge": -3.2,
           "played": false,
           "tracked": {}
         },
@@ -669,11 +671,11 @@
             "Horizon",
             "OVC"
           ],
-          "predicted": -6.9,
-          "homeWinProbability": 0.266,
+          "predicted": -7.4,
+          "homeWinProbability": 0.251,
           "market": -10.5,
           "open": -10.5,
-          "edge": 3.6,
+          "edge": 3.1,
           "played": false,
           "tracked": {}
         },
@@ -691,7 +693,7 @@
             "WCC"
           ],
           "predicted": 1.4,
-          "homeWinProbability": 0.551,
+          "homeWinProbability": 0.55,
           "market": 3.5,
           "open": 5.5,
           "edge": -4.1,
@@ -711,11 +713,11 @@
             "OVC",
             "Summit"
           ],
-          "predicted": -4.3,
-          "homeWinProbability": 0.349,
+          "predicted": -4.2,
+          "homeWinProbability": 0.351,
           "market": 1.5,
           "open": 2.5,
-          "edge": -6.8,
+          "edge": -6.7,
           "played": false,
           "tracked": {
             "dog": "Southeast Missouri State"
@@ -734,11 +736,11 @@
             "Ivy",
             "Mountain West"
           ],
-          "predicted": -2.2,
-          "homeWinProbability": 0.419,
+          "predicted": -2.3,
+          "homeWinProbability": 0.417,
           "market": 2.5,
           "open": 2.5,
-          "edge": -4.7,
+          "edge": -4.8,
           "played": false,
           "tracked": {
             "dog": "Brown"
@@ -759,7 +761,7 @@
           ],
           "predicted": 12.7,
           "homeWinProbability": 0.876,
-          "market": 10.5,
+          "market": 11.5,
           "open": 12.5,
           "edge": 0.2,
           "played": false,
@@ -778,11 +780,11 @@
             "American",
             "Pac-12"
           ],
-          "predicted": 6.7,
-          "homeWinProbability": 0.73,
-          "market": 4.5,
+          "predicted": 6.8,
+          "homeWinProbability": 0.731,
+          "market": 5.5,
           "open": 3.5,
-          "edge": 3.2,
+          "edge": 3.3,
           "played": false,
           "tracked": {},
           "event": {
@@ -807,11 +809,11 @@
             "CAA",
             "MAC"
           ],
-          "predicted": 5.3,
-          "homeWinProbability": 0.685,
-          "market": 3.5,
+          "predicted": 5.2,
+          "homeWinProbability": 0.681,
+          "market": 4.5,
           "open": 4.5,
-          "edge": 0.8,
+          "edge": 0.7,
           "played": false,
           "tracked": {}
         },
@@ -828,11 +830,11 @@
             "CAA",
             "Metro"
           ],
-          "predicted": 2.8,
-          "homeWinProbability": 0.601,
+          "predicted": 2.9,
+          "homeWinProbability": 0.603,
           "market": 1.5,
           "open": 5.5,
-          "edge": -2.7,
+          "edge": -2.6,
           "played": false,
           "tracked": {},
           "event": {
@@ -859,7 +861,7 @@
           ],
           "predicted": 9.3,
           "homeWinProbability": 0.801,
-          "market": 7.5,
+          "market": 6.5,
           "open": 8.5,
           "edge": 0.8,
           "played": false,
@@ -920,11 +922,11 @@
             "SoCon",
             "UAC"
           ],
-          "predicted": -3.5,
-          "homeWinProbability": 0.374,
-          "market": -5.5,
+          "predicted": -3.6,
+          "homeWinProbability": 0.372,
+          "market": -6.5,
           "open": -3.5,
-          "edge": -0.0,
+          "edge": -0.1,
           "played": false,
           "tracked": {}
         },
@@ -941,11 +943,11 @@
             "Big Sky",
             "WCC"
           ],
-          "predicted": 8.2,
-          "homeWinProbability": 0.773,
-          "market": 13.5,
+          "predicted": 8.4,
+          "homeWinProbability": 0.777,
+          "market": 14.5,
           "open": 13.5,
-          "edge": -5.3,
+          "edge": -5.1,
           "played": false,
           "tracked": {}
         },
@@ -962,11 +964,11 @@
             "Am. East",
             "Patriot"
           ],
-          "predicted": 4.5,
-          "homeWinProbability": 0.657,
+          "predicted": 4.7,
+          "homeWinProbability": 0.666,
           "market": 3.5,
           "open": 9.5,
-          "edge": -5.0,
+          "edge": -4.8,
           "played": false,
           "tracked": {},
           "event": {
@@ -992,7 +994,7 @@
             "CUSA"
           ],
           "predicted": 5.3,
-          "homeWinProbability": 0.685,
+          "homeWinProbability": 0.684,
           "market": 6.5,
           "open": 5.5,
           "edge": -0.2,
@@ -1012,11 +1014,11 @@
             "CAA",
             "Metro"
           ],
-          "predicted": -5.1,
-          "homeWinProbability": 0.321,
-          "market": -5.5,
+          "predicted": -5.4,
+          "homeWinProbability": 0.313,
+          "market": -4.5,
           "open": -4.5,
-          "edge": -0.6,
+          "edge": -0.9,
           "played": false,
           "tracked": {}
         },
@@ -1033,11 +1035,11 @@
             "Am. East",
             "Patriot"
           ],
-          "predicted": 8.4,
-          "homeWinProbability": 0.777,
+          "predicted": 8.1,
+          "homeWinProbability": 0.77,
           "market": 6.5,
           "open": 6.5,
-          "edge": 1.9,
+          "edge": 1.6,
           "played": false,
           "tracked": {},
           "event": {
@@ -1062,11 +1064,11 @@
             "Big West",
             "WCC"
           ],
-          "predicted": 4.1,
+          "predicted": 4.0,
           "homeWinProbability": 0.644,
           "market": 5.5,
           "open": 4.5,
-          "edge": -0.4,
+          "edge": -0.5,
           "played": false,
           "tracked": {}
         },
@@ -1126,7 +1128,7 @@
             "SoCon"
           ],
           "predicted": 19.6,
-          "homeWinProbability": 0.962,
+          "homeWinProbability": 0.963,
           "market": 14.5,
           "open": 16.5,
           "edge": 3.1,
@@ -1277,7 +1279,7 @@
           ],
           "predicted": 4.8,
           "homeWinProbability": 0.669,
-          "market": 7.5,
+          "market": 6.5,
           "open": 7.5,
           "edge": -2.7,
           "played": false,
@@ -1296,11 +1298,11 @@
             "SWAC",
             "WCC"
           ],
-          "predicted": 3.9,
-          "homeWinProbability": 0.638,
+          "predicted": 4.0,
+          "homeWinProbability": 0.641,
           "market": 9.5,
           "open": 9.5,
-          "edge": -5.6,
+          "edge": -5.5,
           "played": false,
           "tracked": {}
         },
@@ -1346,11 +1348,11 @@
             "Metro",
             "Patriot"
           ],
-          "predicted": 11.0,
-          "homeWinProbability": 0.841,
-          "market": 7.5,
+          "predicted": 10.9,
+          "homeWinProbability": 0.839,
+          "market": 6.5,
           "open": 8.5,
-          "edge": 2.5,
+          "edge": 2.4,
           "played": false,
           "tracked": {}
         },
@@ -1367,11 +1369,11 @@
             "A-10",
             "MEAC"
           ],
-          "predicted": 15.7,
-          "homeWinProbability": 0.923,
+          "predicted": 15.3,
+          "homeWinProbability": 0.918,
           "market": 17.5,
           "open": 20.5,
-          "edge": -4.8,
+          "edge": -5.2,
           "played": false,
           "tracked": {}
         },
@@ -1388,11 +1390,11 @@
             "ACC",
             "Big Ten"
           ],
-          "predicted": 8.5,
+          "predicted": 8.4,
           "homeWinProbability": 0.779,
           "market": 6.5,
           "open": 9.5,
-          "edge": -1.0,
+          "edge": -1.1,
           "played": false,
           "tracked": {}
         },
@@ -1409,11 +1411,11 @@
             "ACC",
             "NEC"
           ],
-          "predicted": 30.7,
+          "predicted": 30.8,
           "homeWinProbability": 0.997,
-          "market": 30.5,
+          "market": 29.5,
           "open": 31.5,
-          "edge": -0.8,
+          "edge": -0.7,
           "played": false,
           "tracked": {}
         },
@@ -1430,11 +1432,11 @@
             "Big West",
             "WCC"
           ],
-          "predicted": 0.5,
-          "homeWinProbability": 0.519,
+          "predicted": 0.4,
+          "homeWinProbability": 0.516,
           "market": 1.5,
           "open": 2.5,
-          "edge": -2.0,
+          "edge": -2.1,
           "played": false,
           "tracked": {}
         },
@@ -1451,11 +1453,11 @@
             "ACC",
             "Big East"
           ],
-          "predicted": 5.1,
-          "homeWinProbability": 0.679,
+          "predicted": 5.2,
+          "homeWinProbability": 0.683,
           "market": 6.5,
           "open": 4.5,
-          "edge": 0.6,
+          "edge": 0.7,
           "played": false,
           "tracked": {},
           "event": {
@@ -1486,8 +1488,8 @@
             "Metro",
             "Patriot"
           ],
-          "predicted": 4.5,
-          "homeWinProbability": 0.658,
+          "predicted": 4.8,
+          "homeWinProbability": 0.667,
           "market": null,
           "open": null,
           "edge": null,
@@ -1515,8 +1517,8 @@
             "Am. East",
             "Metro"
           ],
-          "predicted": 3.8,
-          "homeWinProbability": 0.634,
+          "predicted": 4.6,
+          "homeWinProbability": 0.661,
           "market": null,
           "open": null,
           "edge": null,
@@ -1544,11 +1546,11 @@
             "A-10",
             "American"
           ],
-          "predicted": 10.2,
-          "homeWinProbability": 0.822,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 10.1,
+          "homeWinProbability": 0.82,
+          "market": 6.5,
+          "open": 6.5,
+          "edge": 3.6,
           "played": false,
           "tracked": {}
         },
@@ -1565,8 +1567,8 @@
             "Ivy",
             "Sun Belt"
           ],
-          "predicted": 9.9,
-          "homeWinProbability": 0.817,
+          "predicted": 10.0,
+          "homeWinProbability": 0.818,
           "market": null,
           "open": null,
           "edge": null,
@@ -1586,13 +1588,15 @@
             "A-10",
             "MAC"
           ],
-          "predicted": 1.3,
-          "homeWinProbability": 0.549,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 1.1,
+          "homeWinProbability": 0.541,
+          "market": -1.5,
+          "open": -1.5,
+          "edge": 2.6,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "dog": "Massachusetts"
+          }
         },
         {
           "id": 375458,
@@ -1607,8 +1611,8 @@
             "Am. East",
             "Big South"
           ],
-          "predicted": 0.5,
-          "homeWinProbability": 0.517,
+          "predicted": -1.1,
+          "homeWinProbability": 0.461,
           "market": null,
           "open": null,
           "edge": null,
@@ -1636,7 +1640,7 @@
             "MVC",
             "Metro"
           ],
-          "predicted": 23.5,
+          "predicted": 23.6,
           "homeWinProbability": 0.984,
           "market": null,
           "open": null,
@@ -1659,9 +1663,9 @@
           ],
           "predicted": -8.9,
           "homeWinProbability": 0.208,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": -3.5,
+          "open": -4.5,
+          "edge": -4.4,
           "played": false,
           "tracked": {}
         },
@@ -1699,11 +1703,11 @@
             "A-10",
             "American"
           ],
-          "predicted": -3.8,
-          "homeWinProbability": 0.364,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -3.7,
+          "homeWinProbability": 0.367,
+          "market": -2.5,
+          "open": -2.5,
+          "edge": -1.2,
           "played": false,
           "tracked": {}
         },
@@ -1721,7 +1725,7 @@
             "MEAC"
           ],
           "predicted": 7.3,
-          "homeWinProbability": 0.746,
+          "homeWinProbability": 0.745,
           "market": null,
           "open": null,
           "edge": null,
@@ -1742,7 +1746,7 @@
             "Metro"
           ],
           "predicted": 11.0,
-          "homeWinProbability": 0.842,
+          "homeWinProbability": 0.841,
           "market": null,
           "open": null,
           "edge": null,
@@ -1763,7 +1767,7 @@
             "Sun Belt"
           ],
           "predicted": 6.5,
-          "homeWinProbability": 0.721,
+          "homeWinProbability": 0.723,
           "market": null,
           "open": null,
           "edge": null,
@@ -1784,7 +1788,7 @@
             "Summit"
           ],
           "predicted": 7.9,
-          "homeWinProbability": 0.765,
+          "homeWinProbability": 0.762,
           "market": null,
           "open": null,
           "edge": null,
@@ -1804,8 +1808,8 @@
             "Metro",
             "NEC"
           ],
-          "predicted": 4.0,
-          "homeWinProbability": 0.642,
+          "predicted": 4.1,
+          "homeWinProbability": 0.645,
           "market": null,
           "open": null,
           "edge": null,
@@ -1854,8 +1858,8 @@
             "Am. East",
             "Patriot"
           ],
-          "predicted": -6.9,
-          "homeWinProbability": 0.266,
+          "predicted": -6.8,
+          "homeWinProbability": 0.268,
           "market": null,
           "open": null,
           "edge": null,
@@ -1875,8 +1879,8 @@
             "Am. East",
             "Metro"
           ],
-          "predicted": 10.2,
-          "homeWinProbability": 0.824,
+          "predicted": 10.1,
+          "homeWinProbability": 0.821,
           "market": null,
           "open": null,
           "edge": null,
@@ -1896,8 +1900,8 @@
             "Big South",
             "UAC"
           ],
-          "predicted": -1.2,
-          "homeWinProbability": 0.456,
+          "predicted": -1.1,
+          "homeWinProbability": 0.46,
           "market": null,
           "open": null,
           "edge": null,
@@ -1917,8 +1921,8 @@
             "Horizon",
             "Pac-12"
           ],
-          "predicted": 16.4,
-          "homeWinProbability": 0.932,
+          "predicted": 16.3,
+          "homeWinProbability": 0.931,
           "market": null,
           "open": null,
           "edge": null,
@@ -1938,8 +1942,8 @@
             "Am. East",
             "CAA"
           ],
-          "predicted": 2.0,
-          "homeWinProbability": 0.571,
+          "predicted": 2.2,
+          "homeWinProbability": 0.578,
           "market": null,
           "open": null,
           "edge": null,
@@ -1967,8 +1971,8 @@
             "NEC",
             "Patriot"
           ],
-          "predicted": 6.9,
-          "homeWinProbability": 0.736,
+          "predicted": 6.3,
+          "homeWinProbability": 0.718,
           "market": null,
           "open": null,
           "edge": null,
@@ -1996,7 +2000,7 @@
             "Big 12",
             "OVC"
           ],
-          "predicted": 25.5,
+          "predicted": 25.6,
           "homeWinProbability": 0.99,
           "market": null,
           "open": null,
@@ -2038,7 +2042,7 @@
             "Big Sky",
             "Mountain West"
           ],
-          "predicted": 14.2,
+          "predicted": 14.1,
           "homeWinProbability": 0.901,
           "market": null,
           "open": null,
@@ -2060,7 +2064,7 @@
             "SoCon"
           ],
           "predicted": 10.1,
-          "homeWinProbability": 0.821,
+          "homeWinProbability": 0.82,
           "market": null,
           "open": null,
           "edge": null,
@@ -2081,7 +2085,7 @@
             "MEAC"
           ],
           "predicted": 14.3,
-          "homeWinProbability": 0.902,
+          "homeWinProbability": 0.904,
           "market": null,
           "open": null,
           "edge": null,
@@ -2101,11 +2105,11 @@
             "A-10",
             "American"
           ],
-          "predicted": 1.6,
-          "homeWinProbability": 0.56,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 1.4,
+          "homeWinProbability": 0.551,
+          "market": 4.5,
+          "open": 3.5,
+          "edge": -2.1,
           "played": false,
           "tracked": {}
         },
@@ -2123,7 +2127,7 @@
             "WCC"
           ],
           "predicted": 18.5,
-          "homeWinProbability": 0.953,
+          "homeWinProbability": 0.954,
           "market": null,
           "open": null,
           "edge": null,
@@ -2172,7 +2176,7 @@
             "CAA",
             "Sun Belt"
           ],
-          "predicted": 5.1,
+          "predicted": 5.0,
           "homeWinProbability": 0.677,
           "market": null,
           "open": null,
@@ -2193,8 +2197,8 @@
             "CAA",
             "Patriot"
           ],
-          "predicted": 11.6,
-          "homeWinProbability": 0.854,
+          "predicted": 13.0,
+          "homeWinProbability": 0.882,
           "market": null,
           "open": null,
           "edge": null,
@@ -2223,7 +2227,7 @@
             "Sun Belt"
           ],
           "predicted": 8.3,
-          "homeWinProbability": 0.776,
+          "homeWinProbability": 0.774,
           "market": null,
           "open": null,
           "edge": null,
@@ -2244,7 +2248,7 @@
             "UAC"
           ],
           "predicted": -7.1,
-          "homeWinProbability": 0.26,
+          "homeWinProbability": 0.259,
           "market": null,
           "open": null,
           "edge": null,
@@ -2265,7 +2269,7 @@
             "Metro"
           ],
           "predicted": -1.9,
-          "homeWinProbability": 0.432,
+          "homeWinProbability": 0.431,
           "market": null,
           "open": null,
           "edge": null,
@@ -2285,7 +2289,7 @@
             "ASUN",
             "Big Ten"
           ],
-          "predicted": 22.6,
+          "predicted": 22.7,
           "homeWinProbability": 0.98,
           "market": null,
           "open": null,
@@ -2336,7 +2340,7 @@
             "MEAC"
           ],
           "predicted": 28.7,
-          "homeWinProbability": 0.995,
+          "homeWinProbability": 0.996,
           "market": null,
           "open": null,
           "edge": null,
@@ -2356,8 +2360,8 @@
             "Mountain West",
             "Southland"
           ],
-          "predicted": 30.9,
-          "homeWinProbability": 0.998,
+          "predicted": 30.8,
+          "homeWinProbability": 0.997,
           "market": null,
           "open": null,
           "edge": null,
@@ -2377,7 +2381,7 @@
             "ASUN",
             "Big 12"
           ],
-          "predicted": 37.9,
+          "predicted": 37.8,
           "homeWinProbability": 1.0,
           "market": null,
           "open": null,
@@ -2398,8 +2402,8 @@
             "Pac-12",
             "Southland"
           ],
-          "predicted": 20.1,
-          "homeWinProbability": 0.966,
+          "predicted": 20.2,
+          "homeWinProbability": 0.967,
           "market": null,
           "open": null,
           "edge": null,
@@ -2420,7 +2424,7 @@
             "MVC"
           ],
           "predicted": 2.1,
-          "homeWinProbability": 0.575,
+          "homeWinProbability": 0.574,
           "market": null,
           "open": null,
           "edge": null,
@@ -2448,8 +2452,8 @@
             "OVC",
             "SoCon"
           ],
-          "predicted": 14.8,
-          "homeWinProbability": 0.911,
+          "predicted": 14.9,
+          "homeWinProbability": 0.912,
           "market": null,
           "open": null,
           "edge": null,
@@ -2469,8 +2473,8 @@
             "ASUN",
             "Southland"
           ],
-          "predicted": -2.4,
-          "homeWinProbability": 0.415,
+          "predicted": -2.3,
+          "homeWinProbability": 0.419,
           "market": null,
           "open": null,
           "edge": null,
@@ -2491,7 +2495,7 @@
             "OVC"
           ],
           "predicted": 6.9,
-          "homeWinProbability": 0.734,
+          "homeWinProbability": 0.735,
           "market": null,
           "open": null,
           "edge": null,
@@ -2506,8 +2510,8 @@
     372960,
     375413,
     378144,
-    378143,
     375400,
+    378143,
     378136,
     375436
   ],
