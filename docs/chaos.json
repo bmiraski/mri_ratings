@@ -2,44 +2,8 @@
   "season": 2026,
   "current": {
     "partial": true,
-    "gamesPlayed": 31,
-    "missingPregame": 0,
-    "games": 31,
-    "upsets": 7,
-    "expectedUpsets": 8.892,
-    "z": -0.8332922603180946,
-    "shocks": [
-      {
-        "gameId": 401862838,
-        "winner": "Temple",
-        "loser": "Memphis",
-        "pregameWinProb": 0.11299999999999999,
-        "winnerScore": 35,
-        "loserScore": 31,
-        "homeScore": 31,
-        "awayScore": 35
-      },
-      {
-        "gameId": 401866471,
-        "winner": "Miami (OH)",
-        "loser": "Western Michigan",
-        "pregameWinProb": 0.263,
-        "winnerScore": 28,
-        "loserScore": 24,
-        "homeScore": 24,
-        "awayScore": 28
-      },
-      {
-        "gameId": 401871103,
-        "winner": "Southern Miss",
-        "loser": "Old Dominion",
-        "pregameWinProb": 0.399,
-        "winnerScore": 27,
-        "loserScore": 10,
-        "homeScore": 10,
-        "awayScore": 27
-      }
-    ]
+    "gamesPlayed": 0,
+    "expectedUpsets": 2.87
   },
   "archive": {
     "calibration": {
@@ -31735,6 +31699,79 @@
             ],
             "upsets": 12,
             "z": -0.2851514352063617
+          },
+          "13": {
+            "games": 69,
+            "upsets": 20,
+            "expectedUpsets": 19.622540845203144,
+            "z": -0.10293142995358635,
+            "shocks": [
+              {
+                "gameId": 401862838,
+                "winner": "Temple",
+                "loser": "Memphis",
+                "pregameWinProb": 0.10118220709918735,
+                "winnerScore": 35,
+                "loserScore": 31,
+                "homeScore": 31,
+                "awayScore": 35
+              },
+              {
+                "gameId": 401856757,
+                "winner": "Auburn",
+                "loser": "Alabama",
+                "pregameWinProb": 0.11155257039365729,
+                "winnerScore": 30,
+                "loserScore": 23,
+                "homeScore": 23,
+                "awayScore": 30
+              },
+              {
+                "gameId": 401858541,
+                "winner": "Washington",
+                "loser": "Oregon",
+                "pregameWinProb": 0.13150275681477486,
+                "winnerScore": 33,
+                "loserScore": 27,
+                "homeScore": 27,
+                "awayScore": 33
+              }
+            ],
+            "missingPregame": 0,
+            "final": true,
+            "reconstructed": false,
+            "fallout": {
+              "moved": 1.2518,
+              "gained": [
+                {
+                  "team": "Iowa",
+                  "change": 0.2547
+                },
+                {
+                  "team": "Indiana",
+                  "change": 0.1902
+                },
+                {
+                  "team": "USC",
+                  "change": 0.1598
+                }
+              ],
+              "lost": [
+                {
+                  "team": "Oregon",
+                  "change": -0.5243
+                },
+                {
+                  "team": "Alabama",
+                  "change": -0.2971
+                },
+                {
+                  "team": "UCLA",
+                  "change": -0.1958
+                }
+              ]
+            },
+            "percentile": 49.21
           }
         }
       }

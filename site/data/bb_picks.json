@@ -1756,7 +1756,12 @@
    "loggedAt": "2026-11-28T17:15:19Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Southeast Missouri State"
+   "team": "Southeast Missouri State",
+   "actual": 8.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 1.5,
+   "clv": 0.0
   },
   {
    "game_id": 372969,
@@ -1768,7 +1773,12 @@
    "loggedAt": "2026-11-28T17:15:19Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Brown"
+   "team": "Brown",
+   "actual": 11.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 2.5,
+   "clv": 0.0
   },
   {
    "game_id": 372962,
@@ -1803,6 +1813,90 @@
    "units": 0.909,
    "close": -1.5,
    "clv": 0.0
+  },
+  {
+   "game_id": 375437,
+   "day": "2026-11-29",
+   "home": "SIU Edwardsville",
+   "away": "UTSA",
+   "predicted": 6.5,
+   "taken": -1.5,
+   "loggedAt": "2026-11-29T17:14:18Z",
+   "strategy": "dog",
+   "side": "home",
+   "team": "SIU Edwardsville"
+  },
+  {
+   "game_id": 378159,
+   "day": "2026-11-29",
+   "home": "Fresno State",
+   "away": "South Dakota State",
+   "predicted": -2.4,
+   "taken": 1.5,
+   "loggedAt": "2026-11-29T17:14:18Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "South Dakota State"
+  },
+  {
+   "game_id": 375443,
+   "day": "2026-11-29",
+   "home": "New Mexico",
+   "away": "Utah State",
+   "predicted": -9.2,
+   "taken": 1.5,
+   "loggedAt": "2026-11-29T17:14:18Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Utah State"
+  },
+  {
+   "game_id": 375468,
+   "day": "2026-11-29",
+   "home": "Bryant",
+   "away": "Iona",
+   "predicted": -2.0,
+   "taken": 1.5,
+   "loggedAt": "2026-11-29T17:14:18Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Iona"
+  },
+  {
+   "game_id": 375458,
+   "day": "2026-11-29",
+   "home": "UMass Lowell",
+   "away": "Radford",
+   "predicted": -0.1,
+   "taken": 1.5,
+   "loggedAt": "2026-11-29T17:14:18Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Radford"
+  },
+  {
+   "game_id": 378153,
+   "day": "2026-11-29",
+   "home": "Massachusetts",
+   "away": "Loyola Chicago",
+   "predicted": 1.0,
+   "taken": -2.5,
+   "loggedAt": "2026-11-29T17:14:18Z",
+   "strategy": "dog",
+   "side": "home",
+   "team": "Massachusetts"
+  },
+  {
+   "game_id": 375450,
+   "day": "2026-11-29",
+   "home": "Colgate",
+   "away": "Merrimack",
+   "predicted": 3.1,
+   "taken": -1.5,
+   "loggedAt": "2026-11-29T17:14:18Z",
+   "strategy": "dog",
+   "side": "home",
+   "team": "Colgate"
   }
  ]
 }
