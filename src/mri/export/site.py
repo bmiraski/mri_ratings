@@ -3598,18 +3598,10 @@ def gameday_page(payload: dict) -> str:
   <p class="muted">Those weeks were announced before this page existed and were not used to fit anything, which makes them the one live test. Early-season stops
   lean on preseason reputation more than the model does; it was built for Week 8 on.</p>""" if misses else ""
 
-    body = f"""
-  <article class="prose wide">
-  <h1>Where will College GameDay be?</h1>
-  <p class="lead">A guess, for fun. ESPN announces each week's location the Monday before, so as of Week {g['week']} the show's stops through Week {last_known} are known.
-  Here is the rest, from what has won the show's attention in past seasons and what the season simulation says about who will be ranked where.
-  Not an official anything, and not a ranking.</p>
-
-  <h2>Confirmed</h2>
-  <div class="tablewrap"><table class="slate"><thead><tr><th>Wk</th><th>Date</th><th>Game</th><th>Site</th></tr></thead>
-    <tbody>{confirmed}</tbody></table></div>
-
-  <h2>The forecast</h2>
+    # Once championship week is announced there is nothing left to forecast.
+    if open_weeks:
+        lead = "Here is the rest, from what has won the show's attention in past seasons and what the season simulation says about who will be ranked where."
+        forecast_section = f"""<h2>The forecast</h2>
   <p class="hint">Each row is a game's chance of being the one, out of every game that week, averaged over {g['sims']:,} simulated
   seasons. The rankings in those seasons come from the same résumé-heavy blend the {sim_ref}
   uses for the committee. About {g['model']['otherRate']:.0%} of the time, every week, the show goes somewhere that is not an FBS game at all.</p>
@@ -3617,7 +3609,23 @@ def gameday_page(payload: dict) -> str:
 
   <h2>Who is likely to host from here</h2>
   <div class="tablewrap"><table><thead><tr><th>Team</th><th class="num">Hosts at least once, {span}</th>
-    <th class="num">Plays in a stop at least once</th></tr></thead><tbody>{sites}</tbody></table></div>
+    <th class="num">Plays in a stop at least once</th></tr></thead><tbody>{sites}</tbody></table></div>"""
+    else:
+        lead = "Every stop through championship week has been announced, so there is nothing left to forecast but Army&ndash;Navy."
+        forecast_section = ""
+
+    body = f"""
+  <article class="prose wide">
+  <h1>Where will College GameDay be?</h1>
+  <p class="lead">A guess, for fun. ESPN announces each week's location the Monday before, so as of Week {g['week']} the show's stops through Week {last_known} are known.
+  {lead}
+  Not an official anything, and not a ranking.</p>
+
+  <h2>Confirmed</h2>
+  <div class="tablewrap"><table class="slate"><thead><tr><th>Wk</th><th>Date</th><th>Game</th><th>Site</th></tr></thead>
+    <tbody>{confirmed}</tbody></table></div>
+
+  {forecast_section}
 
   <h2>Army&ndash;Navy</h2>
   <p>GameDay went to Army&ndash;Navy every year from 2014 to 2021 and has not since. We give it about {_pct(an['estimate'])}
@@ -3638,7 +3646,7 @@ def gameday_page(payload: dict) -> str:
   <p class="muted">Past locations from NCAA.com's history of the show; announcements from ESPN.</p>
   </article>"""
     return page(f"College GameDay forecast — MRI {season_text(payload)}", body, payload,
-                description="Where will ESPN's College GameDay be? A forecast for the weeks not yet announced.")
+                description="Where will ESPN's College GameDay be? Announced stops and a forecast for any still to come.")
 
 
 # The award's mark is site/assets/brand/hidden-heisman.png, derived for the web by scripts/build_brand_assets.py and

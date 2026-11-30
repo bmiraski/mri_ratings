@@ -11,6 +11,7 @@ import pytest
 
 from mri.export import gamedaydata, site
 from mri.gameday import features, forecast, history, model
+from mri.sim import season
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / "data" / "gameday_locations.json").read_text())
@@ -125,7 +126,10 @@ def test_the_announced_weeks_are_consecutive_and_have_hosts_in_the_game() -> Non
     weeks = [a["week"] for a in DATA["announced2026"]]
     assert weeks == list(range(1, len(weeks) + 1))
     for a in DATA["announced2026"]:
-        assert a["host"] in a["teams"]
+        if a["week"] == season.CHAMPIONSHIP_WEEK:      # a title game is at a neutral site
+            assert a["host"] is None
+        else:
+            assert a["host"] in a["teams"]
 
 
 def test_hosts_by_week_counts_only_earlier_announced_hosts() -> None:

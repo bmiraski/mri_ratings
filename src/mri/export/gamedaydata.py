@@ -97,7 +97,8 @@ def build(year: int, payload: dict, *, sims: int = forecast.DEFAULT_SIMS) -> dic
     dates.setdefault(last, dates.get(last - 1, dates[max(dates)]) + dt.timedelta(days=7))
 
     ahead = [w for w in range(max(done, default=0) + 1, last + 1)]
-    checked = [w for w in sorted(done) if w >= first_open]
+    # Championship week is forecast by conference, so there is no matchup to score an announcement against.
+    checked = [w for w in sorted(done) if first_open <= w < last]
     home_field = float(payload["homeField"])
     context = _context(year, data, names)
     context["hostedBefore"] = history.hosts_by_week(announced, range(1, last + 1))

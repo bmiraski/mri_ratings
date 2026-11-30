@@ -1292,6 +1292,16 @@ def test_the_gameday_misses_section_appears_only_when_the_model_missed(with_game
     assert "What we got wrong" in site.gameday_page(second)
 
 
+def test_the_gameday_page_drops_the_forecast_once_every_week_is_announced(with_gameday) -> None:
+    done = json.loads(json.dumps(with_gameday))
+    teams = done["gameday"]["announced"][0]["teams"]
+    done["gameday"]["announced"].append({"week": 14, "date": "2026-12-05", "city": "Atlanta, GA", "teams": teams, "host": None})
+    done["gameday"].update(weeks=[], sites=[], check=[])
+    text = site.gameday_page(done)
+    assert "Atlanta, GA" in text and "nothing left to forecast" in text
+    assert "The forecast" not in text and "Who is likely to host" not in text
+
+
 def test_the_gameday_page_links_only_to_pages_that_exist(with_gameday) -> None:
     without_sim = {k: v for k, v in with_gameday.items() if k != "sim"}
     assert 'href="simulation.html"' not in site.gameday_page(without_sim)
