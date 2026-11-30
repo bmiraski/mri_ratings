@@ -11,8 +11,8 @@
           "week": 14,
           "date": "2026-12-04",
           "dateLabel": "Fri, Dec 4",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
           "home": "Liberty",
           "away": "Jacksonville State",
           "neutral": false,
@@ -21,16 +21,16 @@
           "played": false,
           "market": 13.5,
           "open": 12.5,
-          "total": 52.5,
+          "total": 51.5,
           "edge": 0.2,
           "flagged": false,
           "stake": {
             "side": "home",
-            "ifWin": 0.0419,
-            "ifLose": 0.0051,
-            "swing": 0.0368,
+            "ifWin": 0.0392,
+            "ifLose": 0.0032,
+            "swing": 0.036,
             "team": "Liberty",
-            "now": 0.034
+            "now": 0.0314
           }
         },
         {
@@ -46,13 +46,18 @@
           "predicted": 4.1,
           "homeWinProbability": 0.599,
           "played": false,
+          "market": 3.0,
+          "open": 3.5,
+          "total": 51.5,
+          "edge": 0.6,
+          "flagged": false,
           "stake": {
             "side": "away",
-            "ifWin": 0.023,
-            "ifLose": 0.0032,
-            "swing": 0.0198,
+            "ifWin": 0.0226,
+            "ifLose": 0.0033,
+            "swing": 0.0193,
             "team": "Louisiana Tech",
-            "now": 0.0112
+            "now": 0.0111
           }
         },
         {
@@ -70,16 +75,16 @@
           "played": false,
           "market": 2.5,
           "open": 2.5,
-          "total": 60.5,
+          "total": 61.5,
           "edge": 2.0,
           "flagged": false,
           "stake": {
             "side": "away",
-            "ifWin": 0.8379,
-            "ifLose": 0.5416,
-            "swing": 0.2963,
+            "ifWin": 0.8221,
+            "ifLose": 0.5356,
+            "swing": 0.2865,
             "team": "Texas Tech",
-            "now": 0.6583
+            "now": 0.6486
           }
         },
         {
@@ -102,11 +107,38 @@
           "flagged": false,
           "stake": {
             "side": "home",
-            "ifWin": 0.7325,
-            "ifLose": 0.4201,
-            "swing": 0.3124,
+            "ifWin": 0.725,
+            "ifLose": 0.4236,
+            "swing": 0.3014,
             "team": "Boise State",
-            "now": 0.686
+            "now": 0.6824
+          }
+        },
+        {
+          "id": 401874049,
+          "week": 14,
+          "date": "2026-12-04",
+          "dateLabel": "Fri, Dec 4",
+          "time": "9:00\u202fPM ET",
+          "sort": "2100",
+          "home": "New Mexico",
+          "away": "North Dakota State",
+          "neutral": false,
+          "predicted": 11.5,
+          "homeWinProbability": 0.758,
+          "played": false,
+          "market": 7.0,
+          "open": 7.0,
+          "total": 40.5,
+          "edge": 4.5,
+          "flagged": true,
+          "stake": {
+            "side": "home",
+            "ifWin": 0.0398,
+            "ifLose": 0.0042,
+            "swing": 0.0356,
+            "team": "New Mexico",
+            "now": 0.0312
           }
         }
       ]
@@ -128,18 +160,18 @@
           "predicted": 5.8,
           "homeWinProbability": 0.638,
           "played": false,
-          "market": 3.0,
+          "market": 3.5,
           "open": 3.0,
           "total": 58.5,
           "edge": 2.8,
           "flagged": false,
           "stake": {
             "side": "away",
-            "ifWin": 0.8577,
-            "ifLose": 0.5589,
-            "swing": 0.2988,
+            "ifWin": 0.8703,
+            "ifLose": 0.5639,
+            "swing": 0.3064,
             "team": "Wake Forest",
-            "now": 0.6681
+            "now": 0.6759
           }
         },
         {
@@ -155,13 +187,18 @@
           "predicted": -10.9,
           "homeWinProbability": 0.254,
           "played": false,
+          "market": -7.5,
+          "open": -7.5,
+          "total": 49.5,
+          "edge": -3.4,
+          "flagged": true,
           "stake": {
             "side": "away",
-            "ifWin": 0.0012,
+            "ifWin": 0.0013,
             "ifLose": 0.0,
-            "swing": 0.0012,
+            "swing": 0.0013,
             "team": "Toledo",
-            "now": 0.0009
+            "now": 0.001
           }
         },
         {
@@ -183,12 +220,12 @@
           "edge": -3.2,
           "flagged": true,
           "stake": {
-            "side": "home",
-            "ifWin": 1.0,
-            "ifLose": 0.9975,
-            "swing": 0.0025,
-            "team": "Georgia",
-            "now": 0.9991
+            "side": "away",
+            "ifWin": 0.9997,
+            "ifLose": 0.9978,
+            "swing": 0.0019,
+            "team": "Texas",
+            "now": 0.9985
           }
         },
         {
@@ -204,13 +241,18 @@
           "predicted": -6.6,
           "homeWinProbability": 0.345,
           "played": false,
+          "market": -14.0,
+          "open": -13.5,
+          "total": 38.5,
+          "edge": 6.9,
+          "flagged": true,
           "stake": {
-            "side": "away",
-            "ifWin": 0.8286,
-            "ifLose": 0.5342,
-            "swing": 0.2944,
-            "team": "Indiana",
-            "now": 0.7265
+            "side": "home",
+            "ifWin": 0.5869,
+            "ifLose": 0.302,
+            "swing": 0.2849,
+            "team": "UCLA",
+            "now": 0.4007
           }
         },
         {
@@ -228,16 +270,16 @@
           "played": false,
           "market": 7.5,
           "open": 7.5,
-          "total": 53.5,
+          "total": 54.5,
           "edge": -3.4,
           "flagged": true,
           "stake": {
             "side": "home",
-            "ifWin": 0.3123,
-            "ifLose": 0.1027,
-            "swing": 0.2096,
+            "ifWin": 0.3088,
+            "ifLose": 0.0994,
+            "swing": 0.2094,
             "team": "UTSA",
-            "now": 0.2282
+            "now": 0.2254
           }
         }
       ]
@@ -246,12 +288,12 @@
   "results": [],
   "fcs": [],
   "watch": [
-    401869542,
     401858318,
+    401869542,
     401869533,
     401869534,
     401869532
   ],
-  "flagged": 2,
-  "games": 9
+  "flagged": 5,
+  "games": 10
 }

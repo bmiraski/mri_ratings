@@ -3,7 +3,7 @@
   "current": {
     "partial": true,
     "gamesPlayed": 0,
-    "expectedUpsets": 2.87
+    "expectedUpsets": 3.12
   },
   "archive": {
     "calibration": {
@@ -31116,6 +31116,79 @@
             "upsets": 19,
             "z": 0.28015342638063484
           },
+          "13": {
+            "expectedUpsets": 19.622540845203144,
+            "fallout": {
+              "gained": [
+                {
+                  "change": 0.2547,
+                  "team": "Iowa"
+                },
+                {
+                  "change": 0.1902,
+                  "team": "Indiana"
+                },
+                {
+                  "change": 0.1598,
+                  "team": "USC"
+                }
+              ],
+              "lost": [
+                {
+                  "change": -0.5243,
+                  "team": "Oregon"
+                },
+                {
+                  "change": -0.2971,
+                  "team": "Alabama"
+                },
+                {
+                  "change": -0.1958,
+                  "team": "UCLA"
+                }
+              ],
+              "moved": 1.2518
+            },
+            "final": true,
+            "games": 69,
+            "missingPregame": 0,
+            "percentile": 49.21,
+            "reconstructed": false,
+            "shocks": [
+              {
+                "awayScore": 35,
+                "gameId": 401862838,
+                "homeScore": 31,
+                "loser": "Memphis",
+                "loserScore": 31,
+                "pregameWinProb": 0.10118220709918735,
+                "winner": "Temple",
+                "winnerScore": 35
+              },
+              {
+                "awayScore": 30,
+                "gameId": 401856757,
+                "homeScore": 23,
+                "loser": "Alabama",
+                "loserScore": 23,
+                "pregameWinProb": 0.11155257039365729,
+                "winner": "Auburn",
+                "winnerScore": 30
+              },
+              {
+                "awayScore": 33,
+                "gameId": 401858541,
+                "homeScore": 27,
+                "loser": "Oregon",
+                "loserScore": 27,
+                "pregameWinProb": 0.13150275681477486,
+                "winner": "Washington",
+                "winnerScore": 33
+              }
+            ],
+            "upsets": 20,
+            "z": -0.10293142995358635
+          },
           "2": {
             "expectedUpsets": 12.937631957203852,
             "fallout": {
@@ -31699,79 +31772,6 @@
             ],
             "upsets": 12,
             "z": -0.2851514352063617
-          },
-          "13": {
-            "games": 69,
-            "upsets": 20,
-            "expectedUpsets": 19.622540845203144,
-            "z": -0.10293142995358635,
-            "shocks": [
-              {
-                "gameId": 401862838,
-                "winner": "Temple",
-                "loser": "Memphis",
-                "pregameWinProb": 0.10118220709918735,
-                "winnerScore": 35,
-                "loserScore": 31,
-                "homeScore": 31,
-                "awayScore": 35
-              },
-              {
-                "gameId": 401856757,
-                "winner": "Auburn",
-                "loser": "Alabama",
-                "pregameWinProb": 0.11155257039365729,
-                "winnerScore": 30,
-                "loserScore": 23,
-                "homeScore": 23,
-                "awayScore": 30
-              },
-              {
-                "gameId": 401858541,
-                "winner": "Washington",
-                "loser": "Oregon",
-                "pregameWinProb": 0.13150275681477486,
-                "winnerScore": 33,
-                "loserScore": 27,
-                "homeScore": 27,
-                "awayScore": 33
-              }
-            ],
-            "missingPregame": 0,
-            "final": true,
-            "reconstructed": false,
-            "fallout": {
-              "moved": 1.2518,
-              "gained": [
-                {
-                  "team": "Iowa",
-                  "change": 0.2547
-                },
-                {
-                  "team": "Indiana",
-                  "change": 0.1902
-                },
-                {
-                  "team": "USC",
-                  "change": 0.1598
-                }
-              ],
-              "lost": [
-                {
-                  "team": "Oregon",
-                  "change": -0.5243
-                },
-                {
-                  "team": "Alabama",
-                  "change": -0.2971
-                },
-                {
-                  "team": "UCLA",
-                  "change": -0.1958
-                }
-              ]
-            },
-            "percentile": 49.21
           }
         }
       }
