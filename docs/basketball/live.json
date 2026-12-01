@@ -3,8 +3,8 @@
  "season": 2027,
  "week": null,
  "date": "2026-12-01",
- "updated": "2026-12-01T23:01:37Z",
- "updatedLabel": "6:01 PM ET",
+ "updated": "2026-12-01T23:06:43Z",
+ "updatedLabel": "6:06 PM ET",
  "games": {
   "375503": {
    "status": "completed",
@@ -19,13 +19,24 @@
   },
   "372996": {
    "status": "in_progress",
-   "label": "Half",
-   "period": 1,
-   "clock": "0:00",
-   "home": 26,
-   "away": 27,
+   "label": "2nd 17:16",
+   "period": 2,
+   "clock": "17:16",
+   "home": 33,
+   "away": 35,
    "possession": null,
-   "homeWinProbability": 0.71,
+   "homeWinProbability": 0.639,
+   "upset": "Boston College leads; the model gave them 17% before tip-off"
+  },
+  "372978": {
+   "status": "in_progress",
+   "label": "1st 19:44",
+   "period": 1,
+   "clock": "19:44",
+   "home": 3,
+   "away": 0,
+   "possession": null,
+   "homeWinProbability": 0.576,
    "upset": null
   }
  }
