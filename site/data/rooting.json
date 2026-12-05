@@ -1,69 +1,37 @@
 {
  "season": 2026,
  "week": 14,
- "generated": "2026-12-04T17:28:41Z",
+ "generated": "2026-12-05T17:32:05Z",
  "sims": 10000,
- "games": 10,
- "seconds": 14.3,
+ "games": 3,
+ "seconds": 3.7,
  "teams": {
   "Georgia": {
-   "playoff": 0.9999,
-   "conferenceTitle": 0.7136,
+   "playoff": 0.9996,
+   "conferenceTitle": 0.7128,
    "basis": null,
    "games": [],
    "message": "Your fate is in your own hands this week."
   },
   "Notre Dame": {
-   "playoff": 0.9721,
+   "playoff": 0.9711,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Texas": {
-   "playoff": 0.9983,
-   "conferenceTitle": 0.1725,
+   "playoff": 0.9986,
+   "conferenceTitle": 0.1722,
    "basis": null,
    "games": [],
    "message": "Your fate is in your own hands this week."
   },
   "Ohio State": {
-   "playoff": 0.3244,
+   "playoff": 0.3353,
    "conferenceTitle": 0.0,
    "basis": "playoff",
    "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.3324,
-     "ifNot": 0.3123,
-     "delta": 0.0201,
-     "playoffDelta": 0.0201,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0008
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.3287,
-     "ifNot": 0.3135,
-     "delta": 0.0152,
-     "playoffDelta": 0.0152,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0016
-    },
     {
      "gameId": 401869534,
      "home": "Indiana",
@@ -71,158 +39,44 @@
      "kickoff": "2026-12-06T01:00:00.000Z",
      "neutral": true,
      "rootFor": "Indiana",
-     "rootForWinProb": 0.655,
+     "rootForWinProb": 0.654,
      "upsetNeeded": false,
-     "ifRoot": 0.325,
-     "ifNot": 0.319,
+     "ifRoot": 0.3383,
+     "ifNot": 0.3323,
      "delta": 0.006,
      "playoffDelta": 0.006,
      "confTitleDelta": 0.0,
-     "byeDelta": 0.0007
+     "byeDelta": 0.0009
     }
    ],
    "message": null
   },
   "Alabama": {
-   "playoff": 0.666,
+   "playoff": 0.6526,
    "conferenceTitle": 0.0,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.6714,
-     "ifNot": 0.6528,
-     "delta": 0.0186,
-     "playoffDelta": 0.0186,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0085
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.6705,
-     "ifNot": 0.6562,
-     "delta": 0.0143,
-     "playoffDelta": 0.0143,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0097
-    }
-   ],
-   "message": null
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
   },
   "Miami (FL)": {
-   "playoff": 0.9183,
-   "conferenceTitle": 0.6273,
+   "playoff": 0.9242,
+   "conferenceTitle": 0.6335,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Tennessee": {
-   "playoff": 0.8621,
-   "conferenceTitle": 0.1139,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.8659,
-     "ifNot": 0.8546,
-     "delta": 0.0113,
-     "playoffDelta": 0.0113,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0281
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.8643,
-     "ifNot": 0.856,
-     "delta": 0.0083,
-     "playoffDelta": 0.0083,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0245
-    }
-   ],
-   "message": null
+   "playoff": 0.8638,
+   "conferenceTitle": 0.115,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
   },
   "Oregon": {
-   "playoff": 0.1962,
+   "playoff": 0.2051,
    "conferenceTitle": 0.0,
    "basis": "playoff",
    "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.2014,
-     "ifNot": 0.1854,
-     "delta": 0.016,
-     "playoffDelta": 0.016,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.001
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.2008,
-     "ifNot": 0.1881,
-     "delta": 0.0127,
-     "playoffDelta": 0.0127,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.001
-    },
-    {
-     "gameId": 401869542,
-     "home": "Boise State",
-     "away": "San Diego State",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": false,
-     "rootFor": "Boise State",
-     "rootForWinProb": 0.854,
-     "upsetNeeded": false,
-     "ifRoot": 0.198,
-     "ifNot": 0.1869,
-     "delta": 0.0111,
-     "playoffDelta": 0.0111,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0005
-    },
     {
      "gameId": 401869534,
      "home": "Indiana",
@@ -230,70 +84,37 @@
      "kickoff": "2026-12-06T01:00:00.000Z",
      "neutral": true,
      "rootFor": "UCLA",
-     "rootForWinProb": 0.345,
+     "rootForWinProb": 0.346,
      "upsetNeeded": true,
-     "ifRoot": 0.2004,
-     "ifNot": 0.1929,
-     "delta": 0.0075,
-     "playoffDelta": 0.0075,
+     "ifRoot": 0.2092,
+     "ifNot": 0.2028,
+     "delta": 0.0064,
+     "playoffDelta": 0.0064,
      "confTitleDelta": 0.0,
-     "byeDelta": 0.0003
+     "byeDelta": 0.0006
     }
    ],
    "message": null
   },
   "Utah": {
-   "playoff": 0.9716,
-   "conferenceTitle": 0.6164,
+   "playoff": 0.9927,
+   "conferenceTitle": 0.5963,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "LSU": {
-   "playoff": 0.0408,
+   "playoff": 0.0398,
    "conferenceTitle": 0.0,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.0435,
-     "ifNot": 0.0372,
-     "delta": 0.0063,
-     "playoffDelta": 0.0063,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    }
-   ],
-   "message": null
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
   },
   "Indiana": {
-   "playoff": 0.7264,
-   "conferenceTitle": 0.4119,
+   "playoff": 0.7278,
+   "conferenceTitle": 0.4057,
    "basis": "playoff",
    "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.7314,
-     "ifNot": 0.7202,
-     "delta": 0.0112,
-     "playoffDelta": 0.0112,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0153
-    },
     {
      "gameId": 401869532,
      "home": "UTSA",
@@ -303,438 +124,109 @@
      "rootFor": "North Texas",
      "rootForWinProb": 0.402,
      "upsetNeeded": true,
-     "ifRoot": 0.7314,
-     "ifNot": 0.7237,
-     "delta": 0.0077,
-     "playoffDelta": 0.0077,
+     "ifRoot": 0.7322,
+     "ifNot": 0.7247,
+     "delta": 0.0075,
+     "playoffDelta": 0.0075,
      "confTitleDelta": 0.0,
-     "byeDelta": 0.0053
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.7285,
-     "ifNot": 0.7212,
-     "delta": 0.0073,
-     "playoffDelta": 0.0073,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0142
+     "byeDelta": 0.0071
     }
    ],
    "message": null
   },
   "Ole Miss": {
-   "playoff": 0.1502,
-   "conferenceTitle": 0.0,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.155,
-     "ifNot": 0.1419,
-     "delta": 0.0131,
-     "playoffDelta": 0.0131,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0009
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.1535,
-     "ifNot": 0.1433,
-     "delta": 0.0102,
-     "playoffDelta": 0.0102,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0005
-    }
-   ],
-   "message": null
-  },
-  "USC": {
-   "playoff": 0.2998,
-   "conferenceTitle": 0.0,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.3076,
-     "ifNot": 0.2865,
-     "delta": 0.0211,
-     "playoffDelta": 0.0211,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.002
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.3036,
-     "ifNot": 0.2898,
-     "delta": 0.0138,
-     "playoffDelta": 0.0138,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0008
-    },
-    {
-     "gameId": 401869534,
-     "home": "Indiana",
-     "away": "UCLA",
-     "kickoff": "2026-12-06T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "UCLA",
-     "rootForWinProb": 0.345,
-     "upsetNeeded": true,
-     "ifRoot": 0.3041,
-     "ifNot": 0.2986,
-     "delta": 0.0055,
-     "playoffDelta": 0.0055,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0003
-    }
-   ],
-   "message": null
-  },
-  "Wake Forest": {
-   "playoff": 0.6745,
-   "conferenceTitle": 0.3727,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.6783,
-     "ifNot": 0.6689,
-     "delta": 0.0094,
-     "playoffDelta": 0.0094,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0139
-    }
-   ],
-   "message": null
-  },
-  "Iowa": {
-   "playoff": 0.5739,
-   "conferenceTitle": 0.3422,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.5777,
-     "ifNot": 0.5654,
-     "delta": 0.0123,
-     "playoffDelta": 0.0123,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0058
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.5766,
-     "ifNot": 0.5676,
-     "delta": 0.009,
-     "playoffDelta": 0.009,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0051
-    }
-   ],
-   "message": null
-  },
-  "Texas Tech": {
-   "playoff": 0.6484,
-   "conferenceTitle": 0.3836,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.6503,
-     "ifNot": 0.645,
-     "delta": 0.0053,
-     "playoffDelta": 0.0053,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0133
-    }
-   ],
-   "message": null
-  },
-  "Oklahoma": {
-   "playoff": 0.187,
-   "conferenceTitle": 0.0,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.1917,
-     "ifNot": 0.1767,
-     "delta": 0.015,
-     "playoffDelta": 0.015,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0003
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.19,
-     "ifNot": 0.1776,
-     "delta": 0.0124,
-     "playoffDelta": 0.0124,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.001
-    },
-    {
-     "gameId": 401874049,
-     "home": "New Mexico",
-     "away": "North Dakota State",
-     "kickoff": "2026-12-05T02:00:00.000Z",
-     "neutral": false,
-     "rootFor": "New Mexico",
-     "rootForWinProb": 0.758,
-     "upsetNeeded": false,
-     "ifRoot": 0.1884,
-     "ifNot": 0.1787,
-     "delta": 0.0097,
-     "playoffDelta": 0.0097,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0003
-    }
-   ],
-   "message": null
-  },
-  "BYU": {
-   "playoff": 0.2317,
-   "conferenceTitle": 0.0,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.2381,
-     "ifNot": 0.2188,
-     "delta": 0.0193,
-     "playoffDelta": 0.0193,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0007
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.2314,
-     "ifNot": 0.225,
-     "delta": 0.0064,
-     "playoffDelta": 0.0064,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0002
-    }
-   ],
-   "message": null
-  },
-  "Florida": {
-   "playoff": 0.0817,
-   "conferenceTitle": 0.0,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.0842,
-     "ifNot": 0.0748,
-     "delta": 0.0094,
-     "playoffDelta": 0.0094,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0001
-    },
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.0849,
-     "ifNot": 0.0763,
-     "delta": 0.0086,
-     "playoffDelta": 0.0086,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    }
-   ],
-   "message": null
-  },
-  "Louisville": {
-   "playoff": 0.0011,
+   "playoff": 0.1554,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "Missouri": {
+  "USC": {
+   "playoff": 0.3032,
+   "conferenceTitle": 0.0,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "Wake Forest": {
+   "playoff": 0.6765,
+   "conferenceTitle": 0.3665,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "Iowa": {
+   "playoff": 0.5726,
+   "conferenceTitle": 0.3481,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "Texas Tech": {
+   "playoff": 0.5868,
+   "conferenceTitle": 0.4037,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "Oklahoma": {
+   "playoff": 0.1882,
+   "conferenceTitle": 0.0,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "BYU": {
+   "playoff": 0.2322,
+   "conferenceTitle": 0.0,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "Florida": {
+   "playoff": 0.0941,
+   "conferenceTitle": 0.0,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "Louisville": {
    "playoff": 0.0013,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
+  "Missouri": {
+   "playoff": 0.0018,
+   "conferenceTitle": 0.0,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
   "UCLA": {
-   "playoff": 0.3998,
-   "conferenceTitle": 0.2459,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869533,
-     "home": "Utah",
-     "away": "Texas Tech",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Utah",
-     "rootForWinProb": 0.608,
-     "upsetNeeded": false,
-     "ifRoot": 0.4025,
-     "ifNot": 0.3922,
-     "delta": 0.0103,
-     "playoffDelta": 0.0103,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.003
-    },
-    {
-     "gameId": 401869542,
-     "home": "Boise State",
-     "away": "San Diego State",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": false,
-     "rootFor": "San Diego State",
-     "rootForWinProb": 0.146,
-     "upsetNeeded": true,
-     "ifRoot": 0.4049,
-     "ifNot": 0.3989,
-     "delta": 0.006,
-     "playoffDelta": 0.006,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0012
-    },
-    {
-     "gameId": 401858318,
-     "home": "Miami (FL)",
-     "away": "Wake Forest",
-     "kickoff": "2026-12-05T17:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Miami (FL)",
-     "rootForWinProb": 0.638,
-     "upsetNeeded": false,
-     "ifRoot": 0.4014,
-     "ifNot": 0.3955,
-     "delta": 0.0059,
-     "playoffDelta": 0.0059,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0041
-    }
-   ],
-   "message": null
+   "playoff": 0.4053,
+   "conferenceTitle": 0.2462,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
   },
   "Arizona": {
-   "playoff": 0.0034,
+   "playoff": 0.0036,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Nebraska": {
-   "playoff": 0.0,
+   "playoff": 0.0002,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Auburn": {
-   "playoff": 0.0314,
+   "playoff": 0.0275,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -748,14 +240,14 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Northwestern": {
-   "playoff": 0.0001,
+   "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Wisconsin": {
-   "playoff": 0.0004,
+   "playoff": 0.0008,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -769,7 +261,7 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Washington": {
-   "playoff": 0.003,
+   "playoff": 0.002,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -783,7 +275,7 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Houston": {
-   "playoff": 0.006,
+   "playoff": 0.0062,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -797,15 +289,15 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Kentucky": {
-   "playoff": 0.0302,
+   "playoff": 0.0317,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Boise State": {
-   "playoff": 0.6824,
-   "conferenceTitle": 0.7655,
+   "playoff": 0.7275,
+   "conferenceTitle": 0.7645,
    "basis": "playoff",
    "games": [
     {
@@ -817,58 +309,10 @@
      "rootFor": "North Texas",
      "rootForWinProb": 0.402,
      "upsetNeeded": true,
-     "ifRoot": 0.7666,
-     "ifNot": 0.6262,
-     "delta": 0.1404,
-     "playoffDelta": 0.1404,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    },
-    {
-     "gameId": 401869535,
-     "home": "Liberty",
-     "away": "Jacksonville State",
-     "kickoff": "2026-12-04T23:00:00.000Z",
-     "neutral": false,
-     "rootFor": "Jacksonville State",
-     "rootForWinProb": 0.22,
-     "upsetNeeded": true,
-     "ifRoot": 0.6996,
-     "ifNot": 0.679,
-     "delta": 0.0206,
-     "playoffDelta": 0.0206,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    },
-    {
-     "gameId": 401874049,
-     "home": "New Mexico",
-     "away": "North Dakota State",
-     "kickoff": "2026-12-05T02:00:00.000Z",
-     "neutral": false,
-     "rootFor": "North Dakota State",
-     "rootForWinProb": 0.242,
-     "upsetNeeded": true,
-     "ifRoot": 0.6951,
-     "ifNot": 0.6784,
-     "delta": 0.0167,
-     "playoffDelta": 0.0167,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    },
-    {
-     "gameId": 401869546,
-     "home": "Georgia Southern",
-     "away": "Louisiana Tech",
-     "kickoff": "2026-12-05T00:00:00.000Z",
-     "neutral": false,
-     "rootFor": "Georgia Southern",
-     "rootForWinProb": 0.599,
-     "upsetNeeded": false,
-     "ifRoot": 0.687,
-     "ifNot": 0.6768,
-     "delta": 0.0102,
-     "playoffDelta": 0.0102,
+     "ifRoot": 0.8259,
+     "ifNot": 0.6708,
+     "delta": 0.1551,
+     "playoffDelta": 0.1551,
      "confTitleDelta": 0.0,
      "byeDelta": 0.0
     }
@@ -924,16 +368,16 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "TCU": {
-   "playoff": 0.0,
-   "conferenceTitle": 0.0,
+  "Texas State": {
+   "playoff": 0.0025,
+   "conferenceTitle": 0.162,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "Texas State": {
-   "playoff": 0.0035,
-   "conferenceTitle": 0.1595,
+  "TCU": {
+   "playoff": 0.0,
+   "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -945,46 +389,6 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "New Mexico": {
-   "playoff": 0.0312,
-   "conferenceTitle": 0.8079,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869542,
-     "home": "Boise State",
-     "away": "San Diego State",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": false,
-     "rootFor": "San Diego State",
-     "rootForWinProb": 0.146,
-     "upsetNeeded": true,
-     "ifRoot": 0.0659,
-     "ifNot": 0.0252,
-     "delta": 0.0407,
-     "playoffDelta": 0.0407,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    },
-    {
-     "gameId": 401869532,
-     "home": "UTSA",
-     "away": "North Texas",
-     "kickoff": "2026-12-06T01:00:00.000Z",
-     "neutral": false,
-     "rootFor": "North Texas",
-     "rootForWinProb": 0.402,
-     "upsetNeeded": true,
-     "ifRoot": 0.0426,
-     "ifNot": 0.0252,
-     "delta": 0.0174,
-     "playoffDelta": 0.0174,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    }
-   ],
-   "message": null
-  },
   "James Madison": {
    "playoff": 0.0014,
    "conferenceTitle": 0.0,
@@ -992,27 +396,11 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "Liberty": {
-   "playoff": 0.0314,
-   "conferenceTitle": 0.7852,
+  "New Mexico": {
+   "playoff": 0.0378,
+   "conferenceTitle": 0.7954,
    "basis": "playoff",
    "games": [
-    {
-     "gameId": 401869542,
-     "home": "Boise State",
-     "away": "San Diego State",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": false,
-     "rootFor": "San Diego State",
-     "rootForWinProb": 0.146,
-     "upsetNeeded": true,
-     "ifRoot": 0.0685,
-     "ifNot": 0.027,
-     "delta": 0.0415,
-     "playoffDelta": 0.0415,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    },
     {
      "gameId": 401869532,
      "home": "UTSA",
@@ -1022,10 +410,10 @@
      "rootFor": "North Texas",
      "rootForWinProb": 0.402,
      "upsetNeeded": true,
-     "ifRoot": 0.0414,
-     "ifNot": 0.0264,
-     "delta": 0.015,
-     "playoffDelta": 0.015,
+     "ifRoot": 0.0474,
+     "ifNot": 0.0313,
+     "delta": 0.0161,
+     "playoffDelta": 0.0161,
      "confTitleDelta": 0.0,
      "byeDelta": 0.0
     }
@@ -1054,7 +442,7 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Oregon State": {
-   "playoff": 0.0005,
+   "playoff": 0.0003,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -1074,77 +462,26 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
+  "Georgia Southern": {
+   "playoff": 0.0024,
+   "conferenceTitle": 0.5878,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "Liberty": {
+   "playoff": 0.0046,
+   "conferenceTitle": 0.7476,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
   "UTSA": {
-   "playoff": 0.2254,
-   "conferenceTitle": 0.6046,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869542,
-     "home": "Boise State",
-     "away": "San Diego State",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": false,
-     "rootFor": "San Diego State",
-     "rootForWinProb": 0.146,
-     "upsetNeeded": true,
-     "ifRoot": 0.3814,
-     "ifNot": 0.2028,
-     "delta": 0.1786,
-     "playoffDelta": 0.1786,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    },
-    {
-     "gameId": 401874049,
-     "home": "New Mexico",
-     "away": "North Dakota State",
-     "kickoff": "2026-12-05T02:00:00.000Z",
-     "neutral": false,
-     "rootFor": "North Dakota State",
-     "rootForWinProb": 0.242,
-     "upsetNeeded": true,
-     "ifRoot": 0.2312,
-     "ifNot": 0.2242,
-     "delta": 0.007,
-     "playoffDelta": 0.007,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    },
-    {
-     "gameId": 401869535,
-     "home": "Liberty",
-     "away": "Jacksonville State",
-     "kickoff": "2026-12-04T23:00:00.000Z",
-     "neutral": false,
-     "rootFor": "Jacksonville State",
-     "rootForWinProb": 0.22,
-     "upsetNeeded": true,
-     "ifRoot": 0.2307,
-     "ifNot": 0.224,
-     "delta": 0.0067,
-     "playoffDelta": 0.0067,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    },
-    {
-     "gameId": 401869546,
-     "home": "Georgia Southern",
-     "away": "Louisiana Tech",
-     "kickoff": "2026-12-05T00:00:00.000Z",
-     "neutral": false,
-     "rootFor": "Georgia Southern",
-     "rootForWinProb": 0.599,
-     "upsetNeeded": false,
-     "ifRoot": 0.2274,
-     "ifNot": 0.222,
-     "delta": 0.0054,
-     "playoffDelta": 0.0054,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    }
-   ],
-   "message": null
+   "playoff": 0.2113,
+   "conferenceTitle": 0.5995,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
   },
   "Iowa State": {
    "playoff": 0.0,
@@ -1154,39 +491,15 @@
    "message": "Nothing this weekend moves the needle."
   },
   "North Texas": {
-   "playoff": 0.0077,
-   "conferenceTitle": 0.2864,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869542,
-     "home": "Boise State",
-     "away": "San Diego State",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": false,
-     "rootFor": "San Diego State",
-     "rootForWinProb": 0.146,
-     "upsetNeeded": true,
-     "ifRoot": 0.018,
-     "ifNot": 0.0061,
-     "delta": 0.0119,
-     "playoffDelta": 0.0119,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    }
-   ],
-   "message": null
-  },
-  "Memphis": {
-   "playoff": 0.0001,
-   "conferenceTitle": 0.0,
+   "playoff": 0.0089,
+   "conferenceTitle": 0.2872,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "Georgia Southern": {
-   "playoff": 0.0016,
-   "conferenceTitle": 0.5249,
+  "Memphis": {
+   "playoff": 0.0002,
+   "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1212,56 +525,9 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "Louisiana Tech": {
-   "playoff": 0.0111,
-   "conferenceTitle": 0.4751,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869542,
-     "home": "Boise State",
-     "away": "San Diego State",
-     "kickoff": "2026-12-05T01:00:00.000Z",
-     "neutral": false,
-     "rootFor": "San Diego State",
-     "rootForWinProb": 0.146,
-     "upsetNeeded": true,
-     "ifRoot": 0.0253,
-     "ifNot": 0.0095,
-     "delta": 0.0158,
-     "playoffDelta": 0.0158,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    },
-    {
-     "gameId": 401869532,
-     "home": "UTSA",
-     "away": "North Texas",
-     "kickoff": "2026-12-06T01:00:00.000Z",
-     "neutral": false,
-     "rootFor": "North Texas",
-     "rootForWinProb": 0.402,
-     "upsetNeeded": true,
-     "ifRoot": 0.0145,
-     "ifNot": 0.0088,
-     "delta": 0.0057,
-     "playoffDelta": 0.0057,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0
-    }
-   ],
-   "message": null
-  },
   "Michigan State": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
-   "basis": null,
-   "games": [],
-   "message": "Nothing this weekend moves the needle."
-  },
-  "Army": {
-   "playoff": 0.0,
-   "conferenceTitle": 0.109,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1276,6 +542,13 @@
   "UCF": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "Army": {
+   "playoff": 0.0,
+   "conferenceTitle": 0.1133,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1308,6 +581,13 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
+  "Louisiana Tech": {
+   "playoff": 0.0012,
+   "conferenceTitle": 0.4122,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
   "Virginia Tech": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
@@ -1323,8 +603,8 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Toledo": {
-   "playoff": 0.001,
-   "conferenceTitle": 0.7497,
+   "playoff": 0.0008,
+   "conferenceTitle": 0.7439,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1372,7 +652,7 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Louisiana": {
-   "playoff": 0.0002,
+   "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -1386,8 +666,15 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Florida Atlantic": {
-   "playoff": 0.0001,
+   "playoff": 0.0005,
    "conferenceTitle": 0.0,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "North Dakota State": {
+   "playoff": 0.0003,
+   "conferenceTitle": 0.0863,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1395,13 +682,6 @@
   "UConn": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
-   "basis": null,
-   "games": [],
-   "message": "Nothing this weekend moves the needle."
-  },
-  "North Dakota State": {
-   "playoff": 0.0021,
-   "conferenceTitle": 0.0837,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1415,7 +695,7 @@
   },
   "UNLV": {
    "playoff": 0.0,
-   "conferenceTitle": 0.074,
+   "conferenceTitle": 0.0813,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1429,7 +709,14 @@
   },
   "San Diego State": {
    "playoff": 0.0,
-   "conferenceTitle": 0.075,
+   "conferenceTitle": 0.0735,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "Jacksonville State": {
+   "playoff": 0.0001,
+   "conferenceTitle": 0.2524,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1458,13 +745,6 @@
   "Utah State": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
-   "basis": null,
-   "games": [],
-   "message": "Nothing this weekend moves the needle."
-  },
-  "Jacksonville State": {
-   "playoff": 0.0001,
-   "conferenceTitle": 0.2148,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1590,7 +870,7 @@
   },
   "Buffalo": {
    "playoff": 0.0,
-   "conferenceTitle": 0.2503,
+   "conferenceTitle": 0.2561,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1604,7 +884,7 @@
   },
   "Wyoming": {
    "playoff": 0.0,
-   "conferenceTitle": 0.0344,
+   "conferenceTitle": 0.037,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -1630,14 +910,14 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "Middle Tennessee": {
+  "Coastal Carolina": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "Coastal Carolina": {
+  "Middle Tennessee": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,

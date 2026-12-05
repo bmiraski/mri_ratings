@@ -6,25 +6,25 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 764,
-      "accuracy": 0.7212,
-      "mae": 12.64,
-      "priced": 764,
-      "modelMaePriced": 12.64,
-      "marketMae": 11.66,
-      "marketAccuracy": 0.7474,
-      "modelAccuracyPriced": 0.7212,
-      "maeGap": 0.98,
+      "games": 769,
+      "accuracy": 0.7217,
+      "mae": 12.63,
+      "priced": 769,
+      "modelMaePriced": 12.63,
+      "marketMae": 11.65,
+      "marketAccuracy": 0.7477,
+      "modelAccuracyPriced": 0.7217,
+      "maeGap": 0.97,
       "maeGapError": 0.31,
       "slope": 0.86,
       "marketSlope": 1.01,
       "bets": {
-        "count": 374,
+        "count": 375,
         "wins": 186,
-        "losses": 181,
+        "losses": 182,
         "pushes": 7,
-        "ats": 0.5068,
-        "units": -11.93,
+        "ats": 0.5054,
+        "units": -12.93,
         "clv": 1.09
       }
     },
@@ -158,6 +158,16 @@
         "bets": 32,
         "record": "25-7",
         "units": 15.73
+      },
+      {
+        "week": 14,
+        "games": 5,
+        "accuracy": 0.8,
+        "mae": 10.81,
+        "marketMae": 10.1,
+        "bets": 1,
+        "record": "0-1",
+        "units": -1.0
       }
     ],
     "bets": [
@@ -5770,6 +5780,21 @@
         "result": "win",
         "units": 0.909,
         "clv": 3.0
+      },
+      {
+        "week": 14,
+        "home": "New Mexico",
+        "away": "North Dakota State",
+        "side": "home",
+        "team": "New Mexico",
+        "predicted": 11.5,
+        "open": 7.0,
+        "close": 9.5,
+        "edge": 4.5,
+        "actual": 3,
+        "result": "loss",
+        "units": -1.0,
+        "clv": 2.5
       }
     ]
   },
@@ -12644,7 +12669,10 @@
         "week": 14
       },
       {
+        "actual": 3,
         "away": "North Dakota State",
+        "close": 9.5,
+        "clv": 2.5,
         "edge": 4.5,
         "game_id": 401874049,
         "home": "New Mexico",
@@ -12654,8 +12682,10 @@
         "neutral": false,
         "open": 7.0,
         "predicted": 11.5,
+        "result": "loss",
         "side": "home",
         "taken": 7.0,
+        "units": -1.0,
         "week": 14
       },
       {
@@ -12706,12 +12736,12 @@
     ],
     "logged": 350,
     "earlier": 48,
-    "graded": 345,
+    "graded": 346,
     "wins": 168,
-    "losses": 169,
+    "losses": 170,
     "pushes": 8,
-    "ats": 0.4985,
-    "units": -16.29,
-    "clv": 0.31
+    "ats": 0.497,
+    "units": -17.29,
+    "clv": 0.32
   }
 }
