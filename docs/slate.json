@@ -7,60 +7,6 @@
       "label": "Sat, Dec 5",
       "games": [
         {
-          "id": 401858318,
-          "week": 14,
-          "date": "2026-12-05",
-          "dateLabel": "Sat, Dec 5",
-          "time": "12:00\u202fPM ET",
-          "sort": "1200",
-          "home": "Miami (FL)",
-          "away": "Wake Forest",
-          "neutral": true,
-          "predicted": 5.8,
-          "homeWinProbability": 0.638,
-          "played": false,
-          "market": 3.0,
-          "open": 3.0,
-          "total": 58.5,
-          "edge": 2.8,
-          "flagged": false,
-          "stake": {
-            "side": "away",
-            "ifWin": 0.864,
-            "ifLose": 0.5715,
-            "swing": 0.2925,
-            "team": "Wake Forest",
-            "now": 0.6765
-          }
-        },
-        {
-          "id": 401869536,
-          "week": 14,
-          "date": "2026-12-05",
-          "dateLabel": "Sat, Dec 5",
-          "time": "12:00\u202fPM ET",
-          "sort": "1200",
-          "home": "Buffalo",
-          "away": "Toledo",
-          "neutral": true,
-          "predicted": -11.0,
-          "homeWinProbability": 0.253,
-          "played": false,
-          "market": -7.5,
-          "open": -7.5,
-          "total": 49.5,
-          "edge": -3.4,
-          "flagged": true,
-          "stake": {
-            "side": "away",
-            "ifWin": 0.0009,
-            "ifLose": 0.0004,
-            "swing": 0.0005,
-            "team": "Toledo",
-            "now": 0.0008
-          }
-        },
-        {
           "id": 401869545,
           "week": 14,
           "date": "2026-12-05",
@@ -75,16 +21,16 @@
           "played": false,
           "market": 7.5,
           "open": 9.5,
-          "total": 43.5,
+          "total": 44.5,
           "edge": -3.2,
           "flagged": true,
           "stake": {
             "side": "away",
             "ifWin": 1.0,
-            "ifLose": 0.9979,
-            "swing": 0.0021,
+            "ifLose": 0.9985,
+            "swing": 0.0015,
             "team": "Texas",
-            "now": 0.9986
+            "now": 0.999
           }
         },
         {
@@ -102,16 +48,16 @@
           "played": false,
           "market": 14.0,
           "open": 13.5,
-          "total": 39.5,
-          "edge": -7.0,
+          "total": 40.5,
+          "edge": -6.9,
           "flagged": true,
           "stake": {
             "side": "home",
-            "ifWin": 0.8289,
-            "ifLose": 0.5381,
-            "swing": 0.2908,
+            "ifWin": 0.8282,
+            "ifLose": 0.537,
+            "swing": 0.2912,
             "team": "Indiana",
-            "now": 0.7278
+            "now": 0.7287
           }
         },
         {
@@ -129,16 +75,16 @@
           "played": false,
           "market": 4.5,
           "open": 7.5,
-          "total": 57.5,
+          "total": 58.5,
           "edge": -3.4,
           "flagged": true,
           "stake": {
             "side": "home",
-            "ifWin": 0.2954,
-            "ifLose": 0.0845,
-            "swing": 0.2109,
+            "ifWin": 0.2943,
+            "ifLose": 0.0904,
+            "swing": 0.2039,
             "team": "UTSA",
-            "now": 0.2113
+            "now": 0.2131
           }
         }
       ]
@@ -264,14 +210,61 @@
         "modelError": 8.5,
         "marketError": 6.5
       }
+    },
+    {
+      "id": 401858318,
+      "week": 14,
+      "date": "2026-12-05",
+      "dateLabel": "Sat, Dec 5",
+      "time": "12:00\u202fPM ET",
+      "sort": "1200",
+      "home": "Miami (FL)",
+      "away": "Wake Forest",
+      "neutral": true,
+      "predicted": 5.8,
+      "homeWinProbability": 0.638,
+      "played": true,
+      "market": 3.0,
+      "open": 3.0,
+      "total": 58.5,
+      "result": {
+        "homeScore": 31,
+        "awayScore": 34,
+        "modelCorrect": false,
+        "modelError": 8.8,
+        "marketError": 6.0
+      }
+    },
+    {
+      "id": 401869536,
+      "week": 14,
+      "date": "2026-12-05",
+      "dateLabel": "Sat, Dec 5",
+      "time": "12:00\u202fPM ET",
+      "sort": "1200",
+      "home": "Buffalo",
+      "away": "Toledo",
+      "neutral": true,
+      "predicted": -10.9,
+      "homeWinProbability": 0.254,
+      "played": true,
+      "market": -8.5,
+      "open": -7.5,
+      "total": 49.5,
+      "result": {
+        "homeScore": 16,
+        "awayScore": 17,
+        "modelCorrect": true,
+        "modelError": 9.9,
+        "marketError": 7.5
+      }
     }
   ],
   "fcs": [],
   "watch": [
-    401858318,
     401869534,
     401869532
   ],
-  "flagged": 4,
+  "flagged": 3,
   "games": 10
 }

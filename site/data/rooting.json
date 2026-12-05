@@ -1,79 +1,62 @@
 {
  "season": 2026,
  "week": 14,
- "generated": "2026-12-05T17:32:05Z",
+ "generated": "2026-12-05T22:03:06Z",
  "sims": 10000,
- "games": 3,
- "seconds": 3.7,
+ "games": 2,
+ "seconds": 2.6,
  "teams": {
   "Georgia": {
    "playoff": 0.9996,
-   "conferenceTitle": 0.7128,
+   "conferenceTitle": 0.7129,
    "basis": null,
    "games": [],
    "message": "Your fate is in your own hands this week."
   },
   "Notre Dame": {
-   "playoff": 0.9711,
+   "playoff": 0.9696,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Texas": {
-   "playoff": 0.9986,
-   "conferenceTitle": 0.1722,
+   "playoff": 0.999,
+   "conferenceTitle": 0.1705,
    "basis": null,
    "games": [],
    "message": "Your fate is in your own hands this week."
   },
   "Ohio State": {
-   "playoff": 0.3353,
+   "playoff": 0.3256,
    "conferenceTitle": 0.0,
-   "basis": "playoff",
-   "games": [
-    {
-     "gameId": 401869534,
-     "home": "Indiana",
-     "away": "UCLA",
-     "kickoff": "2026-12-06T01:00:00.000Z",
-     "neutral": true,
-     "rootFor": "Indiana",
-     "rootForWinProb": 0.654,
-     "upsetNeeded": false,
-     "ifRoot": 0.3383,
-     "ifNot": 0.3323,
-     "delta": 0.006,
-     "playoffDelta": 0.006,
-     "confTitleDelta": 0.0,
-     "byeDelta": 0.0009
-    }
-   ],
-   "message": null
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
   },
   "Alabama": {
-   "playoff": 0.6526,
+   "playoff": 0.6483,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Miami (FL)": {
-   "playoff": 0.9242,
-   "conferenceTitle": 0.6335,
+   "playoff": 0.8587,
+   "conferenceTitle": 0.6146,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Tennessee": {
-   "playoff": 0.8638,
-   "conferenceTitle": 0.115,
+   "playoff": 0.8541,
+   "conferenceTitle": 0.1166,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Oregon": {
-   "playoff": 0.2051,
+   "playoff": 0.1973,
    "conferenceTitle": 0.0,
    "basis": "playoff",
    "games": [
@@ -86,10 +69,10 @@
      "rootFor": "UCLA",
      "rootForWinProb": 0.346,
      "upsetNeeded": true,
-     "ifRoot": 0.2092,
-     "ifNot": 0.2028,
-     "delta": 0.0064,
-     "playoffDelta": 0.0064,
+     "ifRoot": 0.2051,
+     "ifNot": 0.1927,
+     "delta": 0.0124,
+     "playoffDelta": 0.0124,
      "confTitleDelta": 0.0,
      "byeDelta": 0.0006
     }
@@ -97,22 +80,22 @@
    "message": null
   },
   "Utah": {
-   "playoff": 0.9927,
-   "conferenceTitle": 0.5963,
+   "playoff": 0.9931,
+   "conferenceTitle": 0.6034,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "LSU": {
-   "playoff": 0.0398,
+   "playoff": 0.0415,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Indiana": {
-   "playoff": 0.7278,
-   "conferenceTitle": 0.4057,
+   "playoff": 0.7287,
+   "conferenceTitle": 0.4041,
    "basis": "playoff",
    "games": [
     {
@@ -124,109 +107,126 @@
      "rootFor": "North Texas",
      "rootForWinProb": 0.402,
      "upsetNeeded": true,
-     "ifRoot": 0.7322,
-     "ifNot": 0.7247,
-     "delta": 0.0075,
-     "playoffDelta": 0.0075,
+     "ifRoot": 0.7327,
+     "ifNot": 0.7249,
+     "delta": 0.0078,
+     "playoffDelta": 0.0078,
      "confTitleDelta": 0.0,
-     "byeDelta": 0.0071
+     "byeDelta": 0.0065
     }
    ],
    "message": null
   },
   "Ole Miss": {
-   "playoff": 0.1554,
-   "conferenceTitle": 0.0,
-   "basis": null,
-   "games": [],
-   "message": "Nothing this weekend moves the needle."
-  },
-  "USC": {
-   "playoff": 0.3032,
+   "playoff": 0.1546,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Wake Forest": {
-   "playoff": 0.6765,
-   "conferenceTitle": 0.3665,
+   "playoff": 0.846,
+   "conferenceTitle": 0.3854,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "USC": {
+   "playoff": 0.2749,
+   "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Iowa": {
-   "playoff": 0.5726,
+   "playoff": 0.5658,
    "conferenceTitle": 0.3481,
-   "basis": null,
-   "games": [],
-   "message": "Nothing this weekend moves the needle."
+   "basis": "playoff",
+   "games": [
+    {
+     "gameId": 401869534,
+     "home": "Indiana",
+     "away": "UCLA",
+     "kickoff": "2026-12-06T01:00:00.000Z",
+     "neutral": true,
+     "rootFor": "Indiana",
+     "rootForWinProb": 0.654,
+     "upsetNeeded": false,
+     "ifRoot": 0.567,
+     "ifNot": 0.5609,
+     "delta": 0.0061,
+     "playoffDelta": 0.0061,
+     "confTitleDelta": 0.0,
+     "byeDelta": 0.002
+    }
+   ],
+   "message": null
   },
   "Texas Tech": {
-   "playoff": 0.5868,
-   "conferenceTitle": 0.4037,
+   "playoff": 0.5803,
+   "conferenceTitle": 0.3966,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Oklahoma": {
-   "playoff": 0.1882,
+   "playoff": 0.1787,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "BYU": {
-   "playoff": 0.2322,
+   "playoff": 0.2248,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Florida": {
-   "playoff": 0.0941,
+   "playoff": 0.0897,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Louisville": {
-   "playoff": 0.0013,
+   "playoff": 0.0014,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Missouri": {
-   "playoff": 0.0018,
+   "playoff": 0.0016,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "UCLA": {
-   "playoff": 0.4053,
-   "conferenceTitle": 0.2462,
+   "playoff": 0.3977,
+   "conferenceTitle": 0.2478,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Arizona": {
-   "playoff": 0.0036,
+   "playoff": 0.0029,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Nebraska": {
-   "playoff": 0.0002,
+   "playoff": 0.0001,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Auburn": {
-   "playoff": 0.0275,
+   "playoff": 0.0252,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -240,14 +240,14 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Northwestern": {
-   "playoff": 0.0,
+   "playoff": 0.0001,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Wisconsin": {
-   "playoff": 0.0008,
+   "playoff": 0.0007,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -261,7 +261,7 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Washington": {
-   "playoff": 0.002,
+   "playoff": 0.0032,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -275,7 +275,7 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Houston": {
-   "playoff": 0.0062,
+   "playoff": 0.0047,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -289,15 +289,15 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Kentucky": {
-   "playoff": 0.0317,
+   "playoff": 0.0319,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Boise State": {
-   "playoff": 0.7275,
-   "conferenceTitle": 0.7645,
+   "playoff": 0.7323,
+   "conferenceTitle": 0.7687,
    "basis": "playoff",
    "games": [
     {
@@ -309,10 +309,10 @@
      "rootFor": "North Texas",
      "rootForWinProb": 0.402,
      "upsetNeeded": true,
-     "ifRoot": 0.8259,
-     "ifNot": 0.6708,
-     "delta": 0.1551,
-     "playoffDelta": 0.1551,
+     "ifRoot": 0.832,
+     "ifNot": 0.6701,
+     "delta": 0.1619,
+     "playoffDelta": 0.1619,
      "confTitleDelta": 0.0,
      "byeDelta": 0.0
     }
@@ -341,7 +341,7 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Clemson": {
-   "playoff": 0.0,
+   "playoff": 0.0002,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -369,8 +369,8 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Texas State": {
-   "playoff": 0.0025,
-   "conferenceTitle": 0.162,
+   "playoff": 0.0035,
+   "conferenceTitle": 0.1579,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -390,15 +390,15 @@
    "message": "Nothing this weekend moves the needle."
   },
   "James Madison": {
-   "playoff": 0.0014,
+   "playoff": 0.001,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "New Mexico": {
-   "playoff": 0.0378,
-   "conferenceTitle": 0.7954,
+   "playoff": 0.0344,
+   "conferenceTitle": 0.7993,
    "basis": "playoff",
    "games": [
     {
@@ -410,10 +410,10 @@
      "rootFor": "North Texas",
      "rootForWinProb": 0.402,
      "upsetNeeded": true,
-     "ifRoot": 0.0474,
-     "ifNot": 0.0313,
-     "delta": 0.0161,
-     "playoffDelta": 0.0161,
+     "ifRoot": 0.0423,
+     "ifNot": 0.0288,
+     "delta": 0.0135,
+     "playoffDelta": 0.0135,
      "confTitleDelta": 0.0,
      "byeDelta": 0.0
     }
@@ -442,7 +442,7 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Oregon State": {
-   "playoff": 0.0003,
+   "playoff": 0.0001,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
@@ -463,22 +463,22 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Georgia Southern": {
-   "playoff": 0.0024,
-   "conferenceTitle": 0.5878,
+   "playoff": 0.0029,
+   "conferenceTitle": 0.5867,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Liberty": {
-   "playoff": 0.0046,
-   "conferenceTitle": 0.7476,
+   "playoff": 0.0037,
+   "conferenceTitle": 0.7431,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "UTSA": {
-   "playoff": 0.2113,
-   "conferenceTitle": 0.5995,
+   "playoff": 0.2131,
+   "conferenceTitle": 0.602,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -491,20 +491,13 @@
    "message": "Nothing this weekend moves the needle."
   },
   "North Texas": {
-   "playoff": 0.0089,
-   "conferenceTitle": 0.2872,
+   "playoff": 0.0059,
+   "conferenceTitle": 0.282,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Memphis": {
-   "playoff": 0.0002,
-   "conferenceTitle": 0.0,
-   "basis": null,
-   "games": [],
-   "message": "Nothing this weekend moves the needle."
-  },
-  "Pittsburgh": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,
@@ -512,6 +505,13 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Minnesota": {
+   "playoff": 0.0,
+   "conferenceTitle": 0.0,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
+  "Pittsburgh": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,
@@ -548,7 +548,7 @@
   },
   "Army": {
    "playoff": 0.0,
-   "conferenceTitle": 0.1133,
+   "conferenceTitle": 0.116,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -582,8 +582,8 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Louisiana Tech": {
-   "playoff": 0.0012,
-   "conferenceTitle": 0.4122,
+   "playoff": 0.0011,
+   "conferenceTitle": 0.4133,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -598,13 +598,6 @@
   "Fresno State": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
-   "basis": null,
-   "games": [],
-   "message": "Nothing this weekend moves the needle."
-  },
-  "Toledo": {
-   "playoff": 0.0008,
-   "conferenceTitle": 0.7439,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -637,6 +630,13 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
+  "Toledo": {
+   "playoff": 0.0015,
+   "conferenceTitle": 0.7301,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
   "West Virginia": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
@@ -659,22 +659,22 @@
    "message": "Nothing this weekend moves the needle."
   },
   "Air Force": {
-   "playoff": 0.0002,
+   "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Florida Atlantic": {
-   "playoff": 0.0005,
+   "playoff": 0.0002,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "North Dakota State": {
-   "playoff": 0.0003,
-   "conferenceTitle": 0.0863,
+   "playoff": 0.0002,
+   "conferenceTitle": 0.0857,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -695,7 +695,7 @@
   },
   "UNLV": {
    "playoff": 0.0,
-   "conferenceTitle": 0.0813,
+   "conferenceTitle": 0.0794,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -709,14 +709,14 @@
   },
   "San Diego State": {
    "playoff": 0.0,
-   "conferenceTitle": 0.0735,
+   "conferenceTitle": 0.0734,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
   "Jacksonville State": {
    "playoff": 0.0001,
-   "conferenceTitle": 0.2524,
+   "conferenceTitle": 0.2569,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
@@ -784,14 +784,14 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "East Carolina": {
+  "California": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "California": {
+  "East Carolina": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,
@@ -833,6 +833,13 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
+  "Buffalo": {
+   "playoff": 0.0,
+   "conferenceTitle": 0.2699,
+   "basis": null,
+   "games": [],
+   "message": "Nothing this weekend moves the needle."
+  },
   "Marshall": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
@@ -840,14 +847,14 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "Nevada": {
+  "FIU": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "FIU": {
+  "Nevada": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
    "basis": null,
@@ -868,13 +875,6 @@
    "games": [],
    "message": "Nothing this weekend moves the needle."
   },
-  "Buffalo": {
-   "playoff": 0.0,
-   "conferenceTitle": 0.2561,
-   "basis": null,
-   "games": [],
-   "message": "Nothing this weekend moves the needle."
-  },
   "Arkansas State": {
    "playoff": 0.0,
    "conferenceTitle": 0.0,
@@ -884,7 +884,7 @@
   },
   "Wyoming": {
    "playoff": 0.0,
-   "conferenceTitle": 0.037,
+   "conferenceTitle": 0.0356,
    "basis": null,
    "games": [],
    "message": "Nothing this weekend moves the needle."

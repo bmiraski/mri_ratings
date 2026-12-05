@@ -16037,26 +16037,8 @@
    }
   },
   "14": {
-   "generated": "2026-12-05T17:32:05Z",
+   "generated": "2026-12-05T22:03:06Z",
    "teams": {
-    "Ohio State": [
-     {
-      "gameId": 401869534,
-      "home": "Indiana",
-      "away": "UCLA",
-      "kickoff": "2026-12-06T01:00:00.000Z",
-      "neutral": true,
-      "rootFor": "Indiana",
-      "rootForWinProb": 0.654,
-      "upsetNeeded": false,
-      "ifRoot": 0.3383,
-      "ifNot": 0.3323,
-      "delta": 0.006,
-      "playoffDelta": 0.006,
-      "confTitleDelta": 0.0,
-      "byeDelta": 0.0009
-     }
-    ],
     "Oregon": [
      {
       "gameId": 401869534,
@@ -16067,10 +16049,10 @@
       "rootFor": "UCLA",
       "rootForWinProb": 0.346,
       "upsetNeeded": true,
-      "ifRoot": 0.2092,
-      "ifNot": 0.2028,
-      "delta": 0.0064,
-      "playoffDelta": 0.0064,
+      "ifRoot": 0.2051,
+      "ifNot": 0.1927,
+      "delta": 0.0124,
+      "playoffDelta": 0.0124,
       "confTitleDelta": 0.0,
       "byeDelta": 0.0006
      }
@@ -16085,12 +16067,30 @@
       "rootFor": "North Texas",
       "rootForWinProb": 0.402,
       "upsetNeeded": true,
-      "ifRoot": 0.7322,
-      "ifNot": 0.7247,
-      "delta": 0.0075,
-      "playoffDelta": 0.0075,
+      "ifRoot": 0.7327,
+      "ifNot": 0.7249,
+      "delta": 0.0078,
+      "playoffDelta": 0.0078,
       "confTitleDelta": 0.0,
-      "byeDelta": 0.0071
+      "byeDelta": 0.0065
+     }
+    ],
+    "Iowa": [
+     {
+      "gameId": 401869534,
+      "home": "Indiana",
+      "away": "UCLA",
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "neutral": true,
+      "rootFor": "Indiana",
+      "rootForWinProb": 0.654,
+      "upsetNeeded": false,
+      "ifRoot": 0.567,
+      "ifNot": 0.5609,
+      "delta": 0.0061,
+      "playoffDelta": 0.0061,
+      "confTitleDelta": 0.0,
+      "byeDelta": 0.002
      }
     ],
     "Boise State": [
@@ -16103,10 +16103,10 @@
       "rootFor": "North Texas",
       "rootForWinProb": 0.402,
       "upsetNeeded": true,
-      "ifRoot": 0.8259,
-      "ifNot": 0.6708,
-      "delta": 0.1551,
-      "playoffDelta": 0.1551,
+      "ifRoot": 0.832,
+      "ifNot": 0.6701,
+      "delta": 0.1619,
+      "playoffDelta": 0.1619,
       "confTitleDelta": 0.0,
       "byeDelta": 0.0
      }
@@ -16121,10 +16121,10 @@
       "rootFor": "North Texas",
       "rootForWinProb": 0.402,
       "upsetNeeded": true,
-      "ifRoot": 0.0474,
-      "ifNot": 0.0313,
-      "delta": 0.0161,
-      "playoffDelta": 0.0161,
+      "ifRoot": 0.0423,
+      "ifNot": 0.0288,
+      "delta": 0.0135,
+      "playoffDelta": 0.0135,
       "confTitleDelta": 0.0,
       "byeDelta": 0.0
      }
