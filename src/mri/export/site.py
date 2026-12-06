@@ -2160,6 +2160,77 @@ _SIM_SCRIPT = '''
 </script>'''
 
 
+def _cfp_check_section(check: dict, teams: dict) -> str:
+    """The frozen pre-reveal projection beside the committee's real bracket."""
+    def link(name):
+        return f'<a href="team/{slug(name)}.html">{esc(name)}</a>' if name in teams else esc(name)
+
+    def reach(row, key, index):
+        """A probability, marked once the team's fate for that round is known."""
+        value = row[key]
+        text = _pct(value)
+        if row["stage"] > index:
+            return f'<span class="over">{text} &#10003;</span>'
+        if row["out"]:
+            return f'<span class="under">{text} &#10007;</span>'
+        return text
+
+    rows = []
+    for r in check["rows"]:
+        inn = ('<span class="over">in</span>' if r["predictedIn"] else '<span class="under">not in our 12</span>')
+        seed_note = "bye" if r["hadBye"] else "hosts" if r["seed"] <= 8 else "road"
+        if r["hadBye"] != r["predictedBye"]:
+            seed_note += " (we missed it)" if r["hadBye"] else " (we had a bye)"
+        rows.append(f"""<tr>
+          <td class="rk">{r['seed']}</td>
+          <td class="opp"><span class="nmcell">{link(r['team'])}</span>
+            <span class="muted sub">{esc(r['bid'] or '')}</span></td>
+          <td class="num prob"><span class="pbar" style="width:{(r['playoff'] or 0) * 64:.0f}px"></span>{_pct(r['playoff'])}</td>
+          <td class="num">{inn}</td>
+          <td class="num">{_pct(r['bye'])}</td>
+          <td class="num">{esc(seed_note)}</td>
+          <td class="num">{reach(r, 'quarterfinal', 1)}</td>
+          <td class="num">{reach(r, 'semifinal', 2)}</td>
+          <td class="num">{reach(r, 'final', 3)}</td>
+          <td class="num">{reach(r, 'title', 4)}</td>
+        </tr>""")
+
+    missed = "".join(f"<li>{link(m['team'])} <span class=\"gv\">we gave {_pct(m['playoff'])}; left out</span></li>"
+                     for m in check["missed"]) or '<li class="empty">None.</li>'
+    surprise = "".join(f"<li>{link(m['team'])} <span class=\"gv\">we gave {_pct(m['playoff'])}; seeded {m['seed']}</span></li>"
+                       for m in check["surprises"]) or '<li class="empty">None.</li>'
+    games = (f"{check['gamesPlayed']} playoff game{'s' if check['gamesPlayed'] != 1 else ''} played so far."
+             if check["gamesPlayed"] else "No playoff games played yet: the round columns fill in as they are.")
+    return f"""
+  <h2 id="check">{check['season']} playoff field: what we said, what the committee did</h2>
+  <p class="lead">The simulation below was frozen on {esc(check['frozen'])}, before the committee revealed the bracket,
+  and is kept exactly as published. It named <strong>{check['fieldHits']} of the {check['fieldSize']}</strong> teams
+  (it expected {check['expectedHits']:.1f} of its own picks to land, counting every chance as a chance) and
+  <strong>{check['byeHits']} of the 4</strong> byes. Scored over every FBS team, its field odds had a Brier of
+  {check['brier']:.3f} against {check['baseBrier']:.3f} for knowing nothing but the base rate.</p>
+  <div class="grid two">
+    <section class="panel"><p class="ptitle">We had them in; the committee did not</p><ul class="list">{missed}</ul></section>
+    <section class="panel"><p class="ptitle">The committee had them in; we did not</p><ul class="list">{surprise}</ul></section>
+  </div>
+  <p class="hint">Byes: we expected {', '.join(esc(t) for t in check['byeMisses']) or 'no one wrongly'} to get one and did not
+  see {', '.join(esc(t) for t in check['byeSurprises']) or 'any surprise'} getting one.
+  Last team in, per the committee: {esc(check['lastIn'] or 'n/a')}. {games}</p>
+  <section class="panel">
+    <div class="tablewrap"><table class="simtable">
+      <thead><tr><th class="rk">Seed</th><th>Team</th><th class="num">Our field odds</th><th class="num">Our 12?</th>
+      <th class="num">Our bye odds</th><th class="num">Actual</th>
+      <th class="num" title="Chance to reach the quarterfinals, as we had it">QF</th>
+      <th class="num" title="Chance to reach the semifinals">SF</th>
+      <th class="num" title="Chance to reach the title game">Final</th>
+      <th class="num" title="Chance to win the title">Title</th></tr></thead>
+      <tbody>{''.join(rows)}</tbody>
+    </table></div>
+  </section>
+  <p class="muted">Bracket as reported by <a href="{esc(check['source'])}">CBS Sports</a>. Our numbers are
+  pre-reveal and are not recomputed after it. A &#10003; or &#10007; marks a round once it is decided.</p>
+"""
+
+
 def simulation_page(payload: dict) -> str:
     sim = payload["sim"]
     odds = sim["teams"]
@@ -2248,6 +2319,7 @@ def simulation_page(payload: dict) -> str:
         top-12 finish scored a Brier of {model['brier']:.3f} against {backtest['baseBrier']:.3f} for
         knowing nothing but the base rate. <a href="method.html#simulation">How it is built and how it did.</a></p>""")
 
+    cfp_check = _cfp_check_section(payload["cfpCheck"], teams) if payload.get("cfpCheck") else ""
     body = f"""
   <article class="prose wide">
   <h1>Season simulation</h1>
@@ -2260,6 +2332,7 @@ def simulation_page(payload: dict) -> str:
   and the highest-ranked rest. <strong>Bye</strong> is a top-four seed. <strong>Title</strong> is winning
   the whole thing. Ratings are treated as estimates, not facts, so early in the season the range is wide.</p>
   {check}
+  {cfp_check}
 
   <section class="panel">
     <div class="panelhead">
@@ -4717,7 +4790,7 @@ def build(payload: dict, site_root: Path, *, publish_details: bool = True) -> li
 
     # The season tables are rendered into their own pages; carrying them in the
     # published JSON as well would roughly double it for no reader.
-    drop = {"seasons", "history", "gamelogs", "sim", "slate", "record", "simBacktest",
+    drop = {"seasons", "history", "gamelogs", "sim", "slate", "record", "simBacktest", "cfpCheck",
             "priorModel", "priorBacktest", "priorState", "gameday", "gamedayBacktest",
             "heisman", "heismanBacktest", "bracketology", "bracketologyBacktest", "bbTracker", "bbStrategies",
             "hiddenHeisman", "rooting", "homefield", "preseason"} \

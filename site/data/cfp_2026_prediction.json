@@ -1,0 +1,1252 @@
+{
+ "season": 2026,
+ "frozen": "2026-12-06",
+ "note": "Frozen copy of docs/simulation.json from build c05b3aed9e (Refresh ratings 2026-12-06, 12:33 ET), before the committee revealed the bracket. Never regenerated: grading our own projection after the reveal would be marking our own homework.",
+ "week": 14,
+ "sims": 10000,
+ "fieldSize": 12,
+ "teams": {
+  "Georgia": {
+   "playoff": 1.0,
+   "bye": 0.9936,
+   "quarterfinal": 0.9995,
+   "semifinal": 0.7674,
+   "final": 0.5697,
+   "title": 0.4065,
+   "conferenceTitle": 0.7405
+  },
+  "Notre Dame": {
+   "playoff": 0.9676,
+   "bye": 0.3451,
+   "quarterfinal": 0.8356,
+   "semifinal": 0.527,
+   "final": 0.2971,
+   "title": 0.1557,
+   "conferenceTitle": 0.0
+  },
+  "Texas": {
+   "playoff": 0.9972,
+   "bye": 0.8449,
+   "quarterfinal": 0.9696,
+   "semifinal": 0.593,
+   "final": 0.3108,
+   "title": 0.1345,
+   "conferenceTitle": 0.1535
+  },
+  "Ohio State": {
+   "playoff": 0.3242,
+   "bye": 0.009,
+   "quarterfinal": 0.2065,
+   "semifinal": 0.0977,
+   "final": 0.0548,
+   "title": 0.0266,
+   "conferenceTitle": 0.0
+  },
+  "Alabama": {
+   "playoff": 0.6534,
+   "bye": 0.0553,
+   "quarterfinal": 0.4357,
+   "semifinal": 0.2032,
+   "final": 0.097,
+   "title": 0.045,
+   "conferenceTitle": 0.0
+  },
+  "Miami (FL)": {
+   "playoff": 0.8585,
+   "bye": 0.2154,
+   "quarterfinal": 0.6257,
+   "semifinal": 0.294,
+   "final": 0.1234,
+   "title": 0.0521,
+   "conferenceTitle": 0.6145
+  },
+  "Tennessee": {
+   "playoff": 0.8541,
+   "bye": 0.1944,
+   "quarterfinal": 0.6148,
+   "semifinal": 0.2699,
+   "final": 0.1081,
+   "title": 0.0418,
+   "conferenceTitle": 0.106
+  },
+  "Oregon": {
+   "playoff": 0.1967,
+   "bye": 0.0026,
+   "quarterfinal": 0.0979,
+   "semifinal": 0.0392,
+   "final": 0.0186,
+   "title": 0.0079,
+   "conferenceTitle": 0.0
+  },
+  "Utah": {
+   "playoff": 0.9935,
+   "bye": 0.8117,
+   "quarterfinal": 0.9355,
+   "semifinal": 0.4344,
+   "final": 0.1675,
+   "title": 0.0516,
+   "conferenceTitle": 0.6039
+  },
+  "LSU": {
+   "playoff": 0.0357,
+   "bye": 0.0001,
+   "quarterfinal": 0.0155,
+   "semifinal": 0.0063,
+   "final": 0.0025,
+   "title": 0.0006,
+   "conferenceTitle": 0.0
+  },
+  "Indiana": {
+   "playoff": 0.8291,
+   "bye": 0.1814,
+   "quarterfinal": 0.5514,
+   "semifinal": 0.2189,
+   "final": 0.0773,
+   "title": 0.0259,
+   "conferenceTitle": 0.4181
+  },
+  "Ole Miss": {
+   "playoff": 0.1607,
+   "bye": 0.0019,
+   "quarterfinal": 0.0745,
+   "semifinal": 0.0269,
+   "final": 0.0099,
+   "title": 0.0031,
+   "conferenceTitle": 0.0
+  },
+  "Wake Forest": {
+   "playoff": 0.8472,
+   "bye": 0.2427,
+   "quarterfinal": 0.5656,
+   "semifinal": 0.2059,
+   "final": 0.0666,
+   "title": 0.0201,
+   "conferenceTitle": 0.3855
+  },
+  "USC": {
+   "playoff": 0.2854,
+   "bye": 0.0076,
+   "quarterfinal": 0.1289,
+   "semifinal": 0.0421,
+   "final": 0.0149,
+   "title": 0.0052,
+   "conferenceTitle": 0.0
+  },
+  "Iowa": {
+   "playoff": 0.5766,
+   "bye": 0.0402,
+   "quarterfinal": 0.2735,
+   "semifinal": 0.0931,
+   "final": 0.0304,
+   "title": 0.0086,
+   "conferenceTitle": 0.3489
+  },
+  "Texas Tech": {
+   "playoff": 0.5765,
+   "bye": 0.0426,
+   "quarterfinal": 0.2581,
+   "semifinal": 0.0875,
+   "final": 0.0273,
+   "title": 0.0077,
+   "conferenceTitle": 0.3961
+  },
+  "Oklahoma": {
+   "playoff": 0.1758,
+   "bye": 0.0026,
+   "quarterfinal": 0.0676,
+   "semifinal": 0.0191,
+   "final": 0.0066,
+   "title": 0.0027,
+   "conferenceTitle": 0.0
+  },
+  "BYU": {
+   "playoff": 0.2187,
+   "bye": 0.0045,
+   "quarterfinal": 0.0842,
+   "semifinal": 0.022,
+   "final": 0.0076,
+   "title": 0.002,
+   "conferenceTitle": 0.0
+  },
+  "Florida": {
+   "playoff": 0.0815,
+   "bye": 0.0002,
+   "quarterfinal": 0.026,
+   "semifinal": 0.0057,
+   "final": 0.0013,
+   "title": 0.0002,
+   "conferenceTitle": 0.0
+  },
+  "Louisville": {
+   "playoff": 0.0011,
+   "bye": 0.0,
+   "quarterfinal": 0.0006,
+   "semifinal": 0.0001,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Missouri": {
+   "playoff": 0.0017,
+   "bye": 0.0,
+   "quarterfinal": 0.0004,
+   "semifinal": 0.0002,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "UCLA": {
+   "playoff": 0.3025,
+   "bye": 0.0038,
+   "quarterfinal": 0.088,
+   "semifinal": 0.0213,
+   "final": 0.0055,
+   "title": 0.0016,
+   "conferenceTitle": 0.233
+  },
+  "Arizona": {
+   "playoff": 0.0024,
+   "bye": 0.0,
+   "quarterfinal": 0.0006,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Nebraska": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Auburn": {
+   "playoff": 0.0253,
+   "bye": 0.0002,
+   "quarterfinal": 0.0067,
+   "semifinal": 0.0013,
+   "final": 0.0003,
+   "title": 0.0002,
+   "conferenceTitle": 0.0
+  },
+  "Northwestern": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Texas A&M": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Wisconsin": {
+   "playoff": 0.0003,
+   "bye": 0.0,
+   "quarterfinal": 0.0001,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "South Carolina": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Washington": {
+   "playoff": 0.0025,
+   "bye": 0.0,
+   "quarterfinal": 0.0003,
+   "semifinal": 0.0001,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Penn State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Houston": {
+   "playoff": 0.0038,
+   "bye": 0.0,
+   "quarterfinal": 0.001,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Baylor": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Kentucky": {
+   "playoff": 0.0279,
+   "bye": 0.0002,
+   "quarterfinal": 0.0059,
+   "semifinal": 0.001,
+   "final": 0.0002,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Boise State": {
+   "playoff": 0.681,
+   "bye": 0.0,
+   "quarterfinal": 0.1035,
+   "semifinal": 0.0195,
+   "final": 0.0018,
+   "title": 0.0003,
+   "conferenceTitle": 0.7655
+  },
+  "Duke": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Michigan": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "SMU": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Clemson": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Illinois": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "North Carolina": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Oklahoma State": {
+   "playoff": 0.0001,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "TCU": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Virginia": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Texas State": {
+   "playoff": 0.0028,
+   "bye": 0.0,
+   "quarterfinal": 0.0004,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.1567
+  },
+  "James Madison": {
+   "playoff": 0.001,
+   "bye": 0.0,
+   "quarterfinal": 0.0001,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "New Mexico": {
+   "playoff": 0.0295,
+   "bye": 0.0,
+   "quarterfinal": 0.0024,
+   "semifinal": 0.0002,
+   "final": 0.0001,
+   "title": 0.0,
+   "conferenceTitle": 0.7944
+  },
+  "Kansas": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Florida State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Arkansas": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Oregon State": {
+   "playoff": 0.0001,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Vanderbilt": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Mississippi State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Georgia Southern": {
+   "playoff": 0.0014,
+   "bye": 0.0,
+   "quarterfinal": 0.0001,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.5843
+  },
+  "Liberty": {
+   "playoff": 0.0021,
+   "bye": 0.0,
+   "quarterfinal": 0.0003,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.7474
+  },
+  "UTSA": {
+   "playoff": 0.2793,
+   "bye": 0.0,
+   "quarterfinal": 0.0234,
+   "semifinal": 0.003,
+   "final": 0.0007,
+   "title": 0.0001,
+   "conferenceTitle": 0.6014
+  },
+  "Iowa State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "North Texas": {
+   "playoff": 0.001,
+   "bye": 0.0,
+   "quarterfinal": 0.0001,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.289
+  },
+  "Memphis": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Minnesota": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Pittsburgh": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Arizona State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Michigan State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "UCF": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Maryland": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Army": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.1096
+  },
+  "NC State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Kansas State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Tulsa": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "USF": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Louisiana Tech": {
+   "playoff": 0.0007,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.4157
+  },
+  "Virginia Tech": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Fresno State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Cincinnati": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Colorado": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Purdue": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Syracuse": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Toledo": {
+   "playoff": 0.0007,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.7234
+  },
+  "West Virginia": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Western Michigan": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Louisiana": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Air Force": {
+   "playoff": 0.0002,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Florida Atlantic": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "North Dakota State": {
+   "playoff": 0.0002,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0891
+  },
+  "UConn": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Navy": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "UNLV": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0794
+  },
+  "Stanford": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "San Diego State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0778
+  },
+  "Jacksonville State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.2526
+  },
+  "Georgia Tech": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Rutgers": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Washington State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Utah State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Boston College": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Ohio": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Tulane": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Miami (OH)": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "South Alabama": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "East Carolina": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "California": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "UAB": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Delaware": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Georgia State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Kennesaw State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Appalachian State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Buffalo": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.2766
+  },
+  "Marshall": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "FIU": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Nevada": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Temple": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Central Michigan": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Arkansas State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Wyoming": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0371
+  },
+  "Hawaii": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Western Kentucky": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "San Jose State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Coastal Carolina": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Middle Tennessee": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Southern Miss": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Colorado State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Rice": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Troy": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Missouri State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Eastern Michigan": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Old Dominion": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "UMass": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Bowling Green": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "New Mexico State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Kent State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Ball State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Akron": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Charlotte": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Sacramento State": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Sam Houston": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Louisiana-Monroe": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "Northern Illinois": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  },
+  "UTEP": {
+   "playoff": 0.0,
+   "bye": 0.0,
+   "quarterfinal": 0.0,
+   "semifinal": 0.0,
+   "final": 0.0,
+   "title": 0.0,
+   "conferenceTitle": 0.0
+  }
+ }
+}

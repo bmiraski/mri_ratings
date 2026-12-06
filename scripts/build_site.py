@@ -170,6 +170,15 @@ def add_football_extras(payload: dict, data_dir: Path) -> dict | None:
         print(f"  simulation skipped: {exc}")
 
     try:
+        from mri.export import cfpcheck
+        payload["cfpCheck"] = cfpcheck.load(data_dir, SEASON)
+        if payload["cfpCheck"]:
+            c = payload["cfpCheck"]
+            print(f"  cfp check: {c['fieldHits']}/{c['fieldSize']} field, {c['byeHits']}/4 byes")
+    except Exception as exc:  # noqa: BLE001
+        print(f"  cfp check skipped: {exc}")
+
+    try:
         payload["slate"] = slate.build(SEASON, payload, payload.get("board") or {}, sim, weekly)
         if payload["slate"]:
             print(f"  slate: week {payload['slate']['week']}, {payload['slate']['games']} games")
