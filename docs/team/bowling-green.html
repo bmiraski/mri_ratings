@@ -57,7 +57,7 @@
 
     <div class="stats">
       <div class="stat"><span class="statl">Power</span><span class="statv">-19.3</span><span class="statn">#128 of 138</span></div>
-      <div class="stat"><span class="statl">R&eacute;sum&eacute;</span><span class="statv">-5.22</span><span class="statn">#230 &middot; wins above average</span></div>
+      <div class="stat"><span class="statl">R&eacute;sum&eacute;</span><span class="statv">-5.23</span><span class="statn">#230 &middot; wins above average</span></div>
       <div class="stat" title="Chance to make the 12-team College Football Playoff, from the season simulation."><span class="statl">Playoff chance</span><span class="statv"><a href="../simulation.html">&lt;0.1%</a></span><span class="statn">out of the picture</span></div>
       <div class="stat"><span class="statl">Trend</span><span class="statv sparkbig"><svg class="spark" width="90" height="34" viewBox="0 0 90 34" aria-hidden="true"><path d="M0.0,19.9 L6.9,23.1 L13.8,31.0 L20.8,21.9 L27.7,14.0 L34.6,3.0 L41.5,5.7 L48.5,7.3 L55.4,5.5 L62.3,6.7 L69.2,5.0 L76.2,5.7 L83.1,6.5 L90.0,6.5" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="90.0" cy="6.5" r="3" fill="var(--primary)" stroke="var(--surface)" stroke-width="2"/></svg></span><span class="statn">rating by week</span></div>
     </div>
@@ -76,7 +76,7 @@
       <p class="hint"><strong>Power</strong> = <em>w</em> &times; (average margin counted + average opponent rating) + (1 &minus; <em>w</em>) &times; preseason prior, where <em>w</em> = games &divide; (games + 4). After 12 games, <em>w</em> is 75%, so the preseason prior is <strong>25%</strong> of this rating. Every game played shrinks that share.</p>
       <div class="tablewrap"><table class="buildtable">
         <thead><tr><th>Part</th><th class="num">Value</th><th class="num">Weight</th><th class="num">Adds</th></tr></thead>
-        <tbody><tr><td title="A margin is counted after three adjustments: blowouts are compressed (a 56-point win is not worth 56), the result is put on the rating scale, and the home-field edge the model fitted is taken out. Hover a game's Adds below to see its numbers.">Margin counted</td><td class="num">-10.0 avg</td><td class="num">&times; 75%</td><td class="num">-7.5</td></tr><tr><td title="The plain average of the ratings of the opponents played &mdash; the same figure as Schedule faced above, including opponents outside the rated field.">Opponents faced</td><td class="num">-10.0 avg</td><td class="num">&times; 75%</td><td class="num">-7.5</td></tr><tr><td title="What the model expected before a game was played, put on the same scale as the ratings. It counts for less with every game.">Preseason prior</td><td class="num">-17.2</td><td class="num">&times; 25%</td><td class="num">-4.3</td></tr></tbody>
+        <tbody><tr><td title="A margin is counted after three adjustments: blowouts are compressed (a 56-point win is not worth 56), the result is put on the rating scale, and the home-field edge the model fitted is taken out. Hover a game's Adds below to see its numbers.">Margin counted</td><td class="num">-10.0 avg</td><td class="num">&times; 75%</td><td class="num">-7.5</td></tr><tr><td title="The plain average of the ratings of the opponents played &mdash; the same figure as Schedule faced above, including opponents outside the rated field.">Opponents faced</td><td class="num">-10.0 avg</td><td class="num">&times; 75%</td><td class="num">-7.5</td></tr><tr><td title="What the model expected before a game was played, put on the same scale as the ratings. It counts for less with every game.">Preseason prior</td><td class="num">-17.1</td><td class="num">&times; 25%</td><td class="num">-4.3</td></tr></tbody>
         <tfoot><tr><td colspan="3">Power</td><td class="num">-19.3</td></tr></tfoot>
       </table></div>
       <p class="note">This explains how the model reached the number. The opponent ratings come out of
@@ -178,7 +178,7 @@
         <td class="res"><span class="w">W</span> 33&ndash;28</td>
         <td class="num">+5.2</td>
         <td class="num perf under">-0.2</td>
-        <td class="num adds" title="Margin +5 counts as +3.7. Opponent rated −21.4. (+3.7 −21.4) ÷ (12 + 4) ≈ −1.11">-1.1</td>
+        <td class="num adds" title="Margin +5 counts as +3.7. Opponent rated −21.4. (+3.7 −21.4) ÷ (12 + 4) ≈ −1.10">-1.1</td>
       </tr>
       <tr>
         <td class="wk">12</td>
@@ -187,7 +187,7 @@
         <td class="res"><span class="l">L</span> 0&ndash;19</td>
         <td class="num">-20.3</td>
         <td class="num perf over">+1.3</td>
-        <td class="num adds" title="Margin −19 counts as −20.7. Opponent rated −2.1. (−20.7 −2.1) ÷ (12 + 4) ≈ −1.42">-1.4</td>
+        <td class="num adds" title="Margin −19 counts as −20.7. Opponent rated −2.1. (−20.7 −2.1) ÷ (12 + 4) ≈ −1.43">-1.4</td>
       </tr>
       <tr>
         <td class="wk">13</td>
@@ -544,8 +544,8 @@
     run 2000&ndash;2019 and rebuilt for 2026. Game data from
     <a href="https://collegefootballdata.com">CollegeFootballData</a>.
     <a href="../method.html">Method: how the ratings work</a>.</p>
-    <p class="muted">Ratings last changed 2026-12-05 22:02 UTC
-    &middot; 898 games rated &middot; <a href="../homefield.html">home field</a> 3.1 pts</p>
+    <p class="muted">Ratings last changed 2026-12-06 17:29 UTC
+    &middot; 901 games rated &middot; <a href="../homefield.html">home field</a> 3.1 pts</p>
   </div>
 </footer>
 </body>

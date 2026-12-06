@@ -6,25 +6,25 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 771,
-      "accuracy": 0.7211,
-      "mae": 12.62,
-      "priced": 771,
-      "modelMaePriced": 12.62,
-      "marketMae": 11.64,
-      "marketAccuracy": 0.7471,
-      "modelAccuracyPriced": 0.7211,
+      "games": 774,
+      "accuracy": 0.7222,
+      "mae": 12.59,
+      "priced": 774,
+      "modelMaePriced": 12.59,
+      "marketMae": 11.62,
+      "marketAccuracy": 0.7481,
+      "modelAccuracyPriced": 0.7222,
       "maeGap": 0.98,
       "maeGapError": 0.31,
       "slope": 0.86,
       "marketSlope": 1.01,
       "bets": {
-        "count": 376,
-        "wins": 186,
-        "losses": 183,
+        "count": 379,
+        "wins": 188,
+        "losses": 184,
         "pushes": 7,
-        "ats": 0.5041,
-        "units": -13.93,
+        "ats": 0.5054,
+        "units": -13.11,
         "clv": 1.09
       }
     },
@@ -161,13 +161,13 @@
       },
       {
         "week": 14,
-        "games": 7,
-        "accuracy": 0.7143,
-        "mae": 10.4,
-        "marketMae": 9.14,
-        "bets": 2,
-        "record": "0-2",
-        "units": -2.0
+        "games": 10,
+        "accuracy": 0.8,
+        "mae": 9.01,
+        "marketMae": 8.1,
+        "bets": 5,
+        "record": "2-3",
+        "units": -1.18
       }
     ],
     "bets": [
@@ -5783,6 +5783,21 @@
       },
       {
         "week": 14,
+        "home": "Indiana",
+        "away": "UCLA",
+        "side": "away",
+        "team": "UCLA",
+        "predicted": 6.6,
+        "open": 13.5,
+        "close": 14.0,
+        "edge": -6.9,
+        "actual": 10,
+        "result": "win",
+        "units": 0.909,
+        "clv": -0.5
+      },
+      {
+        "week": 14,
         "home": "New Mexico",
         "away": "North Dakota State",
         "side": "home",
@@ -5798,6 +5813,21 @@
       },
       {
         "week": 14,
+        "home": "UTSA",
+        "away": "North Texas",
+        "side": "away",
+        "team": "North Texas",
+        "predicted": 4.1,
+        "open": 7.5,
+        "close": 4.5,
+        "edge": -3.4,
+        "actual": 1,
+        "result": "win",
+        "units": 0.909,
+        "clv": 3.0
+      },
+      {
+        "week": 14,
         "home": "Buffalo",
         "away": "Toledo",
         "side": "away",
@@ -5810,6 +5840,21 @@
         "result": "loss",
         "units": -1.0,
         "clv": 1.0
+      },
+      {
+        "week": 14,
+        "home": "Georgia",
+        "away": "Texas",
+        "side": "away",
+        "team": "Texas",
+        "predicted": 6.3,
+        "open": 9.5,
+        "close": 7.5,
+        "edge": -3.2,
+        "actual": 17,
+        "result": "loss",
+        "units": -1.0,
+        "clv": 2.0
       }
     ]
   },
@@ -12669,7 +12714,10 @@
         "week": 13
       },
       {
+        "actual": 10,
         "away": "Indiana",
+        "close": 14.0,
+        "clv": 28.0,
         "edge": 6.9,
         "game_id": 401869534,
         "home": "UCLA",
@@ -12679,8 +12727,10 @@
         "neutral": true,
         "open": -13.5,
         "predicted": -6.6,
+        "result": "win",
         "side": "home",
         "taken": -14.0,
+        "units": 0.909,
         "week": 14
       },
       {
@@ -12704,7 +12754,10 @@
         "week": 14
       },
       {
+        "actual": 1,
         "away": "North Texas",
+        "close": 4.5,
+        "clv": 3.0,
         "edge": -3.4,
         "game_id": 401869532,
         "home": "UTSA",
@@ -12714,8 +12767,10 @@
         "neutral": false,
         "open": 7.5,
         "predicted": 4.1,
+        "result": "win",
         "side": "away",
         "taken": 7.5,
+        "units": 0.909,
         "week": 14
       },
       {
@@ -12739,7 +12794,10 @@
         "week": 14
       },
       {
+        "actual": 17,
         "away": "Texas",
+        "close": 7.5,
+        "clv": 2.0,
         "edge": -3.2,
         "game_id": 401869545,
         "home": "Georgia",
@@ -12749,19 +12807,36 @@
         "neutral": true,
         "open": 9.5,
         "predicted": 6.3,
+        "result": "loss",
         "side": "away",
         "taken": 9.5,
+        "units": -1.0,
         "week": 14
+      },
+      {
+        "away": "Navy",
+        "edge": 6.1,
+        "game_id": 401862844,
+        "home": "Army",
+        "kickoff": "2026-12-12T20:00:00.000Z",
+        "loggedAt": "2026-12-06T17:30Z",
+        "model": "roster-prior",
+        "neutral": true,
+        "open": -2.5,
+        "predicted": 3.6,
+        "side": "home",
+        "taken": 1.5,
+        "week": 15
       }
     ],
-    "logged": 350,
+    "logged": 351,
     "earlier": 48,
-    "graded": 347,
-    "wins": 168,
-    "losses": 171,
+    "graded": 350,
+    "wins": 170,
+    "losses": 172,
     "pushes": 8,
-    "ats": 0.4956,
-    "units": -18.29,
-    "clv": 0.32
+    "ats": 0.4971,
+    "units": -17.47,
+    "clv": 0.41
   }
 }

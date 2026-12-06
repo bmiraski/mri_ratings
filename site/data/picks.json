@@ -6853,7 +6853,10 @@
    "week": 13
   },
   {
+   "actual": 1,
    "away": "North Texas",
+   "close": 4.5,
+   "clv": 3.0,
    "edge": -3.4,
    "game_id": 401869532,
    "home": "UTSA",
@@ -6863,12 +6866,17 @@
    "neutral": false,
    "open": 7.5,
    "predicted": 4.1,
+   "result": "win",
    "side": "away",
    "taken": 7.5,
+   "units": 0.909,
    "week": 14
   },
   {
+   "actual": 17,
    "away": "Texas",
+   "close": 7.5,
+   "clv": 2.0,
    "edge": -3.2,
    "game_id": 401869545,
    "home": "Georgia",
@@ -6878,12 +6886,17 @@
    "neutral": true,
    "open": 9.5,
    "predicted": 6.3,
+   "result": "loss",
    "side": "away",
    "taken": 9.5,
+   "units": -1.0,
    "week": 14
   },
   {
+   "actual": 10,
    "away": "Indiana",
+   "close": 14.0,
+   "clv": 28.0,
    "edge": 6.9,
    "game_id": 401869534,
    "home": "UCLA",
@@ -6893,8 +6906,10 @@
    "neutral": true,
    "open": -13.5,
    "predicted": -6.6,
+   "result": "win",
    "side": "home",
    "taken": -14.0,
+   "units": 0.909,
    "week": 14
   },
   {
@@ -6936,6 +6951,21 @@
    "taken": -7.5,
    "units": -1.0,
    "week": 14
+  },
+  {
+   "away": "Navy",
+   "edge": 6.1,
+   "game_id": 401862844,
+   "home": "Army",
+   "kickoff": "2026-12-12T20:00:00.000Z",
+   "loggedAt": "2026-12-06T17:30Z",
+   "model": "roster-prior",
+   "neutral": true,
+   "open": -2.5,
+   "predicted": 3.6,
+   "side": "home",
+   "taken": 1.5,
+   "week": 15
   }
  ],
  "season": 2026,
