@@ -42590,7 +42590,7 @@
       }
     }
   },
-  "digest": "7bfba6d9496a2301",
+  "digest": "a0d4ae492a7a5da1",
   "betting": {
     "seasons": [
       2014,
@@ -74062,6 +74062,79 @@
               "upsets": 20,
               "z": -0.10293142995358635
             },
+            "14": {
+              "expectedUpsets": 3.0004048986983785,
+              "fallout": {
+                "gained": [
+                  {
+                    "change": 0.1727,
+                    "team": "Wake Forest"
+                  },
+                  {
+                    "change": 0.1027,
+                    "team": "Indiana"
+                  },
+                  {
+                    "change": 0.0539,
+                    "team": "UTSA"
+                  }
+                ],
+                "lost": [
+                  {
+                    "change": -0.0973,
+                    "team": "UCLA"
+                  },
+                  {
+                    "change": -0.0719,
+                    "team": "Texas Tech"
+                  },
+                  {
+                    "change": -0.0598,
+                    "team": "Miami (FL)"
+                  }
+                ],
+                "moved": 0.3655
+              },
+              "final": true,
+              "games": 10,
+              "missingPregame": 0,
+              "percentile": 63.82,
+              "reconstructed": false,
+              "shocks": [
+                {
+                  "awayScore": 20,
+                  "gameId": 401869535,
+                  "homeScore": 17,
+                  "loser": "Liberty",
+                  "loserScore": 17,
+                  "pregameWinProb": 0.20413227506242326,
+                  "winner": "Jacksonville State",
+                  "winnerScore": 20
+                },
+                {
+                  "awayScore": 34,
+                  "gameId": 401858318,
+                  "homeScore": 31,
+                  "loser": "Miami (FL)",
+                  "loserScore": 31,
+                  "pregameWinProb": 0.34604925279338283,
+                  "winner": "Wake Forest",
+                  "winnerScore": 34
+                },
+                {
+                  "awayScore": 21,
+                  "gameId": 401869534,
+                  "homeScore": 31,
+                  "loser": "UCLA",
+                  "loserScore": 21,
+                  "pregameWinProb": 0.3509308648682193,
+                  "winner": "Indiana",
+                  "winnerScore": 31
+                }
+              ],
+              "upsets": 3,
+              "z": 0.2517300632110665
+            },
             "2": {
               "expectedUpsets": 12.937631957203852,
               "fallout": {
@@ -74645,79 +74718,6 @@
               ],
               "upsets": 12,
               "z": -0.2851514352063617
-            },
-            "14": {
-              "games": 10,
-              "upsets": 3,
-              "expectedUpsets": 3.0004048986983785,
-              "z": 0.2517300632110665,
-              "shocks": [
-                {
-                  "gameId": 401869535,
-                  "winner": "Jacksonville State",
-                  "loser": "Liberty",
-                  "pregameWinProb": 0.20413227506242326,
-                  "winnerScore": 20,
-                  "loserScore": 17,
-                  "homeScore": 17,
-                  "awayScore": 20
-                },
-                {
-                  "gameId": 401858318,
-                  "winner": "Wake Forest",
-                  "loser": "Miami (FL)",
-                  "pregameWinProb": 0.34604925279338283,
-                  "winnerScore": 34,
-                  "loserScore": 31,
-                  "homeScore": 31,
-                  "awayScore": 34
-                },
-                {
-                  "gameId": 401869534,
-                  "winner": "Indiana",
-                  "loser": "UCLA",
-                  "pregameWinProb": 0.3509308648682193,
-                  "winnerScore": 31,
-                  "loserScore": 21,
-                  "homeScore": 31,
-                  "awayScore": 21
-                }
-              ],
-              "missingPregame": 0,
-              "final": true,
-              "reconstructed": false,
-              "fallout": {
-                "moved": 0.3655,
-                "gained": [
-                  {
-                    "team": "Wake Forest",
-                    "change": 0.1727
-                  },
-                  {
-                    "team": "Indiana",
-                    "change": 0.1027
-                  },
-                  {
-                    "team": "UTSA",
-                    "change": 0.0539
-                  }
-                ],
-                "lost": [
-                  {
-                    "team": "UCLA",
-                    "change": -0.0973
-                  },
-                  {
-                    "team": "Texas Tech",
-                    "change": -0.0719
-                  },
-                  {
-                    "team": "Miami (FL)",
-                    "change": -0.0598
-                  }
-                ]
-              },
-              "percentile": 63.82
             }
           }
         }
