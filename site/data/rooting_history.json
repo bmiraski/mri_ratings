@@ -16132,9 +16132,27 @@
    }
   },
   "15": {
-   "generated": "2026-12-06T18:02:28Z",
+   "generated": "2026-12-07T17:11:07Z",
    "teams": {
-    "UTSA": [
+    "Notre Dame": [
+     {
+      "gameId": 401862844,
+      "home": "Army",
+      "away": "Navy",
+      "kickoff": "2026-12-12T20:00:00.000Z",
+      "neutral": true,
+      "rootFor": "Navy",
+      "rootForWinProb": 0.413,
+      "upsetNeeded": true,
+      "ifRoot": 0.9375,
+      "ifNot": 0.9318,
+      "delta": 0.0057,
+      "playoffDelta": 0.0057,
+      "confTitleDelta": 0.0,
+      "byeDelta": 0.0092
+     }
+    ],
+    "Boise State": [
      {
       "gameId": 401862844,
       "home": "Army",
@@ -16144,11 +16162,29 @@
       "rootFor": "Army",
       "rootForWinProb": 0.587,
       "upsetNeeded": false,
-      "ifRoot": 0.6194,
-      "ifNot": 0.5937,
-      "delta": 0.0257,
-      "playoffDelta": 0.0048,
-      "confTitleDelta": 0.0257,
+      "ifRoot": 0.6493,
+      "ifNot": 0.6439,
+      "delta": 0.0054,
+      "playoffDelta": 0.0054,
+      "confTitleDelta": 0.0,
+      "byeDelta": 0.0
+     }
+    ],
+    "UTSA": [
+     {
+      "gameId": 401862844,
+      "home": "Army",
+      "away": "Navy",
+      "kickoff": "2026-12-12T20:00:00.000Z",
+      "neutral": true,
+      "rootFor": "Navy",
+      "rootForWinProb": 0.413,
+      "upsetNeeded": true,
+      "ifRoot": 0.2839,
+      "ifNot": 0.2781,
+      "delta": 0.0058,
+      "playoffDelta": 0.0058,
+      "confTitleDelta": 0.0211,
       "byeDelta": 0.0
      }
     ]
