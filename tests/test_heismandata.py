@@ -99,6 +99,23 @@ def test_after_the_ballots_close_the_last_odds_are_shown_and_never_recomputed(tm
     assert heismandata.build(2026, PAYLOAD, tmp_path / "none.json", today=dt.date(2026, 12, 8), odds_fn=boom) is None
 
 
+def test_once_the_finalists_are_named_only_they_can_win(tmp_path, monkeypatch) -> None:
+    path = tmp_path / "h.json"
+    heismandata.build(2026, PAYLOAD, path, today=dt.date(2026, 12, 6), odds_fn=lambda p, sims: odds())
+    voting = {**data.load_voting(), "announced": {"2026": {"source": "https://example.test", "players": [
+        {"player": "Cy G.", "school": "Gamma", "scoredAs": "Cy Gamma"}, {"player": "Ann Alpha", "school": "Alpha"},
+        {"player": "Dee Fender", "school": "Beta"}]}}}
+    monkeypatch.setattr(data, "load_voting", lambda: voting)
+    page = heismandata.build(2026, PAYLOAD, path, today=dt.date(2026, 12, 8))
+    view = page["finalists"]
+    assert [(r["player"], r.get("rank"), r["win"]) for r in view["players"]] == [
+        ("Ann Alpha", 1, pytest.approx(0.30 / 0.35, abs=1e-4)), ("Cy G.", 3, pytest.approx(0.05 / 0.35, abs=1e-4)),
+        ("Dee Fender", None, None)]                                      # never scored: listed, with no number
+    assert [m["player"] for m in view["missed"]] == ["Bob Beta"] and view["others"] == pytest.approx(0.65)
+    assert set(page["byTeam"]) == {"Alpha", "Gamma"}                    # team pages drop players who can no longer win
+    assert page["players"][0]["win"] == 0.3                             # the frozen table is left as it was
+
+
 # ---- the market benchmark, the finalist view, defenders
 
 def market_file(tmp_path, as_of="2026-09-20", odds=None):
