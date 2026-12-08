@@ -5,60 +5,25 @@
     "WR/TE": 0.038
   },
   "byTeam": {
-    "Arizona": {
-      "player": "Noah Fifita",
-      "position": "QB",
-      "win": 0.0015
-    },
-    "Boise State": {
-      "player": "Dylan Riley",
-      "position": "RB",
-      "win": 0.0018
-    },
-    "Duke": {
-      "player": "Nate Sheppard",
-      "position": "RB",
-      "win": 0.0037
-    },
-    "Georgia": {
-      "player": "Gunner Stockton",
-      "position": "QB",
-      "win": 0.0362
-    },
-    "Indiana": {
-      "player": "Charlie Becker",
-      "position": "WR/TE",
-      "win": 0.0077
+    "Utah": {
+      "player": "Devon Dampier",
+      "win": 0.7777,
+      "position": "QB"
     },
     "Miami (FL)": {
       "player": "Darian Mensah",
-      "position": "QB",
-      "win": 0.1706
+      "win": 0.1867,
+      "position": "QB"
+    },
+    "Wake Forest": {
+      "player": "Gio Lopez",
+      "win": 0.019,
+      "position": "QB"
     },
     "Ohio State": {
       "player": "Jeremiah Smith",
-      "position": "WR/TE",
-      "win": 0.0152
-    },
-    "Oklahoma State": {
-      "player": "Drew Mestemaker",
-      "position": "QB",
-      "win": 0.0029
-    },
-    "Texas": {
-      "player": "Arch Manning",
-      "position": "QB",
-      "win": 0.0047
-    },
-    "Utah": {
-      "player": "Devon Dampier",
-      "position": "QB",
-      "win": 0.7107
-    },
-    "Wake Forest": {
-      "player": "Giovanni Lopez",
-      "position": "QB",
-      "win": 0.0174
+      "win": 0.0166,
+      "position": "WR/TE"
     }
   },
   "candidates": 65,
@@ -1827,5 +1792,99 @@
     "2023": "Jayden Daniels",
     "2024": "Travis Hunter",
     "2025": "Fernando Mendoza"
+  },
+  "finalists": {
+    "players": [
+      {
+        "player": "Devon Dampier",
+        "team": "Utah",
+        "position": "QB",
+        "rank": 1,
+        "before": 0.7107,
+        "finalist": 0.9951,
+        "line": {
+          "passTd": 33,
+          "passYds": 3329,
+          "recTd": 0,
+          "recYds": 29,
+          "rushTd": 12,
+          "rushYds": 768
+        },
+        "group": "QB",
+        "teamRank": 9,
+        "teamRecord": "13\u20130",
+        "win": 0.7777
+      },
+      {
+        "player": "Darian Mensah",
+        "team": "Miami (FL)",
+        "position": "QB",
+        "rank": 2,
+        "before": 0.1706,
+        "finalist": 0.863,
+        "line": {
+          "passTd": 36,
+          "passYds": 3977,
+          "recTd": 0,
+          "recYds": 0,
+          "rushTd": 2,
+          "rushYds": 192
+        },
+        "group": "QB",
+        "teamRank": 6,
+        "teamRecord": "11\u20132",
+        "win": 0.1867
+      },
+      {
+        "player": "Gio Lopez",
+        "team": "Wake Forest",
+        "position": "QB",
+        "rank": 4,
+        "before": 0.0174,
+        "finalist": 0.2385,
+        "line": {
+          "passTd": 25,
+          "passYds": 3123,
+          "recTd": 0,
+          "recYds": 0,
+          "rushTd": 12,
+          "rushYds": 491
+        },
+        "group": "QB",
+        "teamRank": 13,
+        "teamRecord": "12\u20131",
+        "win": 0.019
+      },
+      {
+        "player": "Jeremiah Smith",
+        "team": "Ohio State",
+        "position": "WR/TE",
+        "rank": 5,
+        "before": 0.0152,
+        "finalist": 0.247,
+        "line": {
+          "passTd": 0,
+          "passYds": 0,
+          "recTd": 20,
+          "recYds": 1572,
+          "rushTd": 0,
+          "rushYds": 7
+        },
+        "group": "REC",
+        "teamRank": 4,
+        "teamRecord": "8\u20134",
+        "win": 0.0166
+      }
+    ],
+    "missed": [
+      {
+        "player": "Gunner Stockton",
+        "team": "Georgia",
+        "rank": 3,
+        "finalist": 0.6015
+      }
+    ],
+    "others": 0.0861,
+    "source": "https://www.heisman.com/articles/dampier-lopez-mensah-smith-named-2026-heisman-finalists/"
   }
 }
