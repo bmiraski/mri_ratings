@@ -85,6 +85,32 @@ def defender_rate(voting: dict) -> dict:
     return {"seasons": len(seasons), "count": len(years), "years": years, "names": [n for y in years for n in hit[y]]}
 
 
+def finalists_view(page: dict, announced: dict) -> dict:
+    """The invited players beside where the last odds had them, and what the invitations do to those odds.
+
+    Only a finalist can win, so everyone else's chance goes and the finalists' last chances are rescaled to add
+    to one. That is arithmetic on the frozen odds, not a new forecast: the model learns nothing else from who
+    was invited. A finalist the model never scored (a defender, say) gets no number.
+    """
+    scored = page["players"] + page.get("field", [])
+    by_name = {(data.normalize(r["player"]), r["team"]): r for r in reversed(scored)}   # the higher-ranked of two like names
+    rows = []
+    for f in announced["players"]:
+        r = by_name.get((data.normalize(f.get("scoredAs", f["player"])), f["school"]))
+        rows.append({"player": f["player"], "team": f["school"], **({} if r is None else {
+            "position": r["position"], "rank": r["rank"], "before": r["win"], "finalist": r["finalist"],
+            "line": r["line"], "group": r["group"], "teamRank": r["teamRank"], "teamRecord": r["teamRecord"]})})
+    total = sum(r.get("before", 0.0) for r in rows)
+    for r in rows:
+        r["win"] = round(r["before"] / total, 4) if "before" in r and total > 0 else None
+    rows.sort(key=lambda r: r.get("rank", len(scored) + 1))
+    # Players we had in as many places as there were invitations, who were not invited.
+    invited = {(r["team"], r.get("rank")) for r in rows}
+    missed = [{"player": r["player"], "team": r["team"], "rank": r["rank"], "finalist": r["finalist"]}
+              for r in scored if r["rank"] <= len(rows) and (r["team"], r["rank"]) not in invited]
+    return {"players": rows, "missed": missed, "others": round(max(0.0, 1.0 - total), 4), "source": announced["source"]}
+
+
 def build(year: int, payload: dict, history_path: Path, *, today: dt.date | None = None, odds_fn=None,
           sims: int = 10_000, defenders_fn=None) -> dict | None:
     """The page's data, or None if there is nothing honest to show."""
@@ -101,7 +127,14 @@ def build(year: int, payload: dict, history_path: Path, *, today: dt.date | None
             return None
         week = max(int(w) for w in history["weeks"])
         frozen = history["weeks"][str(week)]
-        return {**frozen["page"], "closed": True, "updated": frozen["page"]["updated"], "dates": dates}
+        page = {**frozen["page"], "closed": True, "updated": frozen["page"]["updated"], "dates": dates}
+        announced = voting.get("announced", {}).get(str(year))
+        if announced:
+            page["finalists"] = finalists_view(page, announced)
+            # Team pages quote a team's candidate: only the finalists are still candidates.
+            page["byTeam"] = {r["team"]: {"player": r["player"], "win": r["win"], "position": r["position"]}
+                              for r in page["finalists"]["players"] if r["win"] is not None}
+        return page
 
     result = (odds_fn or live.current_odds)(payload, sims=sims)
     if not result:

@@ -3926,7 +3926,37 @@ def heisman_page(payload: dict) -> str:
       <tbody>{field_rows}</tbody></table></div>
   </details>"""
 
-    if h.get("closed") and dates:
+    finalists = h.get("finalists")
+    finalists_section = ""
+    if finalists:
+        def finalist_row(r: dict) -> str:
+            detail = f' &middot; <span style="white-space:nowrap">#{r["teamRank"]}, {r["teamRecord"]}</span>' if r.get("teamRank") else ""
+            return f"""<tr>
+      <td class="opp"><span class="nmcell">{mark(r['team'])}<strong>{esc(r['player'])}</strong></span>
+        <div class="muted small">{f"{esc(r['position'])} &middot; " if r.get('position') else ""}{team_link(r['team'])}{detail}</div></td>
+      <td class="num">{f"#{r['rank']}" if r.get('rank') else '&ndash;'}</td>
+      <td class="num">{_pct(r.get('finalist'))}</td>
+      <td class="num muted">{_pct(r.get('before'))}</td>
+      <td class="num prob"><span class="pbar" style="width:{min((r['win'] or 0) * 150, 130):.0f}px"></span>{_pct(r['win'])}</td>
+      <td class="muted small">{line(r) if r.get('line') else 'Not scored by the model'}</td></tr>"""
+
+        missed = "".join(f" We had {esc(m['player'])} ({esc(m['team'])}) #{m['rank']}, with a {_pct(m['finalist'])} chance of being invited. No invitation came."
+                         for m in finalists["missed"])
+        finalists_section = f"""
+  <h2>The finalists</h2>
+  <div class="tablewrap"><table class="slate heisman"><thead><tr><th>Player</th><th class="num" title="Where the last odds before the vote ranked the player">Our rank</th>
+    <th class="num" title="The chance those odds gave of being a finalist">Finalist chance</th><th class="num" title="Chance to win before the finalists were named">Win, before</th>
+    <th class="num" title="Chance to win now that only the finalists can">Win, now</th><th>Season</th></tr></thead>
+    <tbody>{"".join(finalist_row(r) for r in finalists["players"])}</tbody></table></div>
+  <p><strong>What the announcement changes.</strong> Only a finalist can win, so the {_pct(finalists['others'])} chance we had given everyone else is gone, and each finalist's
+  last chance is scaled up in proportion. That is the whole adjustment: the order among them does not change, and the model reads nothing else into who was invited.{missed}</p>
+  <p class="hint"><a href="{esc(finalists['source'])}">The Heisman Trust's announcement</a>.</p>
+  <h2>The last odds before the vote</h2>"""
+
+    if finalists and dates:
+        status = (f'<p class="hint"><strong>Voting closed {esc(dt_label(dates["votingDeadline"]))}.</strong> The winner is named '
+                  f'{esc(dt_label(dates["ceremony"]))}. Our odds were last run through Week {h["week"]}, before the ballots were in.</p>')
+    elif h.get("closed") and dates:
         status = (f'<p class="hint"><strong>Voting closed {esc(dt_label(dates["votingDeadline"]))}.</strong> These are the last odds before the ballots '
                   f'were in, as of Week {h["week"]}; they are not updated after the voters have decided. Finalists were announced '
                   f'{esc(dt_label(dates["finalistsAnnounced"]))} and the winner is named {esc(dt_label(dates["ceremony"]))}.</p>')
@@ -4026,6 +4056,7 @@ def heisman_page(payload: dict) -> str:
   <h1>Heisman odds</h1>
   <p class="lead">Who is likely to win the Heisman Trophy, and who is likely to be in New York. A model's guess, built to be checked: below the table is how it has done on every season since 2013.</p>
   {status}
+  {finalists_section}
   <div class="tablewrap"><table class="slate heisman"><thead><tr><th>#</th><th>Player</th><th class="num">Win</th><th title="Change since last week">Wk</th><th class="num" title="Chance of finishing in the top four of the voting, the ceremony's finalists">Finalist</th>
     <th>So far</th><th class="num" title="Projected total yards at the end of the regular season">Proj. yds</th>{'<th class="num" title="What a sportsbook is paying, as a benchmark. It does not feed the model.">Market</th>' if market else ''}<th>What has to happen</th></tr></thead>
     <tbody>{body_rows}</tbody>
