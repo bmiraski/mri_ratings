@@ -37,7 +37,9 @@
           },
           "market": 7.0,
           "open": 6.5,
-          "total": 53.5
+          "total": 53.5,
+          "edge": 4.1,
+          "flagged": true
         },
         {
           "id": 401874404,
@@ -61,7 +63,9 @@
           },
           "market": -11.5,
           "open": -11.5,
-          "total": 57.5
+          "total": 57.5,
+          "edge": -2.4,
+          "flagged": false
         }
       ]
     },
@@ -91,7 +95,9 @@
           },
           "market": 5.5,
           "open": 6.0,
-          "total": 55.5
+          "total": 55.5,
+          "edge": 0.7,
+          "flagged": false
         }
       ]
     },
@@ -121,7 +127,9 @@
           },
           "market": -3.0,
           "open": -3.0,
-          "total": 65.5
+          "total": 65.5,
+          "edge": 6.5,
+          "flagged": true
         },
         {
           "id": 401874406,
@@ -145,7 +153,9 @@
           },
           "market": 13.5,
           "open": 11.5,
-          "total": 54.5
+          "total": 54.5,
+          "edge": 15.9,
+          "flagged": true
         },
         {
           "id": 401874295,
@@ -174,6 +184,8 @@
           "market": 1.5,
           "open": -2.5,
           "total": 43.5,
+          "edge": 1.2,
+          "flagged": false,
           "stake": {
             "side": "away",
             "ifWin": 0.0301,
@@ -216,6 +228,8 @@
           "market": 4.0,
           "open": 6.0,
           "total": 36.5,
+          "edge": 1.9,
+          "flagged": false,
           "stake": {
             "side": "home",
             "ifWin": 0.0527,
@@ -252,6 +266,8 @@
           "market": 20.5,
           "open": 20.5,
           "total": 51.5,
+          "edge": 0.9,
+          "flagged": false,
           "stake": {
             "side": "home",
             "ifWin": 0.1401,
@@ -288,6 +304,8 @@
           "market": 7.0,
           "open": 6.5,
           "total": 64.5,
+          "edge": 3.1,
+          "flagged": true,
           "stake": {
             "side": "home",
             "ifWin": 0.0782,
@@ -325,7 +343,9 @@
           },
           "market": -3.5,
           "open": -4.0,
-          "total": 52.5
+          "total": 52.5,
+          "edge": 1.2,
+          "flagged": false
         },
         {
           "id": 401874408,
@@ -349,7 +369,9 @@
           },
           "market": 10.0,
           "open": 7.5,
-          "total": 56.5
+          "total": 56.5,
+          "edge": -0.4,
+          "flagged": false
         }
       ]
     },
@@ -379,7 +401,9 @@
           },
           "market": -3.0,
           "open": 2.5,
-          "total": 55.5
+          "total": 55.5,
+          "edge": -0.5,
+          "flagged": false
         },
         {
           "id": 401874410,
@@ -403,7 +427,9 @@
           },
           "market": 7.5,
           "open": 7.5,
-          "total": 51.5
+          "total": 51.5,
+          "edge": -2.5,
+          "flagged": false
         },
         {
           "id": 401874411,
@@ -427,7 +453,9 @@
           },
           "market": 4.5,
           "open": 4.5,
-          "total": 50.5
+          "total": 50.5,
+          "edge": 5.6,
+          "flagged": true
         }
       ]
     },
@@ -457,7 +485,9 @@
           },
           "market": 1.5,
           "open": 1.5,
-          "total": 51.5
+          "total": 51.5,
+          "edge": -3.8,
+          "flagged": true
         },
         {
           "id": 401874413,
@@ -481,7 +511,9 @@
           },
           "market": 7.5,
           "open": 7.5,
-          "total": 53.5
+          "total": 53.5,
+          "edge": -12.5,
+          "flagged": true
         },
         {
           "id": 401915245,
@@ -505,7 +537,9 @@
           },
           "market": 1.5,
           "open": 1.5,
-          "total": 65.5
+          "total": 65.5,
+          "edge": 5.9,
+          "flagged": true
         },
         {
           "id": 401874414,
@@ -529,7 +563,9 @@
           },
           "market": -3.0,
           "open": -2.5,
-          "total": 41.5
+          "total": 41.5,
+          "edge": 4.1,
+          "flagged": true
         }
       ]
     },
@@ -559,7 +595,9 @@
           },
           "market": -2.5,
           "open": -2.5,
-          "total": 45.5
+          "total": 45.5,
+          "edge": 7.7,
+          "flagged": true
         },
         {
           "id": 401874416,
@@ -583,7 +621,9 @@
           },
           "market": 1.5,
           "open": 1.5,
-          "total": 51.5
+          "total": 51.5,
+          "edge": -0.9,
+          "flagged": false
         }
       ]
     },
@@ -613,7 +653,9 @@
           },
           "market": 1.5,
           "open": 1.5,
-          "total": 42.5
+          "total": 42.5,
+          "edge": 6.2,
+          "flagged": true
         },
         {
           "id": 401874418,
@@ -637,7 +679,9 @@
           },
           "market": -2.5,
           "open": -2.5,
-          "total": 51.5
+          "total": 51.5,
+          "edge": -1.0,
+          "flagged": false
         },
         {
           "id": 401874419,
@@ -661,7 +705,9 @@
           },
           "market": 4.0,
           "open": 4.0,
-          "total": 48.5
+          "total": 48.5,
+          "edge": -4.0,
+          "flagged": true
         },
         {
           "id": 401874420,
@@ -685,7 +731,9 @@
           },
           "market": -2.5,
           "open": -2.5,
-          "total": 48.5
+          "total": 48.5,
+          "edge": 2.3,
+          "flagged": false
         },
         {
           "id": 401874422,
@@ -709,7 +757,9 @@
           },
           "market": 3.5,
           "open": 3.5,
-          "total": 41.5
+          "total": 41.5,
+          "edge": -4.9,
+          "flagged": true
         }
       ]
     },
@@ -739,7 +789,9 @@
           },
           "market": 3.5,
           "open": 3.5,
-          "total": 50.5
+          "total": 50.5,
+          "edge": -4.2,
+          "flagged": true
         },
         {
           "id": 401915453,
@@ -763,7 +815,9 @@
           },
           "market": 5.5,
           "open": 5.5,
-          "total": 51.5
+          "total": 51.5,
+          "edge": -0.4,
+          "flagged": false
         }
       ]
     },
@@ -793,7 +847,9 @@
           },
           "market": 11.5,
           "open": 11.5,
-          "total": 45.5
+          "total": 45.5,
+          "edge": 8.0,
+          "flagged": true
         },
         {
           "id": 401874425,
@@ -817,7 +873,9 @@
           },
           "market": -2.5,
           "open": -2.5,
-          "total": 51.5
+          "total": 51.5,
+          "edge": 4.1,
+          "flagged": true
         },
         {
           "id": 401874426,
@@ -841,7 +899,9 @@
           },
           "market": 4.0,
           "open": 4.0,
-          "total": 55.5
+          "total": 55.5,
+          "edge": 7.6,
+          "flagged": true
         }
       ]
     },
@@ -871,7 +931,9 @@
           },
           "market": 7.5,
           "open": 7.0,
-          "total": 49.5
+          "total": 49.5,
+          "edge": -8.5,
+          "flagged": true
         },
         {
           "id": 401874428,
@@ -895,7 +957,9 @@
           },
           "market": 3.0,
           "open": 3.0,
-          "total": 46.5
+          "total": 46.5,
+          "edge": -4.5,
+          "flagged": true
         }
       ]
     },
@@ -925,7 +989,9 @@
           },
           "market": -3.0,
           "open": -2.5,
-          "total": 47.5
+          "total": 47.5,
+          "edge": 0.6,
+          "flagged": false
         },
         {
           "id": 401874396,
@@ -949,7 +1015,9 @@
           },
           "market": 4.5,
           "open": 4.5,
-          "total": 48.5
+          "total": 48.5,
+          "edge": 1.7,
+          "flagged": false
         },
         {
           "id": 401874430,
@@ -973,7 +1041,9 @@
           },
           "market": 1.5,
           "open": -1.5,
-          "total": 58.5
+          "total": 58.5,
+          "edge": 2.9,
+          "flagged": false
         },
         {
           "id": 401874431,
@@ -997,7 +1067,9 @@
           },
           "market": 2.5,
           "open": 6.5,
-          "total": 43.5
+          "total": 43.5,
+          "edge": -2.1,
+          "flagged": false
         }
       ]
     },
@@ -1027,7 +1099,9 @@
           },
           "market": -4.5,
           "open": -5.5,
-          "total": 37.5
+          "total": 37.5,
+          "edge": 0.4,
+          "flagged": false
         },
         {
           "id": 401874433,
@@ -1051,7 +1125,9 @@
           },
           "market": 2.5,
           "open": 2.5,
-          "total": 59.5
+          "total": 59.5,
+          "edge": -4.8,
+          "flagged": true
         },
         {
           "id": 401923399,
@@ -1075,7 +1151,9 @@
           },
           "market": 10.0,
           "open": 10.0,
-          "total": 44.5
+          "total": 44.5,
+          "edge": -6.0,
+          "flagged": true
         },
         {
           "id": 401874395,
@@ -1099,7 +1177,9 @@
           },
           "market": 6.5,
           "open": 6.5,
-          "total": 51.5
+          "total": 51.5,
+          "edge": 12.6,
+          "flagged": true
         }
       ]
     }
@@ -1111,6 +1191,6 @@
     401874298,
     401874296
   ],
-  "flagged": 0,
+  "flagged": 22,
   "games": 40
 }

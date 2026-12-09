@@ -74,7 +74,13 @@ def dog_pick(game: dict) -> str | None:
 
 
 def fade_picks(game: dict, fades: dict) -> list[tuple[str, str]]:
-    """(side to bet, team being faded) for each faded team in the game - unless both are, which is no bet."""
+    """(side to bet, team being faded) for each faded team in the game - unless both are, which is no bet.
+
+    A bet needs a price: a game with no market line is no pick, which is also what ``update_log`` already
+    does when it logs picks. Without this the page listed such games, and drew a line for them from a ``None``.
+    """
+    if game.get("market") is None:
+        return []
     home_faded, away_faded = game["home"] in fades, game["away"] in fades
     if home_faded and away_faded:
         return []

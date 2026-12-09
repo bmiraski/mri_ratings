@@ -43,6 +43,12 @@ def test_fading_both_teams_is_no_bet() -> None:
     assert bb_tracker.fade_picks(game(), {"Hosts": {}}) == [("away", "Hosts")]
 
 
+def test_a_game_with_no_line_is_not_a_fade_pick() -> None:
+    # The pick table draws "team +x.x" from the market; with none it crashed the whole basketball build.
+    assert bb_tracker.fade_picks(game(market=None), {"Hosts": {}}) == []
+    assert bb_tracker.tags(game(market=None), {"Hosts": {}}) == {}
+
+
 def test_picks_are_logged_once_and_graded_with_closing_line_value(tmp_path) -> None:
     path = tmp_path / "picks.json"
     fades = {"Hosts": {"covers": 2, "misses": 9}}

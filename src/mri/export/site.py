@@ -3138,7 +3138,8 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
         if bowls:
             hint = (f"""<strong>Pre</strong> is the model&rsquo;s win chance before kickoff. <strong>Model</strong> is the
   favourite and the margin the ratings predict; <strong>Market</strong> is the current line, with the opener beneath it
-  when it has moved. <strong>Title stake</strong> applies to College Football Playoff games only: the field is set, so
+  when it has moved. <strong>Edge</strong> is the gap between the model and the opening number and the side the model
+  likes more. <strong>Title stake</strong> applies to College Football Playoff games only: the field is set, so
   no game changes who is in it, only a team&rsquo;s chance of winning the championship. Live scores appear on the
   <a href="{up}slate.html">Slate</a> page while games are on. The {betting_ref} tracks the games where the model and
   the market disagree most; these are tracked, not recommended.""" + (

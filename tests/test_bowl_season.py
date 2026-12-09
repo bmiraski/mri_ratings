@@ -224,6 +224,20 @@ def test_playoff_games_carry_a_bowl_name_seeds_and_title_stakes(feed) -> None:
     assert stake["ifLose"] == 0.0 and stake["ifWin"] > stake["now"] > 0       # a first-round loss ends the title chase
 
 
+def test_bowl_games_show_an_edge_against_the_opening_line(feed, monkeypatch) -> None:
+    feed["schedule"] = december(army_navy_played=True)
+    lines = pd.DataFrame([
+        {"game_id": 9001, "market": -1.0, "market_open": -2.0, "total": 50.0, "source": "dk"},      # model: Ohio State by 15
+        {"game_id": 9002, "market": 3.0, "market_open": None, "total": None, "source": "dk"},       # no opener: the current line
+    ])
+    monkeypatch.setattr(slate.lines_module, "preferred_lines", lambda *a, **k: lines)
+    page = slate.build_bowls(2026, slate_payload(), {}, None, weekly_through(16, POWER))
+    games = {g["id"]: g for d in page["days"] for g in d["games"]}
+    # The edge is the model's line less the opener, or less the current line when there is no opener.
+    assert games[9001]["edge"] == round(games[9001]["predicted"] - -2.0, 1) and games[9001]["flagged"] is True
+    assert games[9002]["edge"] == round(games[9002]["predicted"] - 3.0, 1)
+
+
 def test_title_odds_add_up_and_a_win_never_hurts() -> None:
     from mri.sim import cfp
 

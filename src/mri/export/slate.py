@@ -267,6 +267,13 @@ def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.Da
             if row and row.get("edge") is not None:
                 entry["edge"] = row["edge"]
                 entry["flagged"] = (home, away) in flagged
+            elif is_post and entry.get("market") is not None:
+                # The betting board prices only the weekly slate's block, so the postseason's edge is worked out here
+                # the board's way: the model's line less the opening number (the current one if there is no opener),
+                # positive when the model likes the home side more.
+                reference = entry["open"] if entry.get("open") is not None else entry["market"]
+                entry["edge"] = round(predicted - reference, 1)
+                entry["flagged"] = abs(entry["edge"]) >= board_module.MIN_EDGE_TO_SHOW
             stake = (_title_stake(title_stakes.get((home, away)), home, away, title_now) if is_post
                      else _stake(leverage.get(str(int(game.game_id))), home, away, sim))
             if stake:
