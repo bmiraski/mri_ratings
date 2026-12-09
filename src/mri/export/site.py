@@ -247,6 +247,8 @@ def page(title: str, body: str, payload: dict, *, depth: int = 0, description: s
     # Football only, and only when the build produced them: the same rule as the
     # betting link, for the same reason.
     slate_link = f'\n      <a href="{up}slate.html">Slate</a>' if payload.get("slate") else ""
+    if payload.get("bowls"):
+        slate_link += f'\n      <a href="{up}bowls.html">Bowls</a>'
     if payload.get("chaos"):
         slate_link += f'\n      <a href="{up}chaos.html">Chaos</a>'
     sim_link = f'\n      <a href="{up}simulation.html">Simulation</a>' if payload.get("sim") else ""
@@ -2758,14 +2760,18 @@ def chaos_panel(chaos: dict | None, slate: dict, season: int | None = None, up: 
 
 
 def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dict] | None = None,
-               archive_id: str | None = None) -> str:
-    """This week's (football) or today's (basketball) slate, or with ``archive`` a finished one with finals."""
+               archive_id: str | None = None, bowls: bool = False) -> str:
+    """This week's (football) or today's (basketball) slate, or with ``archive`` a finished one with finals.
+
+    ``bowls`` draws the postseason slate (``payload["bowls"]``) instead: the same page, kept for the whole
+    postseason rather than replaced each week.
+    """
     from . import live
 
     bb = chrome_for(payload).sport == "basketball"
     sport = live.BASKETBALL if bb else live.FOOTBALL
     start_word = "tip-off" if bb else "kickoff"
-    slate = archive or payload["slate"]
+    slate = archive or payload["bowls" if bowls else "slate"]
     depth = 1 if archive else 0
     up = "../" * depth
     teams = archive["teams"] if archive else {t["team"]: t for t in payload["teams"]}
@@ -3039,7 +3045,7 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
     results = ""
     if slate.get("results"):
         results = f"""
-  <h2>{'Played before this page was saved' if archive else 'Already played this week'}</h2>
+  <h2>{'Played before this page was saved' if archive else 'Already played' if bowls else 'Already played this week'}</h2>
   <div class="tablewrap"><table class="slate">
     <thead><tr><th>Day</th><th>Final</th><th class="num">Model (entering the week)</th><th class="num">Called it</th>
     <th class="num">Model miss</th><th class="num">Market miss</th></tr></thead>
@@ -3064,7 +3070,7 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
     if bb:
         past = past[:ARCHIVE_LINKS]
     current_word = "Today" if bb else "This week"
-    current = f'<a href="{up}slate.html">{current_word}</a>' if archive and payload.get("slate") else ""
+    current = f'<a href="{up}slate.html">{current_word}</a>' if (archive or bowls) and payload.get("slate") else ""
     past_links = ""
     if past or current:
         links = [current] if current else []
@@ -3098,7 +3104,13 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
                  else f"Today's slate — MRI Basketball {season_text(payload)}")
         description = "Every Division I game today: model line, market line, live scores, and what rides on it."
     else:
-        if archive:
+        if bowls:
+            heading = "Bowl games slate"
+            lead = (f"Every bowl and playoff game of the {season} season, {slate['games']} with an FBS team so far. The model's line and "
+                    "win chance for each, the market's number beside it (DraftKings), and what the result does to the playoff picture. "
+                    "This page stays up for the whole postseason: playoff rounds are added as they are scheduled, and each game "
+                    "moves to the results table, with the model's pre-bowl call beside the score, once it is played.")
+        elif archive:
             heading = f"{week_name(slate)} slate, {season}"
             lead = (f"The slate as it stood before the Sunday refresh, with final scores. {slate['games']} games with an FBS team; "
                     "the model&rsquo;s line and win chance for each were set before kickoff.")
@@ -3108,7 +3120,12 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
                     "beside it (DraftKings), and what the result does to the playoff picture. Scores and live win chances appear "
                     "while games are on.")
         has_market = any("market" in g for g in by_id.values())
-        if archive and not has_market:
+        if bowls:
+            hint = (f"""<strong>Pre</strong> is the model&rsquo;s win chance before kickoff. <strong>Model</strong> is the
+  favourite and the margin the ratings predict; <strong>Market</strong> is the current line, with the opener beneath it
+  when it has moved. Live scores appear on the <a href="{up}slate.html">Slate</a> page while games are on. The
+  {betting_ref} tracks the games where the model and the market disagree most; these are tracked, not recommended.""")
+        elif archive and not has_market:
             # A season this old has no market line at all - explaining Market/Edge columns that
             # are all dashes would be actively confusing, not just unnecessary.
             hint = (f"""<strong>Pre</strong> is the model&rsquo;s win chance before kickoff. <strong>Model</strong> is the
@@ -3121,10 +3138,12 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
   and the opening number and the side the model likes more. The {betting_ref} tracks the large ones; these are
   tracked, not recommended.""")
         title = (f"{week_name(slate)} slate, {season} — MRI" if archive
+                 else f"Bowl games slate — MRI {season_text(payload)}" if bowls
                  else f"{week_name(slate)} slate — MRI {season_text(payload)}")
-        description = "Every game this week: model line, market line, live scores, and what rides on it."
+        description = ("Every bowl and playoff game: model line, market line, and what rides on it." if bowls
+                       else "Every game this week: model line, market line, live scores, and what rides on it.")
 
-    chaos_html = "" if bb else chaos_panel(payload.get("chaos"), slate, season, up)
+    chaos_html = "" if bb or bowls else chaos_panel(payload.get("chaos"), slate, season, up)
 
     body = f"""
   <article class="prose wide" id="slate" data-key="{esc(live.slate_key({**slate, 'season': season}))}">{day_nav}
@@ -3132,7 +3151,7 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
   <p class="lead">{lead}</p>
   <p class="hint">{hint}</p>{past_links}
 {chaos_html}{alerts}{key_panel}{filters}{days}{results}{fcs}
-  </article>{_SLATE_SCRIPT}{'' if archive else _SLATE_LIVE_SCRIPT}"""
+  </article>{_SLATE_SCRIPT}{'' if archive or bowls else _SLATE_LIVE_SCRIPT}"""
     return page(title, body, payload, depth=depth, description=description)
 
 
@@ -4788,9 +4807,10 @@ def build(payload: dict, site_root: Path, *, publish_details: bool = True) -> li
     archives = slate_archives(out_dir)
     slate_with_archives = lambda p: slate_page(p, archives=archives)                    # noqa: E731
     chaos_with_archives = lambda p: chaos_page(p, archives=archives)                    # noqa: E731
+    bowls_with_archives = lambda p: slate_page(p, archives=archives, bowls=True)        # noqa: E731
     for key, name, renderer in (("sim", "simulation", simulation_page), ("slate", "slate", slate_with_archives),
                                 ("gameday", "gameday", gameday_page), ("heisman", "heisman", heisman_page),
-                                ("chaos", "chaos", chaos_with_archives)):
+                                ("chaos", "chaos", chaos_with_archives), ("bowls", "bowls", bowls_with_archives)):
         if payload.get(key):
             write(out_dir / f"{name}.html", renderer(payload))
             write(out_dir / f"{name}.json", json.dumps(payload[key], indent=2))
@@ -4821,7 +4841,7 @@ def build(payload: dict, site_root: Path, *, publish_details: bool = True) -> li
 
     # The season tables are rendered into their own pages; carrying them in the
     # published JSON as well would roughly double it for no reader.
-    drop = {"seasons", "history", "gamelogs", "sim", "slate", "record", "simBacktest", "cfpCheck",
+    drop = {"seasons", "history", "gamelogs", "sim", "slate", "bowls", "record", "simBacktest", "cfpCheck",
             "priorModel", "priorBacktest", "priorState", "gameday", "gamedayBacktest",
             "heisman", "heismanBacktest", "bracketology", "bracketologyBacktest", "bbTracker", "bbStrategies",
             "hiddenHeisman", "rooting", "homefield", "preseason"} \

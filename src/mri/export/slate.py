@@ -85,16 +85,35 @@ def _stake(entry: dict | None, home: str, away: str, sim: dict | None) -> dict |
     return out
 
 
+def build_bowls(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.DataFrame, *,
+                now: dt.datetime | None = None) -> dict | None:
+    """The whole postseason as one slate: every bowl and playoff game the feed lists, played or not.
+
+    Unlike the weekly slate, which moves on once its games are done, this one stays put for the rest of the
+    season. Rebuilt on every refresh, it picks up playoff rounds as the feed schedules them and turns each
+    game into a result, with the model's pre-bowl call beside it, as it is played. None until the feed lists
+    a postseason game.
+    """
+    return build(year, payload, board, sim, weekly, now=now, postseason=True)
+
+
 def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.DataFrame, *,
-          now: dt.datetime | None = None) -> dict | None:
+          now: dt.datetime | None = None, postseason: bool = False) -> dict | None:
     schedule = _canonical(cfbd.games(year, completed_only=False))
     # A chronological block, the weekly ratings' numbering: the feed restarts the
     # postseason at week 1, so the lowest raw week would skip Army-Navy for the bowls.
     schedule["block"] = cfbd.sequence(schedule)
-    unplayed = schedule[~schedule["played"]]
-    if unplayed.empty:
-        return None
-    week = int(unplayed["block"].min())
+    if postseason:
+        # The bowls and the playoff are one block whether or not any of it has been played.
+        bowls = schedule[schedule["season_type"] != "regular"]
+        if bowls.empty:
+            return None
+        week = int(bowls["block"].min())
+    else:
+        unplayed = schedule[~schedule["played"]]
+        if unplayed.empty:
+            return None
+        week = int(unplayed["block"].min())
     games = schedule[schedule["block"] == week].copy()
     label = cfbd.POSTSEASON_LABEL if (games["season_type"] != "regular").any() else None
 
@@ -104,8 +123,12 @@ def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.Da
     home_field = float(payload["homeField"])
 
     # What the model thought entering the week, for games that are over.
-    if week > 1 and not weekly[weekly["week"] == week - 1].empty:
-        entering = weekly[weekly["week"] == week - 1]
+    # The postseason slate is built before the last regular week is rated (Army-Navy is still ahead), so
+    # for it "entering" means the latest rating there is, not necessarily the week before.
+    earlier = weekly[weekly["week"] < week]
+    entering_week = int(earlier["week"].max()) if postseason and not earlier.empty else week - 1
+    if week > 1 and not weekly[weekly["week"] == entering_week].empty:
+        entering = weekly[weekly["week"] == entering_week]
         prior_power = entering.set_index("team")["power"].to_dict()
         prior_hf = float(entering["home_field"].iloc[0])
     else:
@@ -201,6 +224,7 @@ def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.Da
         "season": year,
         "week": week,
         **({"label": label} if label else {}),
+        **({"postseason": True} if postseason else {}),
         "days": days,
         "results": done,
         "fcs": fcs_rows,

@@ -130,6 +130,46 @@ def test_the_bowl_slate_is_labelled_and_played_bowls_use_the_last_regular_rating
     assert page["results"][0]["predicted"] == -30.0
 
 
+def test_the_bowl_slate_is_available_before_army_navy_is_played(feed) -> None:
+    # Army-Navy is the only game of the week, but the bowls are already on the schedule.
+    weekly = weekly_through(15, POWER)
+    page = slate.build_bowls(2026, slate_payload(), {}, None, weekly)
+    assert page["week"] == 17 and page["label"] == BOWLS and page["postseason"] is True
+    assert [g["id"] for day in page["days"] for g in day["games"]] == [9001, 9002]
+    assert page["results"] == [] and page["games"] == 2
+    # The weekly slate is untouched: still Army-Navy.
+    assert slate.build(2026, slate_payload(), {}, None, weekly)["week"] == 16
+
+
+def test_the_bowl_slate_keeps_going_as_games_are_played(feed) -> None:
+    feed["schedule"] = december(bowl_played=True)
+    # Army-Navy is still unplayed, so the last rated week is 15: that is what "entering the bowls" means.
+    entering = {**POWER, "Alabama": 0.0, "Ohio State": 30.0}
+    page = slate.build_bowls(2026, slate_payload(), {}, None, weekly_through(15, entering))
+    assert [g["id"] for g in page["results"]] == [9001]
+    assert [g["id"] for day in page["days"] for g in day["games"]] == [9002]
+    assert page["results"][0]["predicted"] == -30.0
+
+
+def test_no_bowl_slate_without_a_postseason_game(feed) -> None:
+    feed["schedule"] = december()[lambda f: f["season_type"] == "regular"]
+    assert slate.build_bowls(2026, slate_payload(), {}, None, weekly_through(15, POWER)) is None
+
+
+def test_the_bowls_page_and_its_nav_link(feed) -> None:
+    payload = {**slate_payload(), "season": 2026, "week": 15, "periodLabel": None, "sports": ["football"],
+               "generated": "2026-12-09T12:00:00", "gamesRated": 900}
+    for team in payload["teams"]:
+        team.update(color="#123456", logo=None, abbreviation=team["team"][:3].upper())
+    payload["bowls"] = slate.build_bowls(2026, payload, {}, None, weekly_through(15, POWER))
+    html = site.slate_page(payload, bowls=True)
+    assert "Bowl games slate" in html and 'data-key="2026-w17"' in html
+    assert "Alabama" in html and "Georgia" in html
+    assert "slate.json" not in html and "live.json" not in html      # no live polling on the postseason page
+    assert 'href="bowls.html"' in site.page("t", "", payload)
+    assert "bowls.html" not in site.page("t", "", {k: v for k, v in payload.items() if k != "bowls"})
+
+
 def test_archived_finals_are_the_blocks_not_the_feeds_week(feed) -> None:
     schedule = december(army_navy_played=True, bowl_played=True)
     assert set(slatearchive.finals(schedule, 17)) == {9001}
