@@ -24,6 +24,7 @@ from ..betting import board as board_module
 from ..betting import lines as lines_module
 from ..ingest import cfbd, registry
 from ..ratings import mri2, priors
+from ..sim import cfp
 
 SIGMA = board_module.SIGMA
 # The slate page highlights the games with the most playoff consequence: at most
@@ -85,6 +86,76 @@ def _stake(entry: dict | None, home: str, away: str, sim: dict | None) -> dict |
     return out
 
 
+def _event(game) -> dict | None:
+    """A postseason game's name, in the shape the basketball slate gives its tournament games.
+
+    A playoff game is named for its round ("College Football Playoff - First Round") and the bowl-named
+    rounds keep their bowl's name; every other bowl is "kind": "bowl". None for a regular-season game.
+    """
+    if getattr(game, "season_type", "regular") == "regular":
+        return None
+    notes = (getattr(game, "notes", None) or "").strip()
+    if pd.notna(getattr(game, "cfp_round", None)) and getattr(game, "cfp_round", None):
+        rounds = {"first_round": "First Round", "quarterfinal": "Quarterfinal", "semifinal": "Semifinal",
+                  "championship": "National Championship"}
+        round_name = rounds.get(game.cfp_round, str(game.cfp_round).replace("_", " ").title())
+        bowl = notes if notes and "Playoff" not in notes else None
+        label = " \u00b7 ".join(x for x in ("College Football Playoff", round_name, bowl) if x)
+        return {"kind": "cfp", "name": notes or "College Football Playoff", "round": round_name, "label": label,
+                "detail": " \u00b7 ".join(x for x in (round_name, bowl) if x)}
+    if not notes:
+        return None
+    return {"kind": "bowl", "name": notes, "round": None, "label": notes, "detail": notes}
+
+
+def _playoff_field(games: pd.DataFrame, sim: dict | None) -> tuple[dict[int, str], list[str]] | None:
+    """Seeds 1-12 for the playoff bracket: what the feed has given, and where it has not, the likeliest byes.
+
+    Games in the feed carry their teams' seeds, but the first-round byes (1-4) appear only once the
+    quarterfinals are scheduled. Until then they are filled from the season simulation's bye chances, and
+    the second value lists the projected ones, in seed order. None when the field cannot be completed at all.
+    """
+    seeds: dict[int, str] = {}
+    for g in games.itertuples():
+        for seed, team in ((getattr(g, "home_seed", None), g.team2), (getattr(g, "away_seed", None), g.team1)):
+            if pd.notna(seed) and seed:
+                seeds[int(seed)] = team
+    missing = [n for n in range(1, 13) if n not in seeds]
+    if not missing:
+        return seeds, []
+    teams = (sim or {}).get("teams") or {}
+    likely = sorted((t for t in teams if t not in seeds.values()), key=lambda t: -teams[t].get("bye", 0))
+    if len(likely) < len(missing):
+        return None
+    filled = dict(zip(missing, likely))
+    return {**seeds, **filled}, [filled[n] for n in missing]
+
+
+def _title_stakes(schedule: pd.DataFrame, power: dict[str, float], home_field: float, sim: dict | None):
+    """``(stakes by (home, away), title chance by team, projected byes)`` for the playoff's games still to come."""
+    playoff = schedule[schedule["cfp_round"].notna()] if "cfp_round" in schedule.columns else schedule.iloc[0:0]
+    if playoff.empty:
+        return {}, {}, []
+    field = _playoff_field(playoff, sim)
+    if not field or any(t not in power for t in field[0].values()):
+        return {}, {}, []
+    seeds, projected = field
+    played = {frozenset((g.team1, g.team2)): (g.team2 if g.pts2 > g.pts1 else g.team1)
+              for g in playoff.itertuples() if g.played}
+    ahead = [(g.team2, g.team1) for g in playoff.itertuples() if not g.played]
+    now, stakes = cfp.title_odds(seeds, power, home_field, SIGMA, played, ahead)
+    return stakes, now, projected
+
+
+def _title_stake(entry: dict | None, home: str, away: str, now: dict[str, float]) -> dict | None:
+    best = _swing(entry)
+    if not best:
+        return None
+    team = home if best["side"] == "home" else away
+    return {**{k: (round(float(v), 4) if k != "side" else v) for k, v in best.items()}, "team": team,
+            "now": round(float(now.get(team, 0.0)), 4)}
+
+
 def build_bowls(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.DataFrame, *,
                 now: dt.datetime | None = None) -> dict | None:
     """The whole postseason as one slate: every bowl and playoff game the feed lists, played or not.
@@ -115,7 +186,8 @@ def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.Da
             return None
         week = int(unplayed["block"].min())
     games = schedule[schedule["block"] == week].copy()
-    label = cfbd.POSTSEASON_LABEL if (games["season_type"] != "regular").any() else None
+    is_post = bool((games["season_type"] != "regular").any())
+    label = cfbd.POSTSEASON_LABEL if is_post else None
 
     teams = {t["team"]: t for t in payload["teams"]}
     power = {n: float(t["power"]) for n, t in teams.items()}
@@ -142,6 +214,11 @@ def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.Da
     flagged = {(g["home"], g["away"]) for g in board.get("flagged", [])}
     board_rows = {(g["home"], g["away"]): g for g in board.get("games", [])}
     leverage = (sim or {}).get("leverage", {})
+    title_stakes, title_now, byes_projected = {}, {}, []
+    if is_post:
+        # The field is set: no game moves a team's playoff chance, only the playoff's own games its title chance.
+        leverage = {}
+        title_stakes, title_now, byes_projected = _title_stakes(schedule, power, home_field, sim)
 
     rows, fcs_rows = [], []
     for game in games.itertuples():
@@ -171,6 +248,11 @@ def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.Da
             "homeWinProbability": round(float(norm.cdf(predicted / SIGMA)), 3),
             "played": bool(game.played),
         }
+        bowl = _event(game)
+        if bowl:
+            entry["event"] = bowl
+            if bowl["kind"] == "cfp" and pd.notna(getattr(game, "home_seed", None)):
+                entry["seeds"] = {"home": int(game.home_seed), "away": int(game.away_seed)}
         if not both:
             fcs_rows.append(entry)
             continue
@@ -185,7 +267,8 @@ def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.Da
             if row and row.get("edge") is not None:
                 entry["edge"] = row["edge"]
                 entry["flagged"] = (home, away) in flagged
-            stake = _stake(leverage.get(str(int(game.game_id))), home, away, sim)
+            stake = (_title_stake(title_stakes.get((home, away)), home, away, title_now) if is_post
+                     else _stake(leverage.get(str(int(game.game_id))), home, away, sim))
             if stake:
                 entry["stake"] = stake
         else:
@@ -225,6 +308,8 @@ def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.Da
         "week": week,
         **({"label": label} if label else {}),
         **({"postseason": True} if postseason else {}),
+        **({"stakeKind": "title"} if is_post else {}),
+        **({"byesProjected": byes_projected} if byes_projected else {}),
         "days": days,
         "results": done,
         "fcs": fcs_rows,

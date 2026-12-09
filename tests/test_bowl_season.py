@@ -156,18 +156,89 @@ def test_no_bowl_slate_without_a_postseason_game(feed) -> None:
     assert slate.build_bowls(2026, slate_payload(), {}, None, weekly_through(15, POWER)) is None
 
 
-def test_the_bowls_page_and_its_nav_link(feed) -> None:
+def test_the_bowls_page_is_linked_from_the_slate_page_not_the_header(feed) -> None:
     payload = {**slate_payload(), "season": 2026, "week": 15, "periodLabel": None, "sports": ["football"],
                "generated": "2026-12-09T12:00:00", "gamesRated": 900}
     for team in payload["teams"]:
         team.update(color="#123456", logo=None, abbreviation=team["team"][:3].upper())
     payload["bowls"] = slate.build_bowls(2026, payload, {}, None, weekly_through(15, POWER))
+    payload["slate"] = slate.build(2026, payload, {}, None, weekly_through(15, POWER))
     html = site.slate_page(payload, bowls=True)
     assert "Bowl games slate" in html and 'data-key="2026-w17"' in html
     assert "Alabama" in html and "Georgia" in html
     assert "slate.json" not in html and "live.json" not in html      # no live polling on the postseason page
-    assert 'href="bowls.html"' in site.page("t", "", payload)
-    assert "bowls.html" not in site.page("t", "", {k: v for k, v in payload.items() if k != "bowls"})
+    weekly = site.slate_page(payload)
+    assert 'href="bowls.html">Bowl games</a>' in weekly              # the Slate page links to it...
+    assert 'href="bowls.html"' not in site.page("t", "", payload)    # ...and the header does not
+    assert "Bowl games</a>" not in html                              # no self-link
+
+
+# ---- bowl names and the playoff's championship stakes
+
+TWELVE = ["Georgia", "Utah", "Notre Dame", "Wake Forest", "Texas", "Tennessee", "Miami (FL)", "BYU",
+          "Indiana", "Texas Tech", "Iowa", "Boise State"]
+
+
+def playoff_schedule(*, first_round_played: bool = False) -> pd.DataFrame:
+    """The four first-round games (seeds 5-12, hosted by the higher seed) and one ordinary bowl."""
+    frame = december(army_navy_played=True)
+    frame = frame[frame["season_type"] == "regular"]
+    pairs = [(5, 12, 401), (6, 11, 402), (7, 10, 403), (8, 9, 404)]
+    rows = []
+    for home, away, gid in pairs:
+        rows.append({"game_id": gid, "season": 2026, "week": 1, "season_type": "postseason",
+                     "team1": TWELVE[away - 1], "team2": TWELVE[home - 1], "played": first_round_played,
+                     "pts1": 10.0 if first_round_played else None, "pts2": 20.0 if first_round_played else None,
+                     "win1": 0.0, "win2": 1.0 if first_round_played else 0.0, "neutral": False,
+                     "start_date": "2026-12-19T20:00:00.000Z", "start_time_tbd": False, "venue": None,
+                     "conf1": None, "conf2": None, "conference_game": False, "class1": "fbs", "class2": "fbs",
+                     "notes": "College Football Playoff First Round Game", "cfp_round": "first_round",
+                     "cfp_slot": f"FR{gid - 400}", "home_seed": home, "away_seed": away})
+    rows.append({**rows[0], "game_id": 405, "team1": "Army", "team2": "Navy", "notes": "Duke's Mayo Bowl", "neutral": True,
+                 "cfp_round": None, "cfp_slot": None, "home_seed": None, "away_seed": None})
+    return pd.concat([frame, pd.DataFrame(rows)], ignore_index=True)
+
+
+def twelve_teams():
+    power = {t: 30.0 - 2.0 * i for i, t in enumerate(TWELVE)}
+    power.update(Army=-2.0, Navy=1.0)
+    teams = [{"team": t, "power": p, "rank": i + 1} for i, (t, p) in enumerate(power.items())]
+    sim = {"teams": {t: {"bye": 1.0 - 0.1 * i} for i, t in enumerate(TWELVE[:4])}}
+    return {"teams": teams, "homeField": 2.5}, sim, power
+
+
+def test_playoff_games_carry_a_bowl_name_seeds_and_title_stakes(feed) -> None:
+    feed["schedule"] = playoff_schedule()
+    payload, sim, power = twelve_teams()
+    weekly = pd.DataFrame({"team": list(power), "power": list(power.values()), "week": 16, "home_field": 2.0})
+    page = slate.build_bowls(2026, payload, {}, sim, weekly)
+    games = {g["id"]: g for d in page["days"] for g in d["games"]}
+    cfp = games[401]
+    assert cfp["event"]["kind"] == "cfp" and cfp["event"]["label"] == "College Football Playoff \u00b7 First Round"
+    assert cfp["seeds"] == {"home": 5, "away": 12}
+    assert games[405]["event"] == {"kind": "bowl", "name": "Duke's Mayo Bowl", "round": None,
+                                   "label": "Duke's Mayo Bowl", "detail": "Duke's Mayo Bowl"}
+    assert "stake" not in games[405] and "seeds" not in games[405]            # an ordinary bowl moves no championship odds
+    assert page["stakeKind"] == "title" and page["byesProjected"] == TWELVE[:4]
+    stake = cfp["stake"]
+    assert stake["ifLose"] == 0.0 and stake["ifWin"] > stake["now"] > 0       # a first-round loss ends the title chase
+
+
+def test_title_odds_add_up_and_a_win_never_hurts() -> None:
+    from mri.sim import cfp
+
+    power = {t: 30.0 - 2.0 * i for i, t in enumerate(TWELVE)}
+    seeds = {i + 1: t for i, t in enumerate(TWELVE)}
+    games = [(TWELVE[4], TWELVE[11]), (TWELVE[7], TWELVE[8])]
+    now, stakes = cfp.title_odds(seeds, power, 2.5, 16.5, {}, games, sims=20000)
+    assert abs(sum(now.values()) - 1.0) < 1e-9
+    assert now["Georgia"] > now["Boise State"]
+    for entry in stakes.values():
+        for side in entry.values():
+            assert side["ifWin"] >= side["ifLose"]
+    # A result already in is held fixed: with Boise State out, its first-round opponent cannot lose.
+    now_done, _ = cfp.title_odds(seeds, power, 2.5, 16.5, {frozenset(games[0]): TWELVE[4]}, [], sims=5000)
+    assert now_done["Boise State"] == 0.0
 
 
 def test_archived_finals_are_the_blocks_not_the_feeds_week(feed) -> None:
