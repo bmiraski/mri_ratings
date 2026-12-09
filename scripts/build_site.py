@@ -185,6 +185,14 @@ def add_football_extras(payload: dict, data_dir: Path) -> dict | None:
     except Exception as exc:  # noqa: BLE001
         print(f"  slate skipped: {exc}")
 
+    # The whole postseason on one page, kept up all the way through the playoff. Independent of the weekly slate.
+    try:
+        payload["bowls"] = slate.build_bowls(SEASON, payload, payload.get("board") or {}, sim, weekly)
+        if payload["bowls"]:
+            print(f"  bowls: {payload['bowls']['games']} games, {len(payload['bowls']['results'])} played")
+    except Exception as exc:  # noqa: BLE001
+        print(f"  bowls skipped: {exc}")
+
     # Before this build overwrites docs/slate.json, keep the outgoing week if the slate has moved on.
     try:
         saved = slatearchive.snapshot(ROOT / "docs", payload.get("slate"), SEASON, _finals)

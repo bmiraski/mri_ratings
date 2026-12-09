@@ -260,6 +260,13 @@ def games(
                 # teams sharing a conference: the Pac-12's week-13 flex games
                 # are between members and do not count.
                 "conference_game": bool(game.get("conferenceGame")),
+                # The bowl's name ("Valero Alamo Bowl"), and for a College Football Playoff game its round and
+                # the two teams' seeds. Home and away seeds follow the feed's own home and away, as team2/team1 do.
+                "notes": (game.get("notes") or None),
+                "cfp_round": (game.get("playoff") or {}).get("round"),
+                "cfp_slot": (game.get("playoff") or {}).get("bracketSlot"),
+                "home_seed": (game.get("playoff") or {}).get("homeSeed"),
+                "away_seed": (game.get("playoff") or {}).get("awaySeed"),
             }
         )
 
