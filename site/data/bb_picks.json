@@ -2517,7 +2517,12 @@
    "side": "home",
    "team": "Cornell",
    "faded": "UAlbany",
-   "fadedRecord": "3-7"
+   "fadedRecord": "3-7",
+   "actual": 19.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 9.5,
+   "clv": -1.0
   },
   {
    "game_id": 375719,
@@ -2529,7 +2534,12 @@
    "loggedAt": "2026-12-08T15:22:57Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Denver"
+   "team": "Denver",
+   "actual": -3.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 3.5,
+   "clv": -1.0
   },
   {
    "game_id": 375723,
@@ -2543,7 +2553,12 @@
    "side": "away",
    "team": "Bethune-Cookman",
    "faded": "Virginia",
-   "fadedRecord": "3-7"
+   "fadedRecord": "3-7",
+   "actual": 28.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 31.5,
+   "clv": 0.0
   },
   {
    "game_id": 375711,
@@ -2555,7 +2570,12 @@
    "loggedAt": "2026-12-08T15:22:57Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Purdue"
+   "team": "Purdue",
+   "actual": -3.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 3.5,
+   "clv": -1.0
   },
   {
    "game_id": 375711,
@@ -2569,7 +2589,12 @@
    "side": "home",
    "team": "Wisconsin",
    "faded": "Purdue",
-   "fadedRecord": "2-8"
+   "fadedRecord": "2-8",
+   "actual": -3.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 3.5,
+   "clv": 1.0
   },
   {
    "game_id": 373089,
@@ -2583,7 +2608,12 @@
    "side": "away",
    "team": "Fairfield",
    "faded": "Providence",
-   "fadedRecord": "2-8"
+   "fadedRecord": "2-8",
+   "actual": 37.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 24.5,
+   "clv": -1.0
   },
   {
    "game_id": 375706,
@@ -2595,7 +2625,12 @@
    "loggedAt": "2026-12-08T15:22:57Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Monmouth"
+   "team": "Monmouth",
+   "actual": -5.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 375726,
@@ -2609,7 +2644,12 @@
    "side": "home",
    "team": "Notre Dame",
    "faded": "Long Island University",
-   "fadedRecord": "2-8"
+   "fadedRecord": "2-8",
+   "actual": 34.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 24.5,
+   "clv": 1.0
   },
   {
    "game_id": 373085,
@@ -2621,7 +2661,66 @@
    "loggedAt": "2026-12-08T20:57:05Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Binghamton"
+   "team": "Binghamton",
+   "actual": 17.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 1.5,
+   "clv": 0.0
+  },
+  {
+   "game_id": 378214,
+   "day": "2026-12-09",
+   "home": "Murray State",
+   "away": "Arkansas-Pine Bluff",
+   "predicted": 34.9,
+   "taken": 44.5,
+   "loggedAt": "2026-12-09T18:09:04Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Murray State",
+   "faded": "Arkansas-Pine Bluff",
+   "fadedRecord": "2-8"
+  },
+  {
+   "game_id": 373102,
+   "day": "2026-12-09",
+   "home": "Massachusetts",
+   "away": "Western Michigan",
+   "predicted": -2.8,
+   "taken": 2.5,
+   "loggedAt": "2026-12-09T18:09:04Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Western Michigan"
+  },
+  {
+   "game_id": 373096,
+   "day": "2026-12-09",
+   "home": "Nevada",
+   "away": "Loyola Marymount",
+   "predicted": 15.4,
+   "taken": 12.5,
+   "loggedAt": "2026-12-09T18:09:04Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Nevada",
+   "faded": "Loyola Marymount",
+   "fadedRecord": "3-7"
+  },
+  {
+   "game_id": 375750,
+   "day": "2026-12-09",
+   "home": "Georgia Tech",
+   "away": "The Citadel",
+   "predicted": 14.3,
+   "taken": 15.5,
+   "loggedAt": "2026-12-09T18:09:04Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "The Citadel",
+   "faded": "Georgia Tech",
+   "fadedRecord": "3-7"
   }
  ]
 }
