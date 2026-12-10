@@ -2680,7 +2680,12 @@
    "side": "home",
    "team": "Murray State",
    "faded": "Arkansas-Pine Bluff",
-   "fadedRecord": "2-8"
+   "fadedRecord": "2-8",
+   "actual": 36.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 46.5,
+   "clv": 2.0
   },
   {
    "game_id": 373102,
@@ -2692,7 +2697,12 @@
    "loggedAt": "2026-12-09T18:09:04Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Western Michigan"
+   "team": "Western Michigan",
+   "actual": 3.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 2.5,
+   "clv": 0.0
   },
   {
    "game_id": 373096,
@@ -2706,7 +2716,12 @@
    "side": "home",
    "team": "Nevada",
    "faded": "Loyola Marymount",
-   "fadedRecord": "3-7"
+   "fadedRecord": "3-7",
+   "actual": 10.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 13.5,
+   "clv": 1.0
   },
   {
    "game_id": 375750,
@@ -2720,7 +2735,50 @@
    "side": "away",
    "team": "The Citadel",
    "faded": "Georgia Tech",
-   "fadedRecord": "3-7"
+   "fadedRecord": "3-7",
+   "actual": 9.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 14.5,
+   "clv": 1.0
+  },
+  {
+   "game_id": 375778,
+   "day": "2026-12-10",
+   "home": "Coppin State",
+   "away": "Mount St. Mary's",
+   "predicted": 1.0,
+   "taken": -1.5,
+   "loggedAt": "2026-12-10T14:06:12Z",
+   "strategy": "dog",
+   "side": "home",
+   "team": "Coppin State"
+  },
+  {
+   "game_id": 378219,
+   "day": "2026-12-10",
+   "home": "Howard",
+   "away": "Loyola Chicago",
+   "predicted": 0.6,
+   "taken": -1.5,
+   "loggedAt": "2026-12-10T14:06:12Z",
+   "strategy": "dog",
+   "side": "home",
+   "team": "Howard"
+  },
+  {
+   "game_id": 375772,
+   "day": "2026-12-10",
+   "home": "Merrimack",
+   "away": "Vermont",
+   "predicted": 4.7,
+   "taken": 4.5,
+   "loggedAt": "2026-12-10T14:06:12Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Merrimack",
+   "faded": "Vermont",
+   "fadedRecord": "3-8"
   }
  ]
 }
