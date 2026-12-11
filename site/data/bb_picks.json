@@ -2752,7 +2752,12 @@
    "loggedAt": "2026-12-10T14:06:12Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Coppin State"
+   "team": "Coppin State",
+   "actual": 3.0,
+   "result": "win",
+   "units": 0.909,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 378219,
@@ -2764,7 +2769,12 @@
    "loggedAt": "2026-12-10T14:06:12Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Howard"
+   "team": "Howard",
+   "actual": -10.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 375772,
@@ -2795,7 +2805,66 @@
    "loggedAt": "2026-12-11T02:04:11Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Cal State Fullerton"
+   "team": "Cal State Fullerton",
+   "actual": -30.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 1.5,
+   "clv": 0.0
+  },
+  {
+   "game_id": 375790,
+   "day": "2026-12-11",
+   "home": "UTSA",
+   "away": "Denver",
+   "predicted": -5.4,
+   "taken": 1.5,
+   "loggedAt": "2026-12-11T16:30:48Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Denver"
+  },
+  {
+   "game_id": 375790,
+   "day": "2026-12-11",
+   "home": "UTSA",
+   "away": "Denver",
+   "predicted": -5.4,
+   "taken": 1.5,
+   "loggedAt": "2026-12-11T16:30:48Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Denver",
+   "faded": "UTSA",
+   "fadedRecord": "3-7"
+  },
+  {
+   "game_id": 373116,
+   "day": "2026-12-11",
+   "home": "Purdue",
+   "away": "Tennessee",
+   "predicted": -6.4,
+   "taken": -2.5,
+   "loggedAt": "2026-12-11T16:30:48Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Tennessee",
+   "faded": "Purdue",
+   "fadedRecord": "3-8"
+  },
+  {
+   "game_id": 373114,
+   "day": "2026-12-11",
+   "home": "Memphis",
+   "away": "Grand Canyon",
+   "predicted": 0.6,
+   "taken": 1.5,
+   "loggedAt": "2026-12-11T16:30:48Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Memphis",
+   "faded": "Grand Canyon",
+   "fadedRecord": "3-7"
   }
  ]
 }
