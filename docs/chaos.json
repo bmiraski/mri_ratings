@@ -31262,6 +31262,49 @@
             "upsets": 3,
             "z": 0.2517300632110665
           },
+          "15": {
+            "expectedUpsets": null,
+            "fallout": {
+              "gained": [
+                {
+                  "change": 0.0138,
+                  "team": "UCLA"
+                },
+                {
+                  "change": 0.0109,
+                  "team": "Texas Tech"
+                },
+                {
+                  "change": 0.0105,
+                  "team": "Iowa"
+                }
+              ],
+              "lost": [
+                {
+                  "change": -0.011,
+                  "team": "BYU"
+                },
+                {
+                  "change": -0.0097,
+                  "team": "Oklahoma"
+                },
+                {
+                  "change": -0.007,
+                  "team": "LSU"
+                }
+              ],
+              "moved": 0.0651
+            },
+            "final": true,
+            "games": 1,
+            "missingPregame": 0,
+            "note": "not_enough_games",
+            "percentile": null,
+            "reconstructed": false,
+            "shocks": [],
+            "upsets": null,
+            "z": null
+          },
           "2": {
             "expectedUpsets": 12.937631957203852,
             "fallout": {
@@ -31845,49 +31888,6 @@
             ],
             "upsets": 12,
             "z": -0.2851514352063617
-          },
-          "15": {
-            "games": 1,
-            "upsets": null,
-            "expectedUpsets": null,
-            "z": null,
-            "shocks": [],
-            "note": "not_enough_games",
-            "missingPregame": 0,
-            "final": true,
-            "reconstructed": false,
-            "fallout": {
-              "moved": 0.0651,
-              "gained": [
-                {
-                  "team": "UCLA",
-                  "change": 0.0138
-                },
-                {
-                  "team": "Texas Tech",
-                  "change": 0.0109
-                },
-                {
-                  "team": "Iowa",
-                  "change": 0.0105
-                }
-              ],
-              "lost": [
-                {
-                  "team": "BYU",
-                  "change": -0.011
-                },
-                {
-                  "team": "Oklahoma",
-                  "change": -0.0097
-                },
-                {
-                  "team": "LSU",
-                  "change": -0.007
-                }
-              ]
-            },
-            "percentile": null
           }
         }
       }

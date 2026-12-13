@@ -2896,7 +2896,12 @@
    "loggedAt": "2026-12-13T00:37:59Z",
    "strategy": "dog",
    "side": "away",
-   "team": "South Florida"
+   "team": "South Florida",
+   "actual": -4.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 2.5,
+   "clv": 0.0
   },
   {
    "game_id": 375803,
@@ -2910,7 +2915,12 @@
    "side": "away",
    "team": "Siena",
    "faded": "UAlbany",
-   "fadedRecord": "3-8"
+   "fadedRecord": "3-8",
+   "actual": -32.0,
+   "result": "win",
+   "units": 0.909,
+   "close": -11.5,
+   "clv": 0.0
   },
   {
    "game_id": 373130,
@@ -2922,7 +2932,12 @@
    "loggedAt": "2026-12-13T00:37:59Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Kansas"
+   "team": "Kansas",
+   "actual": 7.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 4.5,
+   "clv": 0.0
   },
   {
    "game_id": 373139,
@@ -2934,7 +2949,12 @@
    "loggedAt": "2026-12-13T00:37:59Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Gonzaga"
+   "team": "Gonzaga",
+   "actual": 4.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 1.5,
+   "clv": 0.0
   },
   {
    "game_id": 375839,
@@ -2948,7 +2968,12 @@
    "side": "away",
    "team": "UC Santa Barbara",
    "faded": "Yale",
-   "fadedRecord": "3-7"
+   "fadedRecord": "3-7",
+   "actual": -9.0,
+   "result": "win",
+   "units": 0.909,
+   "close": -7.5,
+   "clv": 0.0
   },
   {
    "game_id": 375791,
@@ -2960,7 +2985,120 @@
    "loggedAt": "2026-12-13T00:37:59Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Samford"
+   "team": "Samford",
+   "actual": 16.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 1.5,
+   "clv": 0.0
+  },
+  {
+   "game_id": 375878,
+   "day": "2026-12-13",
+   "home": "West Florida",
+   "away": "Navy",
+   "predicted": -1.4,
+   "taken": 4.5,
+   "loggedAt": "2026-12-13T05:44:46Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Navy"
+  },
+  {
+   "game_id": 375878,
+   "day": "2026-12-13",
+   "home": "West Florida",
+   "away": "Navy",
+   "predicted": -1.4,
+   "taken": 4.5,
+   "loggedAt": "2026-12-13T05:44:46Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "West Florida",
+   "faded": "Navy",
+   "fadedRecord": "2-8"
+  },
+  {
+   "game_id": 378238,
+   "day": "2026-12-13",
+   "home": "Illinois State",
+   "away": "North Dakota State",
+   "predicted": 15.0,
+   "taken": 12.5,
+   "loggedAt": "2026-12-13T05:44:46Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Illinois State",
+   "faded": "North Dakota State",
+   "fadedRecord": "4-8"
+  },
+  {
+   "game_id": 378235,
+   "day": "2026-12-13",
+   "home": "Robert Morris",
+   "away": "Monmouth",
+   "predicted": -0.6,
+   "taken": -1.5,
+   "loggedAt": "2026-12-13T05:44:46Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Monmouth",
+   "faded": "Robert Morris",
+   "fadedRecord": "3-7"
+  },
+  {
+   "game_id": 375873,
+   "day": "2026-12-13",
+   "home": "Eastern Kentucky",
+   "away": "Lipscomb",
+   "predicted": -0.2,
+   "taken": 1.5,
+   "loggedAt": "2026-12-13T05:44:46Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Lipscomb"
+  },
+  {
+   "game_id": 375874,
+   "day": "2026-12-13",
+   "home": "Virginia",
+   "away": "Western Carolina",
+   "predicted": 27.1,
+   "taken": 27.5,
+   "loggedAt": "2026-12-13T05:44:46Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Western Carolina",
+   "faded": "Virginia",
+   "fadedRecord": "3-8"
+  },
+  {
+   "game_id": 375863,
+   "day": "2026-12-13",
+   "home": "Florida Gulf Coast",
+   "away": "Alcorn State",
+   "predicted": 19.7,
+   "taken": 20.5,
+   "loggedAt": "2026-12-13T05:44:46Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Florida Gulf Coast",
+   "faded": "Alcorn State",
+   "fadedRecord": "2-8"
+  },
+  {
+   "game_id": 375884,
+   "day": "2026-12-13",
+   "home": "Vermont",
+   "away": "Northeastern",
+   "predicted": 4.2,
+   "taken": 3.5,
+   "loggedAt": "2026-12-13T05:44:46Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Northeastern",
+   "faded": "Vermont",
+   "fadedRecord": "4-8"
   }
  ]
 }
