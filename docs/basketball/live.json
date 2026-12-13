@@ -3,8 +3,8 @@
  "season": 2027,
  "week": null,
  "date": "2026-12-13",
- "updated": "2026-12-13T21:03:08Z",
- "updatedLabel": "4:03 PM ET",
+ "updated": "2026-12-13T21:08:10Z",
+ "updatedLabel": "4:08 PM ET",
  "games": {
   "375863": {
    "status": "completed",
@@ -62,10 +62,10 @@
    "upset": null
   },
   "373147": {
-   "status": "in_progress",
-   "label": "2nd 0:00",
-   "period": 2,
-   "clock": "0:00",
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
    "home": 92,
    "away": 56,
    "possession": null,
@@ -74,13 +74,13 @@
   },
   "375869": {
    "status": "in_progress",
-   "label": "2nd 2:09",
+   "label": "2nd 0:20",
    "period": 2,
-   "clock": "2:09",
-   "home": 61,
-   "away": 62,
+   "clock": "0:20",
+   "home": 63,
+   "away": 65,
    "possession": null,
-   "homeWinProbability": 0.382,
+   "homeWinProbability": 0.025,
    "upset": "#15 Texas Tech trails unranked USC"
   },
   "378235": {
@@ -118,13 +118,13 @@
   },
   "375862": {
    "status": "in_progress",
-   "label": "2nd 18:13",
+   "label": "2nd 15:56",
    "period": 2,
-   "clock": "18:13",
-   "home": 43,
-   "away": 42,
+   "clock": "15:56",
+   "home": 46,
+   "away": 46,
    "possession": null,
-   "homeWinProbability": 0.668,
+   "homeWinProbability": 0.611,
    "upset": null
   },
   "375865": {
@@ -140,24 +140,57 @@
   },
   "375866": {
    "status": "in_progress",
-   "label": "1st 8:51",
+   "label": "1st 7:43",
    "period": 1,
-   "clock": "8:51",
+   "clock": "7:43",
    "home": 19,
    "away": 22,
    "possession": null,
-   "homeWinProbability": 0.826,
+   "homeWinProbability": 0.817,
    "upset": null
   },
   "375871": {
    "status": "in_progress",
-   "label": "1st 19:59",
+   "label": "1st 16:50",
    "period": 1,
-   "clock": "19:59",
-   "home": 0,
-   "away": 0,
+   "clock": "16:50",
+   "home": 6,
+   "away": 3,
    "possession": null,
    "homeWinProbability": 1.0,
+   "upset": null
+  },
+  "375887": {
+   "status": "in_progress",
+   "label": "1st 17:14",
+   "period": 1,
+   "clock": "17:14",
+   "home": 4,
+   "away": 5,
+   "possession": null,
+   "homeWinProbability": 0.615,
+   "upset": null
+  },
+  "375873": {
+   "status": "in_progress",
+   "label": "1st 16:38",
+   "period": 1,
+   "clock": "16:38",
+   "home": 4,
+   "away": 5,
+   "possession": null,
+   "homeWinProbability": 0.455,
+   "upset": null
+  },
+  "375870": {
+   "status": "in_progress",
+   "label": "1st 17:58",
+   "period": 1,
+   "clock": "17:58",
+   "home": 0,
+   "away": 9,
+   "possession": null,
+   "homeWinProbability": 0.077,
    "upset": null
   }
  }
