@@ -2860,7 +2860,12 @@
    "side": "away",
    "team": "Tennessee",
    "faded": "Purdue",
-   "fadedRecord": "3-8"
+   "fadedRecord": "3-8",
+   "actual": 27.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -3.5,
+   "clv": 1.0
   },
   {
    "game_id": 373114,
@@ -2874,7 +2879,88 @@
    "side": "home",
    "team": "Memphis",
    "faded": "Grand Canyon",
+   "fadedRecord": "3-7",
+   "actual": -6.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 1.5,
+   "clv": 0.0
+  },
+  {
+   "game_id": 373124,
+   "day": "2026-12-12",
+   "home": "Dayton",
+   "away": "South Florida",
+   "predicted": -4.8,
+   "taken": 2.5,
+   "loggedAt": "2026-12-13T00:37:59Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "South Florida"
+  },
+  {
+   "game_id": 375803,
+   "day": "2026-12-12",
+   "home": "UAlbany",
+   "away": "Siena",
+   "predicted": -14.2,
+   "taken": -11.5,
+   "loggedAt": "2026-12-13T00:37:59Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Siena",
+   "faded": "UAlbany",
+   "fadedRecord": "3-8"
+  },
+  {
+   "game_id": 373130,
+   "day": "2026-12-12",
+   "home": "UConn",
+   "away": "Kansas",
+   "predicted": -4.0,
+   "taken": 4.5,
+   "loggedAt": "2026-12-13T00:37:59Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Kansas"
+  },
+  {
+   "game_id": 373139,
+   "day": "2026-12-12",
+   "home": "Creighton",
+   "away": "Gonzaga",
+   "predicted": -3.5,
+   "taken": 1.5,
+   "loggedAt": "2026-12-13T00:37:59Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Gonzaga"
+  },
+  {
+   "game_id": 375839,
+   "day": "2026-12-12",
+   "home": "Yale",
+   "away": "UC Santa Barbara",
+   "predicted": -7.1,
+   "taken": -7.5,
+   "loggedAt": "2026-12-13T00:37:59Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "UC Santa Barbara",
+   "faded": "Yale",
    "fadedRecord": "3-7"
+  },
+  {
+   "game_id": 375791,
+   "day": "2026-12-12",
+   "home": "Presbyterian",
+   "away": "Samford",
+   "predicted": -3.3,
+   "taken": 1.5,
+   "loggedAt": "2026-12-13T00:37:59Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Samford"
   }
  ]
 }

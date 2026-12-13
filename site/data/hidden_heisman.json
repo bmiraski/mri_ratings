@@ -394,6 +394,36 @@
     "of": 140947,
     "facts": [],
     "heismanWin": null
+   },
+   "15": {
+    "season": 2026,
+    "week": 15,
+    "player": "Jackson Gutierrez",
+    "team": "Navy",
+    "conference": "American",
+    "opponent": "Army",
+    "opponentRank": 66,
+    "points": 24,
+    "oppPoints": 27,
+    "line": {
+     "pass_yds": 173,
+     "pass_td": 3,
+     "rush_yds": 118,
+     "rush_td": 0,
+     "rec_yds": 0,
+     "rec_td": 0
+    },
+    "score": 30.7,
+    "factor": 0.998,
+    "adjusted": 30.7,
+    "rarity": 0.03581,
+    "rank": 5049,
+    "of": 140947,
+    "facts": [
+     "3 total touchdowns, the most by any FBS player this week",
+     "291 total yards, the most by any FBS player this week"
+    ],
+    "heismanWin": null
    }
   },
   "candidates": {
@@ -21640,7 +21670,185 @@
       "rec_td": 0
      }
     }
+   ],
+   "15": [
+    {
+     "player": "Jackson Gutierrez",
+     "team": "Navy",
+     "adjusted": 30.66,
+     "line": {
+      "pass_yds": 173,
+      "pass_td": 3,
+      "rush_yds": 118,
+      "rush_td": 0,
+      "rec_yds": 0,
+      "rec_td": 0
+     }
+    },
+    {
+     "player": "Bryson Luter",
+     "team": "Army",
+     "adjusted": 23.72,
+     "line": {
+      "pass_yds": 0,
+      "pass_td": 0,
+      "rush_yds": 188,
+      "rush_td": 1,
+      "rec_yds": 0,
+      "rec_td": 0
+     }
+    },
+    {
+     "player": "Casey Smith",
+     "team": "Navy",
+     "adjusted": 14.37,
+     "line": {
+      "pass_yds": 0,
+      "pass_td": 0,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rec_yds": 84,
+      "rec_td": 1
+     }
+    },
+    {
+     "player": "Cale Hellums",
+     "team": "Army",
+     "adjusted": 13.7,
+     "line": {
+      "pass_yds": 68,
+      "pass_td": 2,
+      "rush_yds": 36,
+      "rush_td": 0,
+      "rec_yds": 0,
+      "rec_td": 0
+     }
+    },
+    {
+     "player": "Charles Robinson",
+     "team": "Navy",
+     "adjusted": 11.08,
+     "line": {
+      "pass_yds": 0,
+      "pass_td": 0,
+      "rush_yds": 28,
+      "rush_td": 0,
+      "rec_yds": 23,
+      "rec_td": 1
+     }
+    },
+    {
+     "player": "Bradyn Anderson",
+     "team": "Army",
+     "adjusted": 8.99,
+     "line": {
+      "pass_yds": 0,
+      "pass_td": 0,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rec_yds": 34,
+      "rec_td": 1
+     }
+    },
+    {
+     "player": "Merrick Barlow",
+     "team": "Navy",
+     "adjusted": 8.58,
+     "line": {
+      "pass_yds": 0,
+      "pass_td": 0,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rec_yds": 26,
+      "rec_td": 1
+     }
+    },
+    {
+     "player": "Noah Dolbin",
+     "team": "Army",
+     "adjusted": 7.27,
+     "line": {
+      "pass_yds": 0,
+      "pass_td": 0,
+      "rush_yds": 0,
+      "rush_td": 0,
+      "rec_yds": 16,
+      "rec_td": 1
+     }
+    },
+    {
+     "player": "Godspower Nwawuihe",
+     "team": "Army",
+     "adjusted": 5.26,
+     "line": {
+      "pass_yds": 0,
+      "pass_td": 0,
+      "rush_yds": 55,
+      "rush_td": 0,
+      "rec_yds": 0,
+      "rec_td": 0
+     }
+    },
+    {
+     "player": "Michael Barrow",
+     "team": "Navy",
+     "adjusted": 5.09,
+     "line": {
+      "pass_yds": 0,
+      "pass_td": 0,
+      "rush_yds": 25,
+      "rush_td": 0,
+      "rec_yds": 26,
+      "rec_td": 0
+     }
+    }
    ]
+  },
+  "award": {
+   "season": 2026,
+   "player": "Jackson Gutierrez",
+   "team": "Navy",
+   "conference": "American",
+   "line": {
+    "pass_yds": 1268,
+    "pass_td": 13,
+    "rush_yds": 1687,
+    "rush_td": 23,
+    "rec_yds": 71,
+    "rec_td": 0
+   },
+   "games": 12,
+   "adjusted": 398.6,
+   "weeksWon": [
+    6,
+    7,
+    10,
+    12,
+    15
+   ],
+   "runnersUp": [
+    {
+     "player": "Brad Jackson",
+     "team": "Texas State",
+     "adjusted": 340.6
+    },
+    {
+     "player": "Caden Creel",
+     "team": "Jacksonville State",
+     "adjusted": 315.0
+    },
+    {
+     "player": "Marcus Stokes",
+     "team": "Memphis",
+     "adjusted": 301.6
+    },
+    {
+     "player": "Caden Veltkamp",
+     "team": "Florida Atlantic",
+     "adjusted": 285.0
+    }
+   ],
+   "heismanWin": null
   }
  }
 }
