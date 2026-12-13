@@ -3,8 +3,8 @@
  "season": 2027,
  "week": null,
  "date": "2026-12-12",
- "updated": "2026-12-13T03:07:42Z",
- "updatedLabel": "10:07 PM ET",
+ "updated": "2026-12-13T03:12:44Z",
+ "updatedLabel": "10:12 PM ET",
  "games": {
   "373120": {
    "status": "completed",
@@ -876,21 +876,21 @@
    "upset": null
   },
   "375810": {
-   "status": "in_progress",
-   "label": "2nd 0:41",
-   "period": 2,
-   "clock": "0:41",
-   "home": 68,
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
+   "home": 69,
    "away": 66,
    "possession": null,
-   "homeWinProbability": 0.94,
+   "homeWinProbability": 1.0,
    "upset": null
   },
   "375816": {
-   "status": "in_progress",
-   "label": "2nd 0:06",
-   "period": 2,
-   "clock": "0:06",
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
    "home": 93,
    "away": 99,
    "possession": null,
@@ -910,13 +910,13 @@
   },
   "373130": {
    "status": "in_progress",
-   "label": "2nd 5:12",
+   "label": "2nd 3:18",
    "period": 2,
-   "clock": "5:12",
-   "home": 67,
-   "away": 60,
+   "clock": "3:18",
+   "home": 73,
+   "away": 63,
    "possession": null,
-   "homeWinProbability": 0.949,
+   "homeWinProbability": 0.999,
    "upset": null
   },
   "373144": {
@@ -932,24 +932,46 @@
   },
   "373131": {
    "status": "in_progress",
-   "label": "2nd 17:24",
+   "label": "2nd 14:42",
    "period": 2,
-   "clock": "17:24",
-   "home": 31,
-   "away": 40,
+   "clock": "14:42",
+   "home": 35,
+   "away": 45,
    "possession": null,
-   "homeWinProbability": 0.271,
+   "homeWinProbability": 0.179,
    "upset": "Central Arkansas leads; the model gave them 17% before tip-off"
   },
   "375859": {
    "status": "in_progress",
-   "label": "1st 17:18",
+   "label": "1st 16:00",
    "period": 1,
-   "clock": "17:18",
-   "home": 6,
-   "away": 3,
+   "clock": "16:00",
+   "home": 7,
+   "away": 8,
    "possession": null,
-   "homeWinProbability": 0.778,
+   "homeWinProbability": 0.647,
+   "upset": null
+  },
+  "373121": {
+   "status": "in_progress",
+   "label": "1st 18:21",
+   "period": 1,
+   "clock": "18:21",
+   "home": 5,
+   "away": 2,
+   "possession": null,
+   "homeWinProbability": 0.897,
+   "upset": null
+  },
+  "375798": {
+   "status": "in_progress",
+   "label": "1st 17:25",
+   "period": 1,
+   "clock": "17:25",
+   "home": 8,
+   "away": 5,
+   "possession": null,
+   "homeWinProbability": 0.999,
    "upset": null
   }
  }
