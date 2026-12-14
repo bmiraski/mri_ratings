@@ -85,6 +85,25 @@ def defender_rate(voting: dict) -> dict:
     return {"seasons": len(seasons), "count": len(years), "years": years, "names": [n for y in years for n in hit[y]]}
 
 
+def result_view(season: dict, history: dict) -> dict | None:
+    """The recorded vote for a season, and where our last odds each week had the winner (the live row of the winners table)."""
+    ranked = sorted((f for f in season["finalists"] if f.get("finish") is not None), key=lambda f: f["finish"])
+    if not ranked or ranked[0]["finish"] != 1:
+        return None
+    winner = ranked[0]
+    key = _key(winner["player"], winner["school"])
+    by_week = {}
+    for w, entry in history["weeks"].items():
+        odds = entry["odds"]
+        if key in odds:
+            order = sorted(odds, key=lambda k: -odds[k][0])
+            by_week[w] = {"rank": order.index(key) + 1, "p": odds[key][0]}
+    return {"winner": winner["player"], "team": winner["school"], "voters": season.get("voters"),
+            "source": season.get("source"),
+            "finalists": [{"player": f["player"], "team": f["school"], "finish": f["finish"], "points": f["points"]} for f in ranked],
+            "byWeek": by_week}
+
+
 def finalists_view(page: dict, announced: dict) -> dict:
     """The invited players beside where the last odds had them, and what the invitations do to those odds.
 
@@ -128,6 +147,10 @@ def build(year: int, payload: dict, history_path: Path, *, today: dt.date | None
         week = max(int(w) for w in history["weeks"])
         frozen = history["weeks"][str(week)]
         page = {**frozen["page"], "closed": True, "updated": frozen["page"]["updated"], "dates": dates}
+        result = result_view(voting["seasons"][str(year)], history) if str(year) in voting["seasons"] else None
+        if result:
+            page["result"] = result
+            page["winners"] = {**page.get("winners", {}), str(year): result["winner"]}
         announced = voting.get("announced", {}).get(str(year))
         if announced:
             page["finalists"] = finalists_view(page, announced)
