@@ -3992,7 +3992,11 @@ def heisman_page(payload: dict) -> str:
   <p class="hint"><a href="{esc(finalists['source'])}">The Heisman Trust's announcement</a>.</p>
   <h2>The last odds before the vote</h2>"""
 
-    if finalists and dates:
+    result = h.get("result")
+    if result:
+        status = (f'<p class="hint"><strong>{esc(result["winner"])} ({esc(result["team"])}) won the {h["season"]} Heisman Trophy</strong>, named '
+                  f'{esc(dt_label(dates["ceremony"])) if dates else ""}. The odds below are the last ones before the ballots were in, as of Week {h["week"]}, and were not updated after.</p>')
+    elif finalists and dates:
         status = (f'<p class="hint"><strong>Voting closed {esc(dt_label(dates["votingDeadline"]))}.</strong> The winner is named '
                   f'{esc(dt_label(dates["ceremony"]))}. Our odds were last run through Week {h["week"]}, before the ballots were in.</p>')
     elif h.get("closed") and dates:
@@ -4042,7 +4046,25 @@ def heisman_page(payload: dict) -> str:
     week_rows = "".join(f"""<tr><td class="wk">{w}</td>
         <td class="num">{ahead['byWeek'][w]['forecast']['top3']:.0%}</td><td class="num muted">{ahead['byWeek'][w]['current']['top3']:.0%}</td>
         <td class="num">{ahead['byWeek'][w]['forecast']['top1']:.0%}</td><td class="num muted">{ahead['byWeek'][w]['current']['top1']:.0%}</td></tr>""" for w in wk)
+    result_section = ""
+    if result:
+        rows_r = "".join(f'<tr><td class="wk">{f["finish"]}</td><td class="opp"><span class="nmcell">{mark(f["team"])}<strong>{esc(f["player"])}</strong></span>'
+                         f'<div class="muted small">{team_link(f["team"])}</div></td><td class="num">{f["points"]:,}</td></tr>' if f["points"] is not None else
+                         f'<tr><td class="wk">{f["finish"]}</td><td class="opp"><strong>{esc(f["player"])}</strong></td><td class="num">&ndash;</td></tr>'
+                         for f in result["finalists"])
+        voters = f" {result['voters']:,} voters." if result.get("voters") else ""
+        src = f' <a href="{esc(result["source"])}">Source</a>.' if result.get("source") else ""
+        result_section = f"""
+  <h2>The vote</h2>
+  <div class="tablewrap"><table class="slate"><thead><tr><th>Finish</th><th>Player</th><th class="num">Points</th></tr></thead><tbody>{rows_r}</tbody></table></div>
+  <p class="hint">Ballots are scored 3-2-1.{voters}{src}</p>"""
     past_rows = ""
+    if result:
+        cells = []
+        for w in ("3", "7", "11", "13"):
+            d = result["byWeek"].get(w)
+            cells.append(f'<td class="num">#{d["rank"]} <span class="muted">({_pct(d["p"])})</span></td>' if d else '<td class="num">&ndash;</td>')
+        past_rows += f'<tr><td class="wk">{h["season"]}</td><td class="opp">{esc(result["winner"])}</td>{"".join(cells)}</tr>'
     if ahead:
         detail = ahead["byWeekDetail"]
         for year in sorted(next(iter(detail.values())), reverse=True):
@@ -4095,6 +4117,7 @@ def heisman_page(payload: dict) -> str:
   <h1>Heisman odds</h1>
   <p class="lead">Who is likely to win the Heisman Trophy, and who is likely to be in New York. A model's guess, built to be checked: below the table is how it has done on every season since 2013.</p>
   {status}
+  {result_section}
   {finalists_section}
   <div class="tablewrap"><table class="slate heisman"><thead><tr><th>#</th><th>Player</th><th class="num">Win</th><th title="Change since last week">Wk</th><th class="num" title="Chance of finishing in the top four of the voting, the ceremony's finalists">Finalist</th>
     <th>So far</th><th class="num" title="Projected total yards at the end of the regular season">Proj. yds</th>{'<th class="num" title="What a sportsbook is paying, as a benchmark. It does not feed the model.">Market</th>' if market else ''}<th>What has to happen</th></tr></thead>
