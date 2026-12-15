@@ -1,7 +1,7 @@
 {
   "seasons": [
     2013,
-    2025
+    2026
   ],
   "sims": 1000,
   "chosen": "original",
@@ -10,240 +10,240 @@
     "shrink": 2.0,
     "link": 0.0
   },
-  "teamLink": 0.199,
+  "teamLink": 0.214,
   "variants": {
     "original": {
-      "meanLogLoss": 2.274,
-      "earlyLogLoss": 2.534,
-      "meanTop3": 0.703
-    },
-    "team link": {
-      "meanLogLoss": 2.278,
-      "earlyLogLoss": 2.516,
-      "meanTop3": 0.671
-    },
-    "last season (weight .5, 2 games)": {
-      "meanLogLoss": 2.295,
-      "earlyLogLoss": 2.586,
-      "meanTop3": 0.656
-    },
-    "last season (weight .7, 4 games)": {
-      "meanLogLoss": 2.338,
-      "earlyLogLoss": 2.696,
+      "meanLogLoss": 2.366,
+      "earlyLogLoss": 2.615,
       "meanTop3": 0.669
     },
+    "team link": {
+      "meanLogLoss": 2.358,
+      "earlyLogLoss": 2.575,
+      "meanTop3": 0.647
+    },
+    "last season (weight .5, 2 games)": {
+      "meanLogLoss": 2.379,
+      "earlyLogLoss": 2.651,
+      "meanTop3": 0.669
+    },
+    "last season (weight .7, 4 games)": {
+      "meanLogLoss": 2.414,
+      "earlyLogLoss": 2.744,
+      "meanTop3": 0.668
+    },
     "last season (weight .5) + link": {
-      "meanLogLoss": 2.296,
-      "earlyLogLoss": 2.569,
-      "meanTop3": 0.671
+      "meanLogLoss": 2.373,
+      "earlyLogLoss": 2.618,
+      "meanTop3": 0.659
     },
     "last season (weight .7, 4 games) + link": {
-      "meanLogLoss": 2.332,
-      "earlyLogLoss": 2.667,
-      "meanTop3": 0.656
+      "meanLogLoss": 2.406,
+      "earlyLogLoss": 2.705,
+      "meanTop3": 0.671
     }
   },
   "byWeek": {
     "3": {
       "forecast": {
-        "top1": 0.3,
-        "top3": 0.6,
-        "top4": 0.7,
-        "meanWinnerRank": 4.6,
-        "winnerProbability": 0.097,
-        "logLoss": 2.641,
-        "seasons": 10
+        "top1": 0.182,
+        "top3": 0.455,
+        "top4": 0.636,
+        "meanWinnerRank": 5.18,
+        "winnerProbability": 0.084,
+        "logLoss": 2.731,
+        "seasons": 11
       },
       "current": {
-        "top1": 0.1,
-        "top3": 0.1,
-        "top4": 0.2,
-        "meanWinnerRank": 9.4,
-        "winnerProbability": 0.096,
-        "logLoss": 4.048,
-        "seasons": 10
+        "top1": 0.091,
+        "top3": 0.182,
+        "top4": 0.182,
+        "meanWinnerRank": 10.36,
+        "winnerProbability": 0.081,
+        "logLoss": 3.993,
+        "seasons": 11
       }
     },
     "5": {
       "forecast": {
-        "top1": 0.273,
-        "top3": 0.727,
-        "top4": 0.727,
-        "meanWinnerRank": 4.09,
-        "winnerProbability": 0.118,
-        "logLoss": 2.428,
-        "seasons": 11
+        "top1": 0.167,
+        "top3": 0.583,
+        "top4": 0.75,
+        "meanWinnerRank": 5.08,
+        "winnerProbability": 0.115,
+        "logLoss": 2.499,
+        "seasons": 12
       },
       "current": {
-        "top1": 0.182,
-        "top3": 0.364,
-        "top4": 0.455,
-        "meanWinnerRank": 7.18,
-        "winnerProbability": 0.163,
-        "logLoss": 3.082,
-        "seasons": 11
+        "top1": 0.167,
+        "top3": 0.333,
+        "top4": 0.417,
+        "meanWinnerRank": 7.42,
+        "winnerProbability": 0.145,
+        "logLoss": 3.065,
+        "seasons": 12
       }
     },
     "7": {
       "forecast": {
-        "top1": 0.167,
-        "top3": 0.583,
-        "top4": 0.667,
-        "meanWinnerRank": 5.08,
-        "winnerProbability": 0.118,
-        "logLoss": 2.497,
-        "seasons": 12
+        "top1": 0.154,
+        "top3": 0.692,
+        "top4": 0.692,
+        "meanWinnerRank": 4.62,
+        "winnerProbability": 0.119,
+        "logLoss": 2.465,
+        "seasons": 13
       },
       "current": {
-        "top1": 0.083,
-        "top3": 0.417,
-        "top4": 0.5,
-        "meanWinnerRank": 8.42,
-        "winnerProbability": 0.09,
-        "logLoss": 3.31,
-        "seasons": 12
+        "top1": 0.154,
+        "top3": 0.385,
+        "top4": 0.538,
+        "meanWinnerRank": 8.31,
+        "winnerProbability": 0.105,
+        "logLoss": 3.163,
+        "seasons": 13
       }
     },
     "9": {
       "forecast": {
-        "top1": 0.308,
-        "top3": 0.769,
-        "top4": 0.769,
-        "meanWinnerRank": 5.92,
-        "winnerProbability": 0.162,
-        "logLoss": 2.426,
-        "seasons": 13
+        "top1": 0.214,
+        "top3": 0.714,
+        "top4": 0.786,
+        "meanWinnerRank": 5.86,
+        "winnerProbability": 0.143,
+        "logLoss": 2.496,
+        "seasons": 14
       },
       "current": {
-        "top1": 0.308,
-        "top3": 0.538,
-        "top4": 0.538,
-        "meanWinnerRank": 6.08,
-        "winnerProbability": 0.206,
-        "logLoss": 2.726,
-        "seasons": 13
+        "top1": 0.286,
+        "top3": 0.5,
+        "top4": 0.5,
+        "meanWinnerRank": 6.21,
+        "winnerProbability": 0.159,
+        "logLoss": 2.97,
+        "seasons": 14
       }
     },
     "11": {
       "forecast": {
-        "top1": 0.385,
-        "top3": 0.692,
-        "top4": 0.769,
-        "meanWinnerRank": 4.23,
-        "winnerProbability": 0.251,
-        "logLoss": 1.984,
-        "seasons": 13
+        "top1": 0.357,
+        "top3": 0.714,
+        "top4": 0.714,
+        "meanWinnerRank": 4.21,
+        "winnerProbability": 0.205,
+        "logLoss": 2.114,
+        "seasons": 14
       },
       "current": {
-        "top1": 0.308,
-        "top3": 0.615,
-        "top4": 0.769,
-        "meanWinnerRank": 4.77,
-        "winnerProbability": 0.313,
-        "logLoss": 2.124,
-        "seasons": 13
+        "top1": 0.286,
+        "top3": 0.5,
+        "top4": 0.714,
+        "meanWinnerRank": 4.29,
+        "winnerProbability": 0.246,
+        "logLoss": 2.341,
+        "seasons": 14
       }
     },
     "13": {
       "forecast": {
-        "top1": 0.615,
-        "top3": 0.846,
-        "top4": 0.846,
-        "meanWinnerRank": 2.92,
-        "winnerProbability": 0.303,
-        "logLoss": 1.666,
-        "seasons": 13
+        "top1": 0.571,
+        "top3": 0.857,
+        "top4": 0.857,
+        "meanWinnerRank": 2.79,
+        "winnerProbability": 0.248,
+        "logLoss": 1.89,
+        "seasons": 14
       },
       "current": {
-        "top1": 0.538,
-        "top3": 0.769,
-        "top4": 0.846,
-        "meanWinnerRank": 3.85,
-        "winnerProbability": 0.318,
-        "logLoss": 1.89,
-        "seasons": 13
+        "top1": 0.5,
+        "top3": 0.714,
+        "top4": 0.786,
+        "meanWinnerRank": 3.79,
+        "winnerProbability": 0.25,
+        "logLoss": 2.07,
+        "seasons": 14
       }
     }
   },
   "calibration": [
     {
       "range": "0%-2%",
-      "candidates": 4269,
+      "candidates": 4529,
       "predicted": 0.003,
-      "observed": 0.001
+      "observed": 0.002
     },
     {
       "range": "2%-5%",
-      "candidates": 392,
-      "predicted": 0.032,
+      "candidates": 488,
+      "predicted": 0.031,
       "observed": 0.023
     },
     {
       "range": "5%-15%",
-      "candidates": 291,
-      "predicted": 0.085,
-      "observed": 0.093
+      "candidates": 331,
+      "predicted": 0.083,
+      "observed": 0.097
     },
     {
       "range": "15%-30%",
-      "candidates": 88,
-      "predicted": 0.209,
-      "observed": 0.193
+      "candidates": 85,
+      "predicted": 0.202,
+      "observed": 0.153
     },
     {
       "range": "30%-50%",
-      "candidates": 19,
-      "predicted": 0.384,
-      "observed": 0.474
+      "candidates": 20,
+      "predicted": 0.37,
+      "observed": 0.55
     },
     {
       "range": "50%-100%",
-      "candidates": 5,
-      "predicted": 0.597,
+      "candidates": 3,
+      "predicted": 0.576,
       "observed": 1.0
     }
   ],
   "finalistCalibration": [
     {
       "range": "0%-5%",
-      "candidates": 3693,
-      "predicted": 0.011,
-      "observed": 0.004
+      "candidates": 3898,
+      "predicted": 0.012,
+      "observed": 0.003
     },
     {
       "range": "5%-15%",
-      "candidates": 749,
-      "predicted": 0.088,
-      "observed": 0.049
+      "candidates": 907,
+      "predicted": 0.089,
+      "observed": 0.055
     },
     {
       "range": "15%-30%",
-      "candidates": 348,
-      "predicted": 0.209,
-      "observed": 0.161
+      "candidates": 377,
+      "predicted": 0.211,
+      "observed": 0.17
     },
     {
       "range": "30%-50%",
-      "candidates": 172,
-      "predicted": 0.387,
-      "observed": 0.413
+      "candidates": 182,
+      "predicted": 0.382,
+      "observed": 0.396
     },
     {
       "range": "50%-75%",
-      "candidates": 77,
-      "predicted": 0.602,
-      "observed": 0.61
+      "candidates": 73,
+      "predicted": 0.601,
+      "observed": 0.671
     },
     {
       "range": "75%-100%",
-      "candidates": 25,
-      "predicted": 0.854,
-      "observed": 0.88
+      "candidates": 19,
+      "predicted": 0.86,
+      "observed": 0.789
     }
   ],
   "finalistBrier": {
-    "raw": 0.03224,
-    "calibrated": 0.03202
+    "raw": 0.03249,
+    "calibrated": 0.03239
   },
   "byWeekDetail": {
     "3": {
@@ -254,32 +254,32 @@
       },
       "2014": {
         "rank": 2,
-        "p": 0.112,
+        "p": 0.091,
         "leader": "Kenny Hill"
       },
       "2015": {
-        "rank": 6,
-        "p": 0.029,
-        "leader": "Chad Kelly"
+        "rank": 9,
+        "p": 0.028,
+        "leader": "Baker Mayfield"
       },
       "2016": {
         "rank": 1,
-        "p": 0.27,
+        "p": 0.239,
         "leader": "Lamar Jackson"
       },
       "2017": {
-        "rank": 2,
-        "p": 0.125,
+        "rank": 3,
+        "p": 0.092,
         "leader": "Mason Rudolph"
       },
       "2018": {
         "rank": 1,
-        "p": 0.14,
+        "p": 0.146,
         "leader": "Kyler Murray"
       },
       "2019": {
-        "rank": 3,
-        "p": 0.077,
+        "rank": 4,
+        "p": 0.07,
         "leader": "Tua Tagovailoa"
       },
       "2020": {
@@ -288,18 +288,18 @@
         "leader": "Dillon Gabriel"
       },
       "2021": {
-        "rank": 1,
-        "p": 0.116,
-        "leader": "Bryce Young"
+        "rank": 2,
+        "p": 0.093,
+        "leader": "Sam Howell"
       },
       "2022": {
-        "rank": 15,
-        "p": 0.013,
+        "rank": 11,
+        "p": 0.02,
         "leader": "Stetson Bennett"
       },
       "2023": {
-        "rank": 4,
-        "p": 0.057,
+        "rank": 5,
+        "p": 0.047,
         "leader": "Michael Penix Jr."
       },
       "2024": {
@@ -308,45 +308,50 @@
         "leader": "Jaxson Dart"
       },
       "2025": {
-        "rank": 11,
-        "p": 0.034,
+        "rank": 15,
+        "p": 0.026,
         "leader": "Taylen Green"
+      },
+      "2026": {
+        "rank": 4,
+        "p": 0.069,
+        "leader": "Darian Mensah"
       }
     },
     "5": {
       "2013": {
         "rank": 3,
-        "p": 0.064,
+        "p": 0.056,
         "leader": "Marcus Mariota"
       },
       "2014": {
-        "rank": 2,
-        "p": 0.147,
-        "leader": "Kenny Hill"
+        "rank": 3,
+        "p": 0.13,
+        "leader": "Amari Cooper"
       },
       "2015": {
-        "rank": 11,
-        "p": 0.027,
-        "leader": "Trevone Boykin"
+        "rank": 15,
+        "p": 0.018,
+        "leader": "Baker Mayfield"
       },
       "2016": {
         "rank": 1,
-        "p": 0.317,
+        "p": 0.35,
         "leader": "Lamar Jackson"
       },
       "2017": {
-        "rank": 2,
-        "p": 0.116,
+        "rank": 3,
+        "p": 0.098,
         "leader": "Mason Rudolph"
       },
       "2018": {
         "rank": 1,
-        "p": 0.242,
+        "p": 0.226,
         "leader": "Kyler Murray"
       },
       "2019": {
-        "rank": 3,
-        "p": 0.087,
+        "rank": 4,
+        "p": 0.072,
         "leader": "Jalen Hurts"
       },
       "2020": {
@@ -355,17 +360,17 @@
         "leader": "Shane Buechele"
       },
       "2021": {
-        "rank": 1,
-        "p": 0.161,
-        "leader": "Bryce Young"
+        "rank": 2,
+        "p": 0.138,
+        "leader": "Kenny Pickett"
       },
       "2022": {
-        "rank": 13,
-        "p": 0.022,
+        "rank": 17,
+        "p": 0.019,
         "leader": "C.J. Stroud"
       },
       "2023": {
-        "rank": 5,
+        "rank": 6,
         "p": 0.057,
         "leader": "Michael Penix Jr."
       },
@@ -375,20 +380,25 @@
         "leader": "Jalen Milroe"
       },
       "2025": {
-        "rank": 3,
-        "p": 0.062,
+        "rank": 4,
+        "p": 0.052,
         "leader": "Jeremiah Smith"
+      },
+      "2026": {
+        "rank": 2,
+        "p": 0.17,
+        "leader": "Keelon Russell"
       }
     },
     "7": {
       "2013": {
         "rank": 2,
-        "p": 0.105,
+        "p": 0.091,
         "leader": "Marcus Mariota"
       },
       "2014": {
-        "rank": 2,
-        "p": 0.11,
+        "rank": 3,
+        "p": 0.092,
         "leader": "Dak Prescott"
       },
       "2015": {
@@ -398,42 +408,42 @@
       },
       "2016": {
         "rank": 1,
-        "p": 0.384,
+        "p": 0.348,
         "leader": "Lamar Jackson"
       },
       "2017": {
-        "rank": 5,
-        "p": 0.051,
+        "rank": 7,
+        "p": 0.043,
         "leader": "Mason Rudolph"
       },
       "2018": {
         "rank": 2,
-        "p": 0.24,
+        "p": 0.232,
         "leader": "Dwayne Haskins"
       },
       "2019": {
         "rank": 3,
-        "p": 0.132,
+        "p": 0.123,
         "leader": "Tua Tagovailoa"
       },
       "2020": {
-        "rank": 8,
-        "p": 0.031,
+        "rank": 7,
+        "p": 0.037,
         "leader": "Trevor Lawrence"
       },
       "2021": {
-        "rank": 1,
-        "p": 0.139,
-        "leader": "Bryce Young"
+        "rank": 2,
+        "p": 0.104,
+        "leader": "Kenny Pickett"
       },
       "2022": {
-        "rank": 19,
-        "p": 0.014,
+        "rank": 16,
+        "p": 0.016,
         "leader": "Emeka Egbuka"
       },
       "2023": {
         "rank": 3,
-        "p": 0.101,
+        "p": 0.102,
         "leader": "Dillon Gabriel"
       },
       "2024": {
@@ -442,55 +452,60 @@
         "leader": "Cameron Ward"
       },
       "2025": {
-        "rank": 4,
-        "p": 0.089,
+        "rank": 2,
+        "p": 0.084,
+        "leader": "Jeremiah Smith"
+      },
+      "2026": {
+        "rank": 1,
+        "p": 0.255,
         "leader": "Jeremiah Smith"
       }
     },
     "9": {
       "2013": {
         "rank": 2,
-        "p": 0.17,
+        "p": 0.151,
         "leader": "Marcus Mariota"
       },
       "2014": {
-        "rank": 2,
-        "p": 0.163,
+        "rank": 3,
+        "p": 0.128,
         "leader": "Dak Prescott"
       },
       "2015": {
-        "rank": 9,
-        "p": 0.024,
+        "rank": 11,
+        "p": 0.023,
         "leader": "Trevone Boykin"
       },
       "2016": {
         "rank": 1,
-        "p": 0.535,
+        "p": 0.493,
         "leader": "Lamar Jackson"
       },
       "2017": {
         "rank": 3,
-        "p": 0.101,
+        "p": 0.096,
         "leader": "J.T. Barrett"
       },
       "2018": {
         "rank": 1,
-        "p": 0.289,
+        "p": 0.268,
         "leader": "Kyler Murray"
       },
       "2019": {
         "rank": 2,
-        "p": 0.212,
+        "p": 0.192,
         "leader": "Jalen Hurts"
       },
       "2020": {
         "rank": 3,
-        "p": 0.101,
+        "p": 0.119,
         "leader": "Mac Jones"
       },
       "2021": {
         "rank": 1,
-        "p": 0.226,
+        "p": 0.182,
         "leader": "Bryce Young"
       },
       "2022": {
@@ -499,65 +514,70 @@
         "leader": "C.J. Stroud"
       },
       "2023": {
-        "rank": 1,
-        "p": 0.158,
-        "leader": "Jayden Daniels"
+        "rank": 2,
+        "p": 0.127,
+        "leader": "Michael Penix Jr."
       },
       "2024": {
-        "rank": 39,
-        "p": 0.0,
+        "rank": 35,
+        "p": 0.001,
         "leader": "Cameron Ward"
       },
       "2025": {
-        "rank": 2,
-        "p": 0.104,
+        "rank": 4,
+        "p": 0.087,
         "leader": "Jeremiah Smith"
+      },
+      "2026": {
+        "rank": 3,
+        "p": 0.105,
+        "leader": "Darian Mensah"
       }
     },
     "11": {
       "2013": {
         "rank": 3,
-        "p": 0.132,
-        "leader": "Marcus Mariota"
+        "p": 0.117,
+        "leader": "Johnny Manziel"
       },
       "2014": {
         "rank": 1,
-        "p": 0.374,
+        "p": 0.308,
         "leader": "Marcus Mariota"
       },
       "2015": {
-        "rank": 4,
-        "p": 0.18,
-        "leader": "Baker Mayfield"
+        "rank": 3,
+        "p": 0.166,
+        "leader": "Trevone Boykin"
       },
       "2016": {
         "rank": 1,
-        "p": 0.675,
+        "p": 0.61,
         "leader": "Lamar Jackson"
       },
       "2017": {
         "rank": 1,
-        "p": 0.475,
+        "p": 0.372,
         "leader": "Baker Mayfield"
       },
       "2018": {
         "rank": 1,
-        "p": 0.458,
+        "p": 0.4,
         "leader": "Kyler Murray"
       },
       "2019": {
         "rank": 1,
-        "p": 0.439,
+        "p": 0.381,
         "leader": "Joe Burrow"
       },
       "2020": {
         "rank": 3,
-        "p": 0.129,
+        "p": 0.137,
         "leader": "Mac Jones"
       },
       "2021": {
-        "rank": 2,
-        "p": 0.169,
+        "rank": 3,
+        "p": 0.117,
         "leader": "Sam Hartman"
       },
       "2022": {
@@ -567,85 +587,95 @@
       },
       "2023": {
         "rank": 2,
-        "p": 0.152,
+        "p": 0.145,
         "leader": "Michael Penix Jr."
       },
       "2024": {
-        "rank": 21,
-        "p": 0.002,
-        "leader": "Dillon Gabriel"
+        "rank": 19,
+        "p": 0.006,
+        "leader": "Cameron Ward"
       },
       "2025": {
-        "rank": 6,
-        "p": 0.053,
+        "rank": 7,
+        "p": 0.043,
         "leader": "Jeremiah Smith"
+      },
+      "2026": {
+        "rank": 5,
+        "p": 0.038,
+        "leader": "Darian Mensah"
       }
     },
     "13": {
       "2013": {
         "rank": 3,
-        "p": 0.112,
+        "p": 0.085,
         "leader": "Derek Carr"
       },
       "2014": {
         "rank": 1,
-        "p": 0.664,
+        "p": 0.561,
         "leader": "Marcus Mariota"
       },
       "2015": {
         "rank": 3,
-        "p": 0.167,
+        "p": 0.176,
         "leader": "Deshaun Watson"
       },
       "2016": {
-        "rank": 2,
+        "rank": 1,
         "p": 0.28,
-        "leader": "Deshaun Watson"
+        "leader": "Lamar Jackson"
       },
       "2017": {
         "rank": 1,
-        "p": 0.513,
+        "p": 0.42,
         "leader": "Baker Mayfield"
       },
       "2018": {
         "rank": 1,
-        "p": 0.6,
+        "p": 0.557,
         "leader": "Kyler Murray"
       },
       "2019": {
         "rank": 1,
-        "p": 0.424,
+        "p": 0.324,
         "leader": "Joe Burrow"
       },
       "2020": {
         "rank": 1,
-        "p": 0.322,
+        "p": 0.346,
         "leader": "DeVonta Smith"
       },
       "2021": {
         "rank": 1,
-        "p": 0.268,
+        "p": 0.204,
         "leader": "Bryce Young"
       },
       "2022": {
-        "rank": 1,
-        "p": 0.159,
-        "leader": "Caleb Williams"
+        "rank": 2,
+        "p": 0.132,
+        "leader": "Marvin Harrison Jr."
       },
       "2023": {
         "rank": 1,
-        "p": 0.348,
+        "p": 0.305,
         "leader": "Jayden Daniels"
       },
       "2024": {
-        "rank": 17,
-        "p": 0.002,
-        "leader": "Dillon Gabriel"
+        "rank": 14,
+        "p": 0.006,
+        "leader": "Cameron Ward"
       },
       "2025": {
-        "rank": 5,
-        "p": 0.075,
+        "rank": 6,
+        "p": 0.052,
         "leader": "Jeremiyah Love"
+      },
+      "2026": {
+        "rank": 3,
+        "p": 0.02,
+        "leader": "Devon Dampier"
       }
     }
   }

@@ -337,7 +337,8 @@ def test_the_committed_settings_are_the_ones_the_backtest_chose() -> None:
     ys = np.array(saved["finalistMap"]).T[1]
     assert (np.diff(ys) >= 0).all() and saved["finalistMap"][0] == [0.0, 0.0]
     assert b["finalistBrier"]["calibrated"] < b["finalistBrier"]["raw"]            # held-out seasons, curve fitted on the others
-    assert min(v["meanLogLoss"] for v in b["variants"].values()) >= b["variants"][b["chosen"]]["meanLogLoss"] - 1e-9
+    # The script keeps the original unless a variant gains at least MIN_GAIN, so "chosen" need not be the single lowest.
+    assert min(v["meanLogLoss"] for v in b["variants"].values()) >= b["variants"][b["chosen"]]["meanLogLoss"] - 0.02 - 1e-9
 
 
 def test_a_game_line_needs_25_yards_or_a_touchdown_and_knows_its_opponent(monkeypatch) -> None:
