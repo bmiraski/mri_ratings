@@ -1,97 +1,97 @@
 {
-  "seasons": 14,
+  "seasons": 15,
   "years": [
     2012,
-    2025
+    2026
   ],
   "baselines": {
-    "mostProductive": 0.357,
-    "mostProductiveOnATopFiveTeam": 0.5,
-    "bestOnTheBestTeam": 0.214,
+    "mostProductive": 0.333,
+    "mostProductiveOnATopFiveTeam": 0.467,
+    "bestOnTheBestTeam": 0.2,
     "uniform": 0.015
   },
   "uniformLogLoss": 4.174,
   "candidateSets": {
     "production only": {
-      "top1": 0.357,
-      "top3": 0.643,
-      "logLoss": 2.59,
-      "meanWinnerRank": 6.0
+      "top1": 0.333,
+      "top3": 0.533,
+      "logLoss": 2.602,
+      "meanWinnerRank": 5.6
     },
     "team only": {
-      "top1": 0.214,
-      "top3": 0.357,
-      "logLoss": 3.421,
-      "meanWinnerRank": 11.071
+      "top1": 0.2,
+      "top3": 0.333,
+      "logLoss": 3.523,
+      "meanWinnerRank": 11.733
     },
     "production and team (chosen)": {
-      "top1": 0.643,
-      "top3": 0.857,
-      "logLoss": 1.64,
-      "meanWinnerRank": 3.071
+      "top1": 0.6,
+      "top3": 0.8,
+      "logLoss": 1.936,
+      "meanWinnerRank": 3.0
     },
     "+ record (losses, unbeaten)": {
-      "top1": 0.643,
-      "top3": 0.857,
-      "logLoss": 1.682,
-      "meanWinnerRank": 3.143
+      "top1": 0.6,
+      "top3": 0.8,
+      "logLoss": 1.933,
+      "meanWinnerRank": 3.0
     },
     "+ position and last year's finalists": {
-      "top1": 0.643,
-      "top3": 0.786,
-      "logLoss": 1.731,
-      "meanWinnerRank": 3.143
+      "top1": 0.6,
+      "top3": 0.733,
+      "logLoss": 2.061,
+      "meanWinnerRank": 3.0
     },
     "+ late-season production (weeks 10-13)": {
-      "top1": 0.643,
-      "top3": 0.857,
-      "logLoss": 1.698,
-      "meanWinnerRank": 3.071
+      "top1": 0.6,
+      "top3": 0.8,
+      "logLoss": 1.976,
+      "meanWinnerRank": 3.067
     },
     "+ production against top-25 opponents": {
-      "top1": 0.643,
-      "top3": 0.857,
-      "logLoss": 1.748,
-      "meanWinnerRank": 3.143
+      "top1": 0.533,
+      "top3": 0.8,
+      "logLoss": 2.062,
+      "meanWinnerRank": 3.467
     }
   },
   "chosen": "production and team (chosen)",
   "calibration": [
     {
       "range": "0%-2%",
-      "candidates": 835,
+      "candidates": 875,
       "predicted": 0.002,
       "observed": 0.002
     },
     {
       "range": "2%-5%",
-      "candidates": 26,
-      "predicted": 0.03,
-      "observed": 0.038
+      "candidates": 44,
+      "predicted": 0.032,
+      "observed": 0.045
     },
     {
       "range": "5%-15%",
-      "candidates": 26,
-      "predicted": 0.085,
+      "candidates": 31,
+      "predicted": 0.084,
       "observed": 0.0
     },
     {
       "range": "15%-30%",
-      "candidates": 8,
-      "predicted": 0.21,
-      "observed": 0.375
+      "candidates": 13,
+      "predicted": 0.238,
+      "observed": 0.308
     },
     {
       "range": "30%-50%",
-      "candidates": 9,
-      "predicted": 0.406,
-      "observed": 0.444
+      "candidates": 7,
+      "predicted": 0.361,
+      "observed": 0.571
     },
     {
       "range": "50%-100%",
-      "candidates": 6,
-      "predicted": 0.683,
-      "observed": 0.667
+      "candidates": 5,
+      "predicted": 0.705,
+      "observed": 0.6
     }
   ],
   "winnerRanks": {
@@ -107,21 +107,22 @@
     "2021": 1,
     "2022": 1,
     "2023": 1,
-    "2024": 18,
-    "2025": 8
+    "2024": 15,
+    "2025": 8,
+    "2026": 5
   },
   "hardestSeasons": [
     {
       "year": 2024,
-      "winnerRank": 18
+      "winnerRank": 15
     },
     {
       "year": 2025,
       "winnerRank": 8
     },
     {
-      "year": 2015,
-      "winnerRank": 3
+      "year": 2026,
+      "winnerRank": 5
     }
   ]
 }
