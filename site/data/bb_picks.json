@@ -3150,7 +3150,12 @@
    "loggedAt": "2026-12-14T17:51:29Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Howard"
+   "team": "Howard",
+   "actual": -29.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 375896,
@@ -3162,7 +3167,12 @@
    "loggedAt": "2026-12-14T17:51:29Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Belmont"
+   "team": "Belmont",
+   "actual": 7.0,
+   "result": "win",
+   "units": 0.909,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 375889,
@@ -3176,7 +3186,12 @@
    "side": "home",
    "team": "Wyoming",
    "faded": "Winthrop",
-   "fadedRecord": "2-8"
+   "fadedRecord": "2-8",
+   "actual": 9.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 21.5,
+   "clv": 0.0
   },
   {
    "game_id": 375891,
@@ -3188,7 +3203,94 @@
    "loggedAt": "2026-12-14T17:51:29Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Arizona State"
+   "team": "Arizona State",
+   "actual": 2.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 3.0
+  },
+  {
+   "game_id": 375899,
+   "day": "2026-12-15",
+   "home": "New Mexico",
+   "away": "Mercer",
+   "predicted": 16.7,
+   "taken": 21.5,
+   "loggedAt": "2026-12-15T16:02:20Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "New Mexico",
+   "faded": "Mercer",
+   "fadedRecord": "3-7"
+  },
+  {
+   "game_id": 375917,
+   "day": "2026-12-15",
+   "home": "New Mexico State",
+   "away": "Pacific",
+   "predicted": -2.4,
+   "taken": 1.5,
+   "loggedAt": "2026-12-15T16:02:20Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Pacific"
+  },
+  {
+   "game_id": 375916,
+   "day": "2026-12-15",
+   "home": "South Carolina",
+   "away": "Clemson",
+   "predicted": 2.4,
+   "taken": 3.5,
+   "loggedAt": "2026-12-15T16:02:20Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "South Carolina",
+   "faded": "Clemson",
+   "fadedRecord": "1-10"
+  },
+  {
+   "game_id": 375922,
+   "day": "2026-12-15",
+   "home": "High Point",
+   "away": "North Carolina Central",
+   "predicted": 32.8,
+   "taken": 31.5,
+   "loggedAt": "2026-12-15T16:02:20Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "High Point",
+   "faded": "North Carolina Central",
+   "fadedRecord": "3-7"
+  },
+  {
+   "game_id": 373152,
+   "day": "2026-12-15",
+   "home": "Saint Louis",
+   "away": "Florida A&M",
+   "predicted": 40.6,
+   "taken": 40.5,
+   "loggedAt": "2026-12-15T16:02:20Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Saint Louis",
+   "faded": "Florida A&M",
+   "fadedRecord": "2-8"
+  },
+  {
+   "game_id": 373149,
+   "day": "2026-12-15",
+   "home": "Ohio State",
+   "away": "Stony Brook",
+   "predicted": 20.4,
+   "taken": 19.5,
+   "loggedAt": "2026-12-15T16:02:20Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Stony Brook",
+   "faded": "Ohio State",
+   "fadedRecord": "2-9"
   }
  ]
 }
