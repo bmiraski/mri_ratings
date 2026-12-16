@@ -3,8 +3,8 @@
  "season": 2027,
  "week": null,
  "date": "2026-12-15",
- "updated": "2026-12-16T02:59:20Z",
- "updatedLabel": "9:59 PM ET",
+ "updated": "2026-12-16T03:05:21Z",
+ "updatedLabel": "10:05 PM ET",
  "games": {
   "375909": {
    "status": "completed",
@@ -216,10 +216,10 @@
    "upset": null
   },
   "373152": {
-   "status": "in_progress",
-   "label": "2nd 0:26",
-   "period": 2,
-   "clock": "0:26",
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
    "home": 93,
    "away": 51,
    "possession": null,
@@ -239,22 +239,22 @@
   },
   "375908": {
    "status": "in_progress",
-   "label": "2nd 4:13",
+   "label": "2nd 3:15",
    "period": 2,
-   "clock": "4:13",
-   "home": 71,
-   "away": 56,
+   "clock": "3:15",
+   "home": 75,
+   "away": 57,
    "possession": null,
    "homeWinProbability": 1.0,
    "upset": null
   },
   "373150": {
-   "status": "in_progress",
-   "label": "2nd 1:48",
-   "period": 2,
-   "clock": "1:48",
-   "home": 93,
-   "away": 48,
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
+   "home": 95,
+   "away": 51,
    "possession": null,
    "homeWinProbability": 1.0,
    "upset": null
@@ -282,21 +282,21 @@
    "upset": null
   },
   "375902": {
-   "status": "in_progress",
-   "label": "2nd 0:17",
-   "period": 2,
-   "clock": "0:17",
-   "home": 72,
-   "away": 76,
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
+   "home": 74,
+   "away": 79,
    "possession": null,
    "homeWinProbability": 0.0,
    "upset": null
   },
   "378248": {
-   "status": "in_progress",
-   "label": "2nd 0:30",
-   "period": 2,
-   "clock": "0:30",
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
    "home": 84,
    "away": 69,
    "possession": null,
@@ -338,14 +338,14 @@
   },
   "378249": {
    "status": "in_progress",
-   "label": "Half",
-   "period": 1,
-   "clock": "00:00",
+   "label": "2nd 18:15",
+   "period": 2,
+   "clock": "18:15",
    "home": 32,
-   "away": 23,
+   "away": 25,
    "possession": null,
-   "homeWinProbability": 0.727,
-   "upset": null
+   "homeWinProbability": 0.661,
+   "upset": "Omaha leads; the model gave them 22% before tip-off"
   },
   "373155": {
    "status": "in_progress",
@@ -362,11 +362,11 @@
    "status": "in_progress",
    "label": "Half",
    "period": 1,
-   "clock": "0:00",
-   "home": 42,
+   "clock": "00:00",
+   "home": 43,
    "away": 41,
    "possession": null,
-   "homeWinProbability": 0.885,
+   "homeWinProbability": 0.908,
    "upset": null
   },
   "375916": {
@@ -378,6 +378,17 @@
    "away": 27,
    "possession": null,
    "homeWinProbability": 0.561,
+   "upset": null
+  },
+  "375918": {
+   "status": "in_progress",
+   "label": "1st 19:01",
+   "period": 1,
+   "clock": "19:01",
+   "home": 0,
+   "away": 2,
+   "possession": null,
+   "homeWinProbability": 0.837,
    "upset": null
   }
  }
