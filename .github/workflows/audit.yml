@@ -1,0 +1,81 @@
+name: Month-end game audit
+
+# Checkpoint for data accuracy: on the last day of each month, re-read the live
+# basketball schedule feed and confirm every played game is in the cache, the
+# final fit and the published ratings (scripts/audit_bb_games.py). The report is
+# committed to notes/game_audit/ - one file per month - and the run fails if a
+# game is missing or counted twice.
+#
+# GitHub cron has no "last day of month", so this fires on the 28th-31st at 09:23 UTC
+# (off the hour, where GitHub runs late) and the first step skips every day but the last.
+
+on:
+  schedule:
+    - cron: "23 9 28-31 * *"
+  workflow_dispatch:        # and a button, to audit now
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Is it month end?
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u -d tomorrow +%d)" != "01" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v7
+        if: steps.gate.outputs.run == 'true'
+
+      - uses: actions/setup-python@v7
+        if: steps.gate.outputs.run == 'true'
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Audit the games
+        id: audit
+        if: steps.gate.outputs.run == 'true'
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+        run: |
+          set +e
+          PYTHONPATH=src python3 scripts/audit_bb_games.py
+          echo "status=$?" >> "$GITHUB_OUTPUT"
+
+      # The report is kept whether or not the audit passed, and so is any game the live
+      # read added to the cache: the next daily refresh then rates it.
+      - name: Commit the report
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add notes/game_audit data/raw
+          if git diff --staged --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "Game audit ($(date -u '+%Y-%m'))"
+            for attempt in 1 2 3; do
+              git pull --rebase --quiet && git push && exit 0
+              sleep 5
+            done
+            exit 1
+          fi
+
+      - name: Fail if a game is missing
+        if: steps.gate.outputs.run == 'true' && steps.audit.outputs.status != '0'
+        run: exit 1
