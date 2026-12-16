@@ -12,38 +12,6 @@
   ],
   "days": [
     {
-      "date": "2026-12-15",
-      "label": "Tue, Dec 15",
-      "games": [
-        {
-          "id": 401874404,
-          "week": 16,
-          "date": "2026-12-15",
-          "dateLabel": "Tue, Dec 15",
-          "time": "9:00\u202fPM ET",
-          "sort": "2100",
-          "home": "North Texas",
-          "away": "Buffalo",
-          "neutral": true,
-          "predicted": 13.9,
-          "homeWinProbability": 0.8,
-          "played": false,
-          "event": {
-            "kind": "bowl",
-            "name": "Frisco Football Classic",
-            "round": null,
-            "label": "Frisco Football Classic",
-            "detail": "Frisco Football Classic"
-          },
-          "market": 13.5,
-          "open": 11.5,
-          "total": 56.5,
-          "edge": 2.4,
-          "flagged": false
-        }
-      ]
-    },
-    {
       "date": "2026-12-16",
       "label": "Wed, Dec 16",
       "games": [
@@ -90,7 +58,7 @@
           "away": "UConn",
           "neutral": false,
           "predicted": 3.5,
-          "homeWinProbability": 0.585,
+          "homeWinProbability": 0.584,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -244,11 +212,11 @@
           "flagged": false,
           "stake": {
             "side": "home",
-            "ifWin": 0.1401,
+            "ifWin": 0.14,
             "ifLose": 0.0,
-            "swing": 0.1401,
+            "swing": 0.14,
             "team": "Texas",
-            "now": 0.1267
+            "now": 0.1266
           }
         },
         {
@@ -363,7 +331,7 @@
           "home": "Miami (OH)",
           "away": "Delaware",
           "neutral": true,
-          "predicted": 1.9,
+          "predicted": 2.0,
           "homeWinProbability": 0.547,
           "played": false,
           "event": {
@@ -376,7 +344,7 @@
           "market": -3.0,
           "open": 2.5,
           "total": 55.5,
-          "edge": -0.6,
+          "edge": -0.5,
           "flagged": false
         },
         {
@@ -389,7 +357,7 @@
           "home": "Georgia Southern",
           "away": "Toledo",
           "neutral": true,
-          "predicted": 5.1,
+          "predicted": 5.0,
           "homeWinProbability": 0.62,
           "played": false,
           "event": {
@@ -474,7 +442,7 @@
           "away": "UTSA",
           "neutral": true,
           "predicted": -5.0,
-          "homeWinProbability": 0.381,
+          "homeWinProbability": 0.382,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -810,7 +778,7 @@
           "away": "East Carolina",
           "neutral": true,
           "predicted": 19.5,
-          "homeWinProbability": 0.881,
+          "homeWinProbability": 0.882,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -929,7 +897,7 @@
             "label": "Liberty Mutual Music City Bowl",
             "detail": "Liberty Mutual Music City Bowl"
           },
-          "market": 2.5,
+          "market": 3.0,
           "open": 3.0,
           "total": 46.5,
           "edge": -4.5,
@@ -1188,6 +1156,37 @@
         "modelCorrect": true,
         "modelError": 4.6,
         "marketError": 2.5
+      }
+    },
+    {
+      "id": 401874404,
+      "week": 16,
+      "date": "2026-12-15",
+      "dateLabel": "Tue, Dec 15",
+      "time": "9:00\u202fPM ET",
+      "sort": "2100",
+      "home": "North Texas",
+      "away": "Buffalo",
+      "neutral": true,
+      "predicted": 13.9,
+      "homeWinProbability": 0.8,
+      "played": true,
+      "event": {
+        "kind": "bowl",
+        "name": "Frisco Football Classic",
+        "round": null,
+        "label": "Frisco Football Classic",
+        "detail": "Frisco Football Classic"
+      },
+      "market": 13.5,
+      "open": 11.5,
+      "total": 56.5,
+      "result": {
+        "homeScore": 44,
+        "awayScore": 35,
+        "modelCorrect": true,
+        "modelError": 4.9,
+        "marketError": 4.5
       }
     }
   ],
