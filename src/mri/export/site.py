@@ -2904,7 +2904,7 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
         <div class="slnum slmodel">{_short_favorite(g['predicted'], g, teams)}</div>
         <div class="slnum slmarket">{market_cell(g)}</div>
         {middle}
-        {f'<div class="slst">{_stake_bar(g, teams, short=True, bids=bb, title=by_title)}</div>' if show_stakes else ''}
+        {f'<div class="slst">{"" if state and not g.get("stake") else _stake_bar(g, teams, short=True, bids=bb, title=by_title)}</div>' if show_stakes else ''}
       </div>"""
 
     if bb:
@@ -3128,8 +3128,8 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
             lead = (f"Every bowl and playoff game of the {season} season, {slate['games']} with an FBS team so far, each under its "
                     "bowl's name. The model's line and win chance for each, the market's number beside it (DraftKings), and for the "
                     "playoff games what the result does to a team's chance of winning the championship. This page stays up for the "
-                    "whole postseason: playoff rounds are added as they are scheduled, and each game moves to the results table, with "
-                    "the model's pre-bowl call beside the score, once it is played.")
+                    "whole postseason: playoff rounds are added as they are scheduled, and each game stays in its day, with the final "
+                    "score and whether the model's pre-bowl call was right, once it is played.")
         elif archive:
             heading = f"{week_name(slate)} slate, {season}"
             lead = (f"The slate as it stood before the Sunday refresh, with final scores. {slate['games']} games with an FBS team; "
