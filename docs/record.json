@@ -6,26 +6,26 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 775,
-      "accuracy": 0.7226,
-      "mae": 12.58,
-      "priced": 775,
-      "modelMaePriced": 12.58,
-      "marketMae": 11.61,
-      "marketAccuracy": 0.7471,
-      "modelAccuracyPriced": 0.7226,
+      "games": 776,
+      "accuracy": 0.7229,
+      "mae": 12.57,
+      "priced": 776,
+      "modelMaePriced": 12.57,
+      "marketMae": 11.6,
+      "marketAccuracy": 0.7474,
+      "modelAccuracyPriced": 0.7229,
       "maeGap": 0.97,
       "maeGapError": 0.31,
       "slope": 0.86,
       "marketSlope": 1.01,
       "bets": {
-        "count": 380,
+        "count": 381,
         "wins": 189,
-        "losses": 184,
+        "losses": 185,
         "pushes": 7,
-        "ats": 0.5067,
-        "units": -12.2,
-        "clv": 1.09
+        "ats": 0.5053,
+        "units": -13.2,
+        "clv": 1.08
       }
     },
     "weeks": [
@@ -178,6 +178,17 @@
         "bets": 1,
         "record": "1-0",
         "units": 0.91
+      },
+      {
+        "week": 16,
+        "games": 1,
+        "label": "Bowls",
+        "accuracy": 1.0,
+        "mae": 4.56,
+        "marketMae": 2.5,
+        "bets": 1,
+        "record": "0-1",
+        "units": -1.0
       }
     ],
     "bets": [
@@ -5880,6 +5891,21 @@
         "result": "win",
         "units": 0.909,
         "clv": -0.5
+      },
+      {
+        "week": 16,
+        "home": "Tulsa",
+        "away": "Kennesaw State",
+        "side": "home",
+        "team": "Tulsa",
+        "predicted": 10.6,
+        "open": 6.5,
+        "close": 3.5,
+        "edge": 4.1,
+        "actual": 6,
+        "result": "loss",
+        "units": -1.0,
+        "clv": -3.0
       }
     ]
   },
@@ -13115,7 +13141,10 @@
         "week": 16
       },
       {
+        "actual": 6,
         "away": "Kennesaw State",
+        "close": 3.5,
+        "clv": -3.0,
         "edge": 4.1,
         "game_id": 401874403,
         "home": "Tulsa",
@@ -13126,8 +13155,10 @@
         "neutral": true,
         "open": 6.5,
         "predicted": 10.6,
+        "result": "loss",
         "side": "home",
         "taken": 6.5,
+        "units": -1.0,
         "week": 16
       },
       {
@@ -13213,12 +13244,12 @@
     ],
     "logged": 373,
     "earlier": 48,
-    "graded": 351,
+    "graded": 352,
     "wins": 171,
-    "losses": 172,
+    "losses": 173,
     "pushes": 8,
-    "ats": 0.4985,
-    "units": -16.56,
-    "clv": 0.4
+    "ats": 0.4971,
+    "units": -17.56,
+    "clv": 0.39
   }
 }
