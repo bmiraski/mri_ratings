@@ -146,9 +146,11 @@ def test_the_bowl_slate_keeps_going_as_games_are_played(feed) -> None:
     # Army-Navy is still unplayed, so the last rated week is 15: that is what "entering the bowls" means.
     entering = {**POWER, "Alabama": 0.0, "Ohio State": 30.0}
     page = slate.build_bowls(2026, slate_payload(), {}, None, weekly_through(15, entering))
-    assert [g["id"] for g in page["results"]] == [9001]
-    assert [g["id"] for day in page["days"] for g in day["games"]] == [9002]
-    assert page["results"][0]["predicted"] == -30.0
+    # Played bowls stay in the day lists, in the standard layout, rather than moving to a condensed table.
+    assert page["results"] == []
+    games = [g for day in page["days"] for g in day["games"]]
+    assert [g["id"] for g in games] == [9001, 9002]
+    assert games[0]["played"] and games[0]["predicted"] == -30.0 and "result" in games[0]
 
 
 def test_no_bowl_slate_without_a_postseason_game(feed) -> None:

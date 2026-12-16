@@ -2782,6 +2782,11 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
     ranks.update(slate.get("ranks") or {})       # a slate built before the season's first game ranks by the preseason prior
     finals = (archive or {}).get("finals") or {}
     by_id = {g["id"]: g for d in slate["days"] for g in d["games"]}
+    if bowls:
+        # The postseason slate keeps its finished games in the day lists, so their scores come from the games themselves.
+        finals = {str(i): {"home": g["result"]["homeScore"], "away": g["result"]["awayScore"]}
+                  for i, g in by_id.items() if g.get("result")}
+    has_finals = bool(archive or bowls)
     key = [i for i in slate["watch"] if i in by_id]
     key_ids = set(key)
     by_stakes = not bb or slate.get("watchKind") == "stakes"
@@ -2853,7 +2858,7 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
                 f'<span class="{"up" if lead > 0 else ""}">{state["home"]}</span></div><div class="sllive">{mark}</div>')
 
     def row(g, grouped=False):
-        state = _final_state(g, finals, ranks, sport) if archive else None
+        state = _final_state(g, finals, ranks, sport) if has_finals else None
         seeds = g.get("seeds") or {}
         what = g.get("event")
         shown = (what.get("detail") if grouped else what.get("label")) if what else None
@@ -2938,7 +2943,7 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
         groups = "".join(f"""
       <div class="slslot"><p class="slslothead"><b>{esc(name)}</b> <span>{len(gs)} game{'s' if len(gs) != 1 else ''}</span></p>{''.join(row(g, grouped=by_event and name != "Other games") for g in gs)}
       </div>""" for name, gs in slots.items())
-        played = archive and any(str(g["id"]) in finals for g in d["games"])
+        played = has_finals and any(str(g["id"]) in finals for g in d["games"])
         label = esc(d["label"])
         if bb and not archive:
             label = f"Today &middot; {label}" if i == 0 and d["date"] == slate.get("date") else f"Tomorrow &middot; {label}"
@@ -2957,7 +2962,7 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
         else:
             tint = _matchup_colours(g, teams)[1] if bb else "var(--series)"
         tint = esc(tint)
-        state = _final_state(g, finals, ranks, sport) if archive else None
+        state = _final_state(g, finals, ranks, sport) if has_finals else None
         result = (f'<p class="slcardlive"><b>Final</b> {esc(abbr(g["away"]))} {state["away"]}, {esc(abbr(g["home"]))} {state["home"]}</p>'
                   if state else '<p class="slcardlive" hidden></p>')
         stake = _stake_bar(g, teams, short=False, bids=bb, title=by_title) if show_stakes and (g.get("stake") or not bb) else ""
@@ -3003,7 +3008,7 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
     <p class="note">{key_note}</p>
   </section>""" if key else ""
 
-    if archive:
+    if has_finals:
         upsets = [(g, s) for g in by_id.values() if (s := _final_state(g, finals, ranks, sport)) and s["upset"]]
         alert_items = "".join(
             f'<li><a href="#g{g["id"]}">{esc(g["away"])} {s["away"]}, {esc(g["home"])} {s["home"]}</a>'
