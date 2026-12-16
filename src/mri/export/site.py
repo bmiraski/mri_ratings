@@ -2782,11 +2782,12 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
     ranks.update(slate.get("ranks") or {})       # a slate built before the season's first game ranks by the preseason prior
     finals = (archive or {}).get("finals") or {}
     by_id = {g["id"]: g for d in slate["days"] for g in d["games"]}
-    if bowls:
-        # The postseason slate keeps its finished games in the day lists, so their scores come from the games themselves.
+    if not archive:
+        # The postseason slate (and the weekly slate once it reaches the bowls) keeps its finished games in the day
+        # lists, so their scores come from the games themselves.
         finals = {str(i): {"home": g["result"]["homeScore"], "away": g["result"]["awayScore"]}
                   for i, g in by_id.items() if g.get("result")}
-    has_finals = bool(archive or bowls)
+    has_finals = bool(archive or finals)
     key = [i for i in slate["watch"] if i in by_id]
     key_ids = set(key)
     by_stakes = not bb or slate.get("watchKind") == "stakes"
@@ -3008,7 +3009,7 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
     <p class="note">{key_note}</p>
   </section>""" if key else ""
 
-    if has_finals:
+    if archive or bowls:
         upsets = [(g, s) for g in by_id.values() if (s := _final_state(g, finals, ranks, sport)) and s["upset"]]
         alert_items = "".join(
             f'<li><a href="#g{g["id"]}">{esc(g["away"])} {s["away"]}, {esc(g["home"])} {s["home"]}</a>'

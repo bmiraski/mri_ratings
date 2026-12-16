@@ -124,10 +124,19 @@ def test_the_bowl_slate_is_labelled_and_played_bowls_use_the_last_regular_rating
     weekly = pd.concat([weekly_through(15, POWER), weekly_through(16, entering)])
     page = slate.build(2026, slate_payload(), {}, None, weekly)
     assert page["week"] == 17 and page["label"] == BOWLS
-    assert [g["id"] for g in page["results"]] == [9001]
-    assert [g["id"] for day in page["days"] for g in day["games"]] == [9002]
-    # Neutral site, entering-the-bowls ratings: Alabama 0 against Ohio State 30.
-    assert page["results"][0]["predicted"] == -30.0
+    # Neutral site, entering-the-bowls ratings: Alabama 0 against Ohio State 30. The played bowl stays in its day.
+    assert page["results"] == []
+    games = [g for day in page["days"] for g in day["games"]]
+    assert [g["id"] for g in games] == [9001, 9002] and games[0]["predicted"] == -30.0
+
+
+def test_the_weekly_slate_keeps_played_bowls_in_place_once_it_reaches_the_bowls(feed) -> None:
+    feed["schedule"] = december(army_navy_played=True, bowl_played=True)
+    entering = {**POWER, "Alabama": 0.0, "Ohio State": 30.0}
+    weekly = pd.concat([weekly_through(15, POWER), weekly_through(16, entering)])
+    page = slate.build(2026, slate_payload(), {}, None, weekly)
+    assert page["label"] == BOWLS and page["results"] == []
+    assert [g["id"] for day in page["days"] for g in day["games"]] == [9001, 9002]
 
 
 def test_the_bowl_slate_is_available_before_army_navy_is_played(feed) -> None:

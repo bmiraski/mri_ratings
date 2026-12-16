@@ -11,6 +11,74 @@
   ],
   "days": [
     {
+      "date": "2026-12-15",
+      "label": "Tue, Dec 15",
+      "games": [
+        {
+          "id": 401874403,
+          "week": 16,
+          "date": "2026-12-15",
+          "dateLabel": "Tue, Dec 15",
+          "time": "5:30\u202fPM ET",
+          "sort": "1730",
+          "home": "Tulsa",
+          "away": "Kennesaw State",
+          "neutral": true,
+          "predicted": 10.6,
+          "homeWinProbability": 0.739,
+          "played": true,
+          "event": {
+            "kind": "bowl",
+            "name": "IS4S Salute to Veterans Bowl",
+            "round": null,
+            "label": "IS4S Salute to Veterans Bowl",
+            "detail": "IS4S Salute to Veterans Bowl"
+          },
+          "market": 3.5,
+          "open": 6.5,
+          "total": 56.5,
+          "result": {
+            "homeScore": 29,
+            "awayScore": 23,
+            "modelCorrect": true,
+            "modelError": 4.6,
+            "marketError": 2.5
+          }
+        },
+        {
+          "id": 401874404,
+          "week": 16,
+          "date": "2026-12-15",
+          "dateLabel": "Tue, Dec 15",
+          "time": "9:00\u202fPM ET",
+          "sort": "2100",
+          "home": "North Texas",
+          "away": "Buffalo",
+          "neutral": true,
+          "predicted": 13.9,
+          "homeWinProbability": 0.8,
+          "played": true,
+          "event": {
+            "kind": "bowl",
+            "name": "Frisco Football Classic",
+            "round": null,
+            "label": "Frisco Football Classic",
+            "detail": "Frisco Football Classic"
+          },
+          "market": 13.5,
+          "open": 11.5,
+          "total": 56.5,
+          "result": {
+            "homeScore": 44,
+            "awayScore": 35,
+            "modelCorrect": true,
+            "modelError": 4.9,
+            "marketError": 4.5
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "label": "Wed, Dec 16",
       "games": [
@@ -1125,70 +1193,7 @@
       ]
     }
   ],
-  "results": [
-    {
-      "id": 401874403,
-      "week": 16,
-      "date": "2026-12-15",
-      "dateLabel": "Tue, Dec 15",
-      "time": "5:30\u202fPM ET",
-      "sort": "1730",
-      "home": "Tulsa",
-      "away": "Kennesaw State",
-      "neutral": true,
-      "predicted": 10.6,
-      "homeWinProbability": 0.739,
-      "played": true,
-      "event": {
-        "kind": "bowl",
-        "name": "IS4S Salute to Veterans Bowl",
-        "round": null,
-        "label": "IS4S Salute to Veterans Bowl",
-        "detail": "IS4S Salute to Veterans Bowl"
-      },
-      "market": 3.5,
-      "open": 6.5,
-      "total": 56.5,
-      "result": {
-        "homeScore": 29,
-        "awayScore": 23,
-        "modelCorrect": true,
-        "modelError": 4.6,
-        "marketError": 2.5
-      }
-    },
-    {
-      "id": 401874404,
-      "week": 16,
-      "date": "2026-12-15",
-      "dateLabel": "Tue, Dec 15",
-      "time": "9:00\u202fPM ET",
-      "sort": "2100",
-      "home": "North Texas",
-      "away": "Buffalo",
-      "neutral": true,
-      "predicted": 13.9,
-      "homeWinProbability": 0.8,
-      "played": true,
-      "event": {
-        "kind": "bowl",
-        "name": "Frisco Football Classic",
-        "round": null,
-        "label": "Frisco Football Classic",
-        "detail": "Frisco Football Classic"
-      },
-      "market": 13.5,
-      "open": 11.5,
-      "total": 56.5,
-      "result": {
-        "homeScore": 44,
-        "awayScore": 35,
-        "modelCorrect": true,
-        "modelError": 4.9,
-        "marketError": 4.5
-      }
-    }
-  ],
+  "results": [],
   "fcs": [],
   "watch": [
     401874297,

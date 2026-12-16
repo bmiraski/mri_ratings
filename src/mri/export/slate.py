@@ -306,7 +306,8 @@ def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.Da
 
     # The postseason slate keeps every game in its day, played or not, so the bowls stay in the standard
     # layout all season; the weekly slate moves finished games to the condensed results table.
-    listed = sorted(upcoming + done, key=order) if postseason else upcoming
+    # The weekly slate does the same once it has reached the bowls: it is the same block.
+    listed = sorted(upcoming + done, key=order) if is_post else upcoming
     days: list[dict] = []
     for g in listed:
         if not days or days[-1]["date"] != g["date"]:
@@ -321,7 +322,7 @@ def build(year: int, payload: dict, board: dict, sim: dict | None, weekly: pd.Da
         **({"stakeKind": "title"} if is_post else {}),
         **({"byesProjected": byes_projected} if byes_projected else {}),
         "days": days,
-        "results": [] if postseason else done,
+        "results": [] if is_post else done,
         "fcs": fcs_rows,
         "watch": [g["id"] for g in watch],
         "flagged": sum(bool(g.get("flagged")) for g in upcoming),
