@@ -3332,7 +3332,12 @@
    "loggedAt": "2026-12-16T14:12:28Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Charleston Southern"
+   "team": "Charleston Southern",
+   "actual": 5.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 2.5,
+   "clv": 1.0
   },
   {
    "game_id": 373168,
@@ -3346,7 +3351,12 @@
    "side": "home",
    "team": "St. Bonaventure",
    "faded": "UAlbany",
-   "fadedRecord": "3-9"
+   "fadedRecord": "3-9",
+   "actual": 17.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 17.5,
+   "clv": -3.0
   },
   {
    "game_id": 375944,
@@ -3360,7 +3370,12 @@
    "side": "home",
    "team": "Louisville",
    "faded": "Long Island University",
-   "fadedRecord": "3-9"
+   "fadedRecord": "3-9",
+   "actual": 16.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 34.5,
+   "clv": 1.0
   },
   {
    "game_id": 375945,
@@ -3374,7 +3389,12 @@
    "side": "away",
    "team": "Portland",
    "faded": "Utah",
-   "fadedRecord": "3-7"
+   "fadedRecord": "3-7",
+   "actual": 7.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 11.5,
+   "clv": 0.0
   },
   {
    "game_id": 378250,
@@ -3388,7 +3408,12 @@
    "side": "home",
    "team": "Toledo",
    "faded": "Oakland",
-   "fadedRecord": "4-8"
+   "fadedRecord": "4-8",
+   "actual": 1.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 5.5,
+   "clv": 0.0
   },
   {
    "game_id": 375935,
@@ -3402,7 +3427,12 @@
    "side": "home",
    "team": "Miami",
    "faded": "Alcorn State",
-   "fadedRecord": "3-8"
+   "fadedRecord": "3-8",
+   "actual": 63.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 47.5,
+   "clv": 1.0
   },
   {
    "game_id": 373178,
@@ -3416,7 +3446,12 @@
    "side": "home",
    "team": "South Florida",
    "faded": "Alabama",
-   "fadedRecord": "3-8"
+   "fadedRecord": "3-8",
+   "actual": -11.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -7.5,
+   "clv": 1.0
   },
   {
    "game_id": 373166,
@@ -3430,6 +3465,51 @@
    "side": "home",
    "team": "Georgia Southern",
    "faded": "Coastal Carolina",
+   "fadedRecord": "3-7",
+   "actual": -13.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 2.5,
+   "clv": 0.0
+  },
+  {
+   "game_id": 373182,
+   "day": "2026-12-17",
+   "home": "Oklahoma",
+   "away": "Jackson State",
+   "predicted": 26.0,
+   "taken": 26.5,
+   "loggedAt": "2026-12-17T14:59:42Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Jackson State",
+   "faded": "Oklahoma",
+   "fadedRecord": "3-8"
+  },
+  {
+   "game_id": 378255,
+   "day": "2026-12-17",
+   "home": "North Dakota",
+   "away": "Green Bay",
+   "predicted": -0.7,
+   "taken": 1.5,
+   "loggedAt": "2026-12-17T14:59:42Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Green Bay"
+  },
+  {
+   "game_id": 375966,
+   "day": "2026-12-17",
+   "home": "Houston Christian",
+   "away": "Nicholls",
+   "predicted": 8.6,
+   "taken": 9.5,
+   "loggedAt": "2026-12-17T14:59:42Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Houston Christian",
+   "faded": "Nicholls",
    "fadedRecord": "3-7"
   }
  ]
