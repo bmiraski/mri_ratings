@@ -3484,7 +3484,12 @@
    "side": "away",
    "team": "Jackson State",
    "faded": "Oklahoma",
-   "fadedRecord": "3-8"
+   "fadedRecord": "3-8",
+   "actual": 42.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 24.5,
+   "clv": 2.0
   },
   {
    "game_id": 378255,
@@ -3496,7 +3501,12 @@
    "loggedAt": "2026-12-17T14:59:42Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Green Bay"
+   "team": "Green Bay",
+   "actual": 7.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 3.0
   },
   {
    "game_id": 375966,
@@ -3510,6 +3520,115 @@
    "side": "home",
    "team": "Houston Christian",
    "faded": "Nicholls",
+   "fadedRecord": "3-7",
+   "actual": 24.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 9.5,
+   "clv": 0.0
+  },
+  {
+   "game_id": 375988,
+   "day": "2026-12-18",
+   "home": "Montana",
+   "away": "Pepperdine",
+   "predicted": 2.1,
+   "taken": -3.5,
+   "loggedAt": "2026-12-18T14:50:44Z",
+   "strategy": "dog",
+   "side": "home",
+   "team": "Montana"
+  },
+  {
+   "game_id": 375988,
+   "day": "2026-12-18",
+   "home": "Montana",
+   "away": "Pepperdine",
+   "predicted": 2.1,
+   "taken": -3.5,
+   "loggedAt": "2026-12-18T14:50:44Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Montana",
+   "faded": "Pepperdine",
+   "fadedRecord": "2-8"
+  },
+  {
+   "game_id": 375968,
+   "day": "2026-12-18",
+   "home": "UC Riverside",
+   "away": "Utah Tech",
+   "predicted": -0.2,
+   "taken": 4.5,
+   "loggedAt": "2026-12-18T14:50:44Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Utah Tech"
+  },
+  {
+   "game_id": 373194,
+   "day": "2026-12-18",
+   "home": "Loyola Chicago",
+   "away": "Florida Atlantic",
+   "predicted": -1.2,
+   "taken": 2.5,
+   "loggedAt": "2026-12-18T14:50:44Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Florida Atlantic"
+  },
+  {
+   "game_id": 373189,
+   "day": "2026-12-18",
+   "home": "Niagara",
+   "away": "Binghamton",
+   "predicted": -0.8,
+   "taken": 2.5,
+   "loggedAt": "2026-12-18T14:50:44Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Binghamton"
+  },
+  {
+   "game_id": 375989,
+   "day": "2026-12-18",
+   "home": "East Carolina",
+   "away": "Campbell",
+   "predicted": -3.8,
+   "taken": -1.5,
+   "loggedAt": "2026-12-18T14:50:44Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Campbell",
+   "faded": "East Carolina",
+   "fadedRecord": "3-7"
+  },
+  {
+   "game_id": 373191,
+   "day": "2026-12-18",
+   "home": "Kansas State",
+   "away": "Little Rock",
+   "predicted": 15.1,
+   "taken": 13.5,
+   "loggedAt": "2026-12-18T14:50:44Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Kansas State",
+   "faded": "Little Rock",
+   "fadedRecord": "3-7"
+  },
+  {
+   "game_id": 375981,
+   "day": "2026-12-18",
+   "home": "Saint Peter's",
+   "away": "Le Moyne",
+   "predicted": 3.7,
+   "taken": 5.5,
+   "loggedAt": "2026-12-18T14:50:44Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Le Moyne",
+   "faded": "Saint Peter's",
    "fadedRecord": "3-7"
   }
  ]
