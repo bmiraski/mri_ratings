@@ -235,6 +235,32 @@ def test_playoff_games_carry_a_bowl_name_seeds_and_title_stakes(feed) -> None:
     assert stake["ifLose"] == 0.0 and stake["ifWin"] > stake["now"] > 0       # a first-round loss ends the title chase
 
 
+def test_a_quarterfinal_without_playoff_metadata_still_has_title_stakes(feed) -> None:
+    """The feed lists a quarterfinal by its notes alone: no round, no seeds. Its bye team is read off the bracket."""
+    from mri.ingest import cfbd
+
+    notes = "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl"
+    assert cfbd._round_from_notes(notes) == "quarterfinal"
+    assert cfbd._round_from_notes("College Football Playoff First Round Game") == "first_round"
+    assert cfbd._round_from_notes("Duke's Mayo Bowl") is None
+
+    schedule = playoff_schedule(first_round_played=True)
+    quarter = {**schedule[schedule["game_id"] == 404].iloc[0].to_dict(), "game_id": 501, "team2": "Georgia",
+               "team1": "BYU", "played": False, "pts1": None, "pts2": None, "win2": 0.0, "neutral": True,
+               "notes": notes, "cfp_round": "quarterfinal", "cfp_slot": None, "home_seed": None, "away_seed": None,
+               "start_date": "2027-01-01T21:00:00.000Z"}
+    feed["schedule"] = pd.concat([schedule, pd.DataFrame([quarter])], ignore_index=True)
+    payload, sim, power = twelve_teams()
+    sim["teams"]["Wake Forest"]["bye"] = 2.0          # the projection would put another team in Georgia's seat
+    weekly = pd.DataFrame({"team": list(power), "power": list(power.values()), "week": 16, "home_field": 2.0})
+    page = slate.build_bowls(2026, payload, {}, sim, weekly)
+    game = {g["id"]: g for d in page["days"] for g in d["games"]}[501]
+    assert game["event"]["kind"] == "cfp" and game["event"]["label"].endswith("Chick-fil-A Peach Bowl")
+    assert "Georgia" not in page["byesProjected"]
+    stake = game["stake"]
+    assert stake["ifLose"] == 0.0 and stake["ifWin"] > stake["now"] > 0
+
+
 def test_bowl_games_show_an_edge_against_the_opening_line(feed, monkeypatch) -> None:
     feed["schedule"] = december(army_navy_played=True)
     lines = pd.DataFrame([

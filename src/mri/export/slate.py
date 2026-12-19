@@ -15,6 +15,7 @@ week*, not the current rating, which has already learned from the result.
 from __future__ import annotations
 
 import datetime as dt
+import re
 
 import numpy as np
 import pandas as pd
@@ -99,7 +100,8 @@ def _event(game) -> dict | None:
         rounds = {"first_round": "First Round", "quarterfinal": "Quarterfinal", "semifinal": "Semifinal",
                   "championship": "National Championship"}
         round_name = rounds.get(game.cfp_round, str(game.cfp_round).replace("_", " ").title())
-        bowl = notes if notes and "Playoff" not in notes else None
+        named = re.search(r"\bat the (.+)$", notes or "")           # "... Quarterfinal at the Peach Bowl"
+        bowl = named.group(1) if named else (notes if notes and "Playoff" not in notes else None)
         label = " \u00b7 ".join(x for x in ("College Football Playoff", round_name, bowl) if x)
         return {"kind": "cfp", "name": notes or "College Football Playoff", "round": round_name, "label": label,
                 "detail": " \u00b7 ".join(x for x in (round_name, bowl) if x)}
@@ -120,6 +122,18 @@ def _playoff_field(games: pd.DataFrame, sim: dict | None) -> tuple[dict[int, str
         for seed, team in ((getattr(g, "home_seed", None), g.team2), (getattr(g, "away_seed", None), g.team1)):
             if pd.notna(seed) and seed:
                 seeds[int(seed)] = team
+    # A quarterfinal carries no seeds, but its bracket slot gives away the bye team: 1 meets the 8/9 winner,
+    # 4 the 5/12, 3 the 6/11, 2 the 7/10. The first-round winner is already seeded, so the other side is the bye.
+    slots = {pair: bye for bye, pair in cfp.QUARTERS}
+    for g in games.itertuples():
+        if getattr(g, "cfp_round", None) != "quarterfinal":
+            continue
+        for winner, bye_team in ((g.team2, g.team1), (g.team1, g.team2)):
+            number = next((n for n, t in seeds.items() if t == winner), None)
+            bye = next((b for pair, b in slots.items() if number in pair), None)
+            if bye and bye not in seeds and bye_team not in seeds.values():
+                seeds[bye] = bye_team
+                break
     missing = [n for n in range(1, 13) if n not in seeds]
     if not missing:
         return seeds, []

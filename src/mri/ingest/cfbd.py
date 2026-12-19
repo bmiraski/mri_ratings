@@ -263,7 +263,7 @@ def games(
                 # The bowl's name ("Valero Alamo Bowl"), and for a College Football Playoff game its round and
                 # the two teams' seeds. Home and away seeds follow the feed's own home and away, as team2/team1 do.
                 "notes": (game.get("notes") or None),
-                "cfp_round": (game.get("playoff") or {}).get("round"),
+                "cfp_round": (game.get("playoff") or {}).get("round") or _round_from_notes(game.get("notes")),
                 "cfp_slot": (game.get("playoff") or {}).get("bracketSlot"),
                 "home_seed": (game.get("playoff") or {}).get("homeSeed"),
                 "away_seed": (game.get("playoff") or {}).get("awaySeed"),
@@ -276,6 +276,22 @@ def games(
     # A game between two teams neither of which is FBS is not our business.
     keep = (frame["class1"] == FBS) | (frame["class2"] == FBS)
     return frame[keep].sort_values(["week", "game_id"]).reset_index(drop=True)
+
+
+def _round_from_notes(notes: str | None) -> str | None:
+    """A playoff round named only in a game's notes, for the later rounds the feed lists without playoff metadata.
+
+    The quarterfinals arrive as "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl" with no
+    ``playoff`` block, so no round and no seeds. None for a game that is not a playoff game.
+    """
+    text = (notes or "").lower()
+    if "college football playoff" not in text:
+        return None
+    for key, name in (("first round", "first_round"), ("quarterfinal", "quarterfinal"),
+                      ("semifinal", "semifinal"), ("national championship", "championship")):
+        if key in text:
+            return name
+    return None
 
 
 # What the site calls the snapshot after the postseason block. Its number is the
