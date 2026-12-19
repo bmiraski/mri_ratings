@@ -6,25 +6,25 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 778,
-      "accuracy": 0.7237,
-      "mae": 12.57,
-      "priced": 778,
-      "modelMaePriced": 12.57,
+      "games": 781,
+      "accuracy": 0.7222,
+      "mae": 12.6,
+      "priced": 781,
+      "modelMaePriced": 12.6,
       "marketMae": 11.61,
-      "marketAccuracy": 0.7481,
-      "modelAccuracyPriced": 0.7237,
-      "maeGap": 0.96,
+      "marketAccuracy": 0.749,
+      "modelAccuracyPriced": 0.7222,
+      "maeGap": 0.98,
       "maeGapError": 0.31,
       "slope": 0.86,
       "marketSlope": 1.01,
       "bets": {
-        "count": 381,
+        "count": 383,
         "wins": 189,
-        "losses": 185,
+        "losses": 187,
         "pushes": 7,
-        "ats": 0.5053,
-        "units": -13.2,
+        "ats": 0.5027,
+        "units": -15.2,
         "clv": 1.08
       }
     },
@@ -181,14 +181,14 @@
       },
       {
         "week": 16,
-        "games": 3,
+        "games": 6,
         "label": "Bowls",
-        "accuracy": 1.0,
-        "mae": 11.25,
-        "marketMae": 11.83,
-        "bets": 1,
-        "record": "0-1",
-        "units": -1.0
+        "accuracy": 0.6667,
+        "mae": 15.17,
+        "marketMae": 11.92,
+        "bets": 3,
+        "record": "0-3",
+        "units": -3.0
       }
     ],
     "bets": [
@@ -5891,6 +5891,36 @@
         "result": "win",
         "units": 0.909,
         "clv": -0.5
+      },
+      {
+        "week": 16,
+        "home": "Alabama",
+        "away": "Cincinnati",
+        "side": "home",
+        "team": "Alabama",
+        "predicted": 27.4,
+        "open": 11.5,
+        "close": 14.0,
+        "edge": 15.9,
+        "actual": 10,
+        "result": "loss",
+        "units": -1.0,
+        "clv": 2.5
+      },
+      {
+        "week": 16,
+        "home": "Florida Atlantic",
+        "away": "UConn",
+        "side": "home",
+        "team": "Florida Atlantic",
+        "predicted": 3.5,
+        "open": -3.0,
+        "close": -1.5,
+        "edge": 6.5,
+        "actual": -25,
+        "result": "loss",
+        "units": -1.0,
+        "clv": 1.5
       },
       {
         "week": 16,
@@ -12885,7 +12915,10 @@
         "week": 15
       },
       {
+        "actual": 10,
         "away": "Cincinnati",
+        "close": 14.0,
+        "clv": 0.5,
         "edge": 15.9,
         "game_id": 401874406,
         "home": "Alabama",
@@ -12896,8 +12929,10 @@
         "neutral": true,
         "open": 11.5,
         "predicted": 27.4,
+        "result": "loss",
         "side": "home",
         "taken": 13.5,
+        "units": -1.0,
         "week": 16
       },
       {
@@ -12997,7 +13032,10 @@
         "week": 16
       },
       {
+        "actual": -25,
         "away": "UConn",
+        "close": -1.5,
+        "clv": 1.5,
         "edge": 6.5,
         "game_id": 401874405,
         "home": "Florida Atlantic",
@@ -13008,8 +13046,10 @@
         "neutral": false,
         "open": -3.0,
         "predicted": 3.5,
+        "result": "loss",
         "side": "home",
         "taken": -3.0,
+        "units": -1.0,
         "week": 16
       },
       {
@@ -13244,12 +13284,12 @@
     ],
     "logged": 373,
     "earlier": 48,
-    "graded": 352,
+    "graded": 354,
     "wins": 171,
-    "losses": 173,
+    "losses": 175,
     "pushes": 8,
-    "ats": 0.4971,
-    "units": -17.56,
+    "ats": 0.4942,
+    "units": -19.56,
     "clv": 0.39
   }
 }
