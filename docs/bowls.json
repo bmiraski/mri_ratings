@@ -4,12 +4,6 @@
   "label": "Bowls",
   "postseason": true,
   "stakeKind": "title",
-  "byesProjected": [
-    "Georgia",
-    "Utah",
-    "Notre Dame",
-    "Wake Forest"
-  ],
   "days": [
     {
       "date": "2026-12-15",
@@ -233,9 +227,9 @@
           "home": "Tennessee",
           "away": "Iowa",
           "neutral": false,
-          "predicted": 7.8,
-          "homeWinProbability": 0.681,
-          "played": false,
+          "predicted": 7.9,
+          "homeWinProbability": 0.684,
+          "played": true,
           "event": {
             "kind": "cfp",
             "name": "College Football Playoff First Round Game",
@@ -249,16 +243,13 @@
           },
           "market": 3.5,
           "open": 6.0,
-          "total": 36.5,
-          "edge": 1.8,
-          "flagged": false,
-          "stake": {
-            "side": "home",
-            "ifWin": 0.0508,
-            "ifLose": 0.0,
-            "swing": 0.0508,
-            "team": "Tennessee",
-            "now": 0.0345
+          "total": 37.5,
+          "result": {
+            "homeScore": 24,
+            "awayScore": 25,
+            "modelCorrect": false,
+            "modelError": 8.9,
+            "marketError": 4.5
           }
         },
         {
@@ -271,9 +262,9 @@
           "home": "Texas",
           "away": "Boise State",
           "neutral": false,
-          "predicted": 21.1,
-          "homeWinProbability": 0.9,
-          "played": false,
+          "predicted": 21.4,
+          "homeWinProbability": 0.903,
+          "played": true,
           "event": {
             "kind": "cfp",
             "name": "College Football Playoff First Round Game",
@@ -285,18 +276,15 @@
             "home": 5,
             "away": 12
           },
-          "market": 18.5,
+          "market": 19.5,
           "open": 20.5,
           "total": 51.5,
-          "edge": 0.6,
-          "flagged": false,
-          "stake": {
-            "side": "home",
-            "ifWin": 0.139,
-            "ifLose": 0.0,
-            "swing": 0.139,
-            "team": "Texas",
-            "now": 0.1253
+          "result": {
+            "homeScore": 44,
+            "awayScore": 18,
+            "modelCorrect": true,
+            "modelError": 4.6,
+            "marketError": 6.5
           }
         },
         {
@@ -309,9 +297,9 @@
           "home": "Miami (FL)",
           "away": "Texas Tech",
           "neutral": false,
-          "predicted": 9.5,
-          "homeWinProbability": 0.717,
-          "played": false,
+          "predicted": 9.6,
+          "homeWinProbability": 0.72,
+          "played": true,
           "event": {
             "kind": "cfp",
             "name": "College Football Playoff First Round Game",
@@ -323,18 +311,15 @@
             "home": 7,
             "away": 10
           },
-          "market": 7.5,
+          "market": 8.5,
           "open": 6.5,
-          "total": 62.5,
-          "edge": 3.0,
-          "flagged": true,
-          "stake": {
-            "side": "home",
-            "ifWin": 0.0771,
-            "ifLose": 0.0,
-            "swing": 0.0771,
-            "team": "Miami (FL)",
-            "now": 0.0553
+          "total": 61.5,
+          "result": {
+            "homeScore": 35,
+            "awayScore": 33,
+            "modelCorrect": true,
+            "modelError": 7.6,
+            "marketError": 6.5
           }
         }
       ]
@@ -473,7 +458,7 @@
             "label": "Radiance Technologies Independence Bowl",
             "detail": "Radiance Technologies Independence Bowl"
           },
-          "market": 9.5,
+          "market": 8.5,
           "open": 4.5,
           "total": 49.5,
           "edge": 5.4,
@@ -522,7 +507,7 @@
           "away": "UTSA",
           "neutral": true,
           "predicted": -4.7,
-          "homeWinProbability": 0.389,
+          "homeWinProbability": 0.388,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -615,7 +600,7 @@
             "label": "Isleta New Mexico Bowl",
             "detail": "Isleta New Mexico Bowl"
           },
-          "market": -2.5,
+          "market": -1.5,
           "open": -2.5,
           "total": 45.5,
           "edge": 7.3,
@@ -631,8 +616,8 @@
           "home": "UNLV",
           "away": "San Diego State",
           "neutral": true,
-          "predicted": 0.4,
-          "homeWinProbability": 0.509,
+          "predicted": 0.5,
+          "homeWinProbability": 0.511,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -644,7 +629,7 @@
           "market": 2.5,
           "open": 1.5,
           "total": 51.5,
-          "edge": -1.1,
+          "edge": -1.0,
           "flagged": false
         }
       ]
@@ -663,8 +648,8 @@
           "home": "Northwestern",
           "away": "Virginia",
           "neutral": true,
-          "predicted": 7.6,
-          "homeWinProbability": 0.678,
+          "predicted": 7.7,
+          "homeWinProbability": 0.68,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -676,7 +661,7 @@
           "market": 2.5,
           "open": 1.5,
           "total": 43.5,
-          "edge": 6.1,
+          "edge": 6.2,
           "flagged": true
         },
         {
@@ -690,7 +675,7 @@
           "away": "James Madison",
           "neutral": true,
           "predicted": -3.5,
-          "homeWinProbability": 0.416,
+          "homeWinProbability": 0.415,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -715,8 +700,8 @@
           "home": "North Carolina",
           "away": "Illinois",
           "neutral": true,
-          "predicted": 0.1,
-          "homeWinProbability": 0.503,
+          "predicted": 0.0,
+          "homeWinProbability": 0.5,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -728,7 +713,7 @@
           "market": 6.5,
           "open": 4.0,
           "total": 47.5,
-          "edge": -3.9,
+          "edge": -4.0,
           "flagged": true
         },
         {
@@ -768,7 +753,7 @@
           "away": "Minnesota",
           "neutral": true,
           "predicted": -1.2,
-          "homeWinProbability": 0.472,
+          "homeWinProbability": 0.471,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -800,7 +785,7 @@
           "away": "Army",
           "neutral": true,
           "predicted": -0.5,
-          "homeWinProbability": 0.488,
+          "homeWinProbability": 0.487,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -826,7 +811,7 @@
           "away": "Duke",
           "neutral": true,
           "predicted": 5.3,
-          "homeWinProbability": 0.625,
+          "homeWinProbability": 0.627,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -883,8 +868,8 @@
           "home": "Clemson",
           "away": "Oklahoma State",
           "neutral": true,
-          "predicted": 1.6,
-          "homeWinProbability": 0.537,
+          "predicted": 1.5,
+          "homeWinProbability": 0.535,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -896,7 +881,7 @@
           "market": 2.5,
           "open": -2.5,
           "total": 51.5,
-          "edge": 4.1,
+          "edge": 4.0,
           "flagged": true
         },
         {
@@ -909,8 +894,8 @@
           "home": "Oregon",
           "away": "Houston",
           "neutral": true,
-          "predicted": 11.5,
-          "homeWinProbability": 0.757,
+          "predicted": 11.4,
+          "homeWinProbability": 0.756,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -922,7 +907,7 @@
           "market": 3.5,
           "open": 4.0,
           "total": 56.5,
-          "edge": 7.5,
+          "edge": 7.4,
           "flagged": true
         }
       ]
@@ -968,7 +953,7 @@
           "away": "Penn State",
           "neutral": true,
           "predicted": -1.8,
-          "homeWinProbability": 0.458,
+          "homeWinProbability": 0.457,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -982,6 +967,35 @@
           "total": 45.5,
           "edge": -4.8,
           "flagged": true
+        },
+        {
+          "id": 401874299,
+          "week": 16,
+          "date": "2026-12-30",
+          "dateLabel": "Wed, Dec 30",
+          "time": "7:30\u202fPM ET",
+          "sort": "1930",
+          "home": "Utah",
+          "away": "Miami (FL)",
+          "neutral": true,
+          "predicted": -1.8,
+          "homeWinProbability": 0.458,
+          "played": false,
+          "event": {
+            "kind": "cfp",
+            "name": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+            "round": "Quarterfinal",
+            "label": "College Football Playoff \u00b7 Quarterfinal \u00b7 Vrbo Fiesta Bowl",
+            "detail": "Quarterfinal \u00b7 Vrbo Fiesta Bowl"
+          },
+          "stake": {
+            "side": "away",
+            "ifWin": 0.1334,
+            "ifLose": 0.0,
+            "swing": 0.1334,
+            "team": "Miami (FL)",
+            "now": 0.0727
+          }
         }
       ]
     },
@@ -999,7 +1013,7 @@
           "home": "Nebraska",
           "away": "Florida",
           "neutral": true,
-          "predicted": -1.8,
+          "predicted": -1.7,
           "homeWinProbability": 0.458,
           "played": false,
           "event": {
@@ -1026,7 +1040,7 @@
           "away": "SMU",
           "neutral": true,
           "predicted": 6.1,
-          "homeWinProbability": 0.644,
+          "homeWinProbability": 0.645,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1052,7 +1066,7 @@
           "away": "USC",
           "neutral": true,
           "predicted": 1.3,
-          "homeWinProbability": 0.531,
+          "homeWinProbability": 0.532,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1100,6 +1114,40 @@
       "label": "Fri, Jan 1",
       "games": [
         {
+          "id": 401874320,
+          "week": 16,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "12:00\u202fPM ET",
+          "sort": "1200",
+          "home": "Notre Dame",
+          "away": "Iowa",
+          "neutral": true,
+          "predicted": 11.2,
+          "homeWinProbability": 0.752,
+          "played": false,
+          "event": {
+            "kind": "cfp",
+            "name": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+            "round": "Quarterfinal",
+            "label": "College Football Playoff \u00b7 Quarterfinal \u00b7 Goodyear Cotton Bowl Classic",
+            "detail": "Quarterfinal \u00b7 Goodyear Cotton Bowl Classic"
+          },
+          "market": 10.0,
+          "open": 10.0,
+          "total": 43.5,
+          "edge": 1.2,
+          "flagged": false,
+          "stake": {
+            "side": "home",
+            "ifWin": 0.3022,
+            "ifLose": 0.0,
+            "swing": 0.3022,
+            "team": "Notre Dame",
+            "now": 0.2282
+          }
+        },
+        {
           "id": 401874342,
           "week": 16,
           "date": "2027-01-01",
@@ -1109,21 +1157,58 @@
           "home": "Georgia",
           "away": "BYU",
           "neutral": true,
-          "predicted": 18.0,
+          "predicted": 18.1,
           "homeWinProbability": 0.863,
           "played": false,
           "event": {
-            "kind": "bowl",
+            "kind": "cfp",
             "name": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
-            "round": null,
-            "label": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
-            "detail": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl"
+            "round": "Quarterfinal",
+            "label": "College Football Playoff \u00b7 Quarterfinal \u00b7 Chick-fil-A Peach Bowl",
+            "detail": "Quarterfinal \u00b7 Chick-fil-A Peach Bowl"
           },
           "market": 17.5,
           "open": 17.5,
           "total": 49.5,
           "edge": 0.5,
-          "flagged": false
+          "flagged": false,
+          "stake": {
+            "side": "home",
+            "ifWin": 0.5162,
+            "ifLose": 0.0,
+            "swing": 0.5162,
+            "team": "Georgia",
+            "now": 0.4456
+          }
+        },
+        {
+          "id": 401874321,
+          "week": 16,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "8:00\u202fPM ET",
+          "sort": "2000",
+          "home": "Wake Forest",
+          "away": "Texas",
+          "neutral": true,
+          "predicted": -8.9,
+          "homeWinProbability": 0.295,
+          "played": false,
+          "event": {
+            "kind": "cfp",
+            "name": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+            "round": "Quarterfinal",
+            "label": "College Football Playoff \u00b7 Quarterfinal \u00b7 Rose Bowl Presented by Prudential",
+            "detail": "Quarterfinal \u00b7 Rose Bowl Presented by Prudential"
+          },
+          "stake": {
+            "side": "away",
+            "ifWin": 0.2084,
+            "ifLose": 0.0,
+            "swing": 0.2084,
+            "team": "Texas",
+            "now": 0.1462
+          }
         }
       ]
     },
@@ -1142,7 +1227,7 @@
           "away": "Oklahoma",
           "neutral": true,
           "predicted": -5.1,
-          "homeWinProbability": 0.38,
+          "homeWinProbability": 0.379,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1220,7 +1305,7 @@
           "away": "Iowa State",
           "neutral": true,
           "predicted": 18.8,
-          "homeWinProbability": 0.873,
+          "homeWinProbability": 0.872,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1241,10 +1326,11 @@
   "results": [],
   "fcs": [],
   "watch": [
-    401874297,
-    401874298,
-    401874296
+    401874342,
+    401874320,
+    401874321,
+    401874299
   ],
-  "flagged": 19,
-  "games": 41
+  "flagged": 18,
+  "games": 44
 }

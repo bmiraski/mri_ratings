@@ -6,25 +6,25 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 781,
-      "accuracy": 0.7222,
-      "mae": 12.6,
-      "priced": 781,
-      "modelMaePriced": 12.6,
-      "marketMae": 11.61,
-      "marketAccuracy": 0.749,
-      "modelAccuracyPriced": 0.7222,
-      "maeGap": 0.98,
+      "games": 784,
+      "accuracy": 0.7219,
+      "mae": 12.58,
+      "priced": 784,
+      "modelMaePriced": 12.58,
+      "marketMae": 11.59,
+      "marketAccuracy": 0.7487,
+      "modelAccuracyPriced": 0.7219,
+      "maeGap": 0.99,
       "maeGapError": 0.31,
       "slope": 0.86,
       "marketSlope": 1.01,
       "bets": {
-        "count": 383,
+        "count": 384,
         "wins": 189,
-        "losses": 187,
+        "losses": 188,
         "pushes": 7,
-        "ats": 0.5027,
-        "units": -15.2,
+        "ats": 0.5013,
+        "units": -16.2,
         "clv": 1.08
       }
     },
@@ -181,14 +181,14 @@
       },
       {
         "week": 16,
-        "games": 6,
+        "games": 9,
         "label": "Bowls",
         "accuracy": 0.6667,
-        "mae": 15.17,
-        "marketMae": 11.92,
-        "bets": 3,
-        "record": "0-3",
-        "units": -3.0
+        "mae": 12.46,
+        "marketMae": 9.89,
+        "bets": 4,
+        "record": "0-4",
+        "units": -4.0
       }
     ],
     "bets": [
@@ -5936,6 +5936,21 @@
         "result": "loss",
         "units": -1.0,
         "clv": -3.0
+      },
+      {
+        "week": 16,
+        "home": "Miami (FL)",
+        "away": "Texas Tech",
+        "side": "home",
+        "team": "Miami (FL)",
+        "predicted": 9.6,
+        "open": 6.5,
+        "close": 8.5,
+        "edge": 3.1,
+        "actual": 2,
+        "result": "loss",
+        "units": -1.0,
+        "clv": 2.0
       }
     ]
   },
@@ -13266,7 +13281,10 @@
         "week": 16
       },
       {
+        "actual": 2,
         "away": "Texas Tech",
+        "close": 8.5,
+        "clv": 1.5,
         "edge": 3.1,
         "game_id": 401874298,
         "home": "Miami (FL)",
@@ -13277,19 +13295,21 @@
         "neutral": false,
         "open": 6.5,
         "predicted": 9.6,
+        "result": "loss",
         "side": "home",
         "taken": 7.0,
+        "units": -1.0,
         "week": 16
       }
     ],
     "logged": 373,
     "earlier": 48,
-    "graded": 354,
+    "graded": 355,
     "wins": 171,
-    "losses": 175,
+    "losses": 176,
     "pushes": 8,
-    "ats": 0.4942,
-    "units": -19.56,
-    "clv": 0.39
+    "ats": 0.4928,
+    "units": -20.56,
+    "clv": 0.4
   }
 }
