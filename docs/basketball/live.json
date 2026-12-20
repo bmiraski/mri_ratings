@@ -3,8 +3,8 @@
  "season": 2027,
  "week": null,
  "date": "2026-12-20",
- "updated": "2026-12-20T21:02:56Z",
- "updatedLabel": "4:02 PM ET",
+ "updated": "2026-12-20T21:07:59Z",
+ "updatedLabel": "4:07 PM ET",
  "games": {
   "373225": {
    "status": "completed",
@@ -129,13 +129,13 @@
   },
   "376052": {
    "status": "in_progress",
-   "label": "2nd 0:45",
+   "label": "2nd 0:12",
    "period": 2,
-   "clock": "0:45",
-   "home": 73,
-   "away": 77,
+   "clock": "0:12",
+   "home": 76,
+   "away": 79,
    "possession": null,
-   "homeWinProbability": 0.007,
+   "homeWinProbability": 0.0,
    "upset": "Niagara leads; the model gave them 5% before tip-off"
   },
   "376063": {
@@ -172,10 +172,10 @@
    "upset": null
   },
   "378266": {
-   "status": "in_progress",
-   "label": "2nd 0:00",
-   "period": 2,
-   "clock": "0:00",
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
    "home": 93,
    "away": 71,
    "possession": null,
@@ -213,6 +213,50 @@
    "away": 32,
    "possession": null,
    "homeWinProbability": 0.29,
+   "upset": null
+  },
+  "373231": {
+   "status": "in_progress",
+   "label": "1st 19:08",
+   "period": 1,
+   "clock": "19:08",
+   "home": 2,
+   "away": 3,
+   "possession": null,
+   "homeWinProbability": 0.998,
+   "upset": null
+  },
+  "376067": {
+   "status": "in_progress",
+   "label": "1st 17:42",
+   "period": 1,
+   "clock": "17:42",
+   "home": 9,
+   "away": 4,
+   "possession": null,
+   "homeWinProbability": 0.859,
+   "upset": null
+  },
+  "376051": {
+   "status": "in_progress",
+   "label": "1st 17:58",
+   "period": 1,
+   "clock": "17:58",
+   "home": 5,
+   "away": 7,
+   "possession": null,
+   "homeWinProbability": 0.664,
+   "upset": null
+  },
+  "376055": {
+   "status": "in_progress",
+   "label": "1st 19:27",
+   "period": 1,
+   "clock": "19:27",
+   "home": 3,
+   "away": 1,
+   "possession": null,
+   "homeWinProbability": 1.0,
    "upset": null
   }
  }
