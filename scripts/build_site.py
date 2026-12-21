@@ -178,6 +178,17 @@ def add_football_extras(payload: dict, data_dir: Path) -> dict | None:
     except Exception as exc:  # noqa: BLE001
         print(f"  cfp check skipped: {exc}")
 
+    # The playoff itself: championship odds from the real bracket, re-run as each game is played.
+    try:
+        from mri.export import playoffodds
+        payload["playoff"] = playoffodds.build(SEASON, payload, data_dir / "playoff_history.json", data_dir)
+        if payload["playoff"]:
+            p = payload["playoff"]
+            top = max(p["teams"].items(), key=lambda kv: kv[1]["title"])
+            print(f"  playoff odds: {p['gamesPlayed']} games played, {top[0]} leads at {top[1]['title']:.1%}")
+    except Exception as exc:  # noqa: BLE001
+        print(f"  playoff odds skipped: {exc}")
+
     try:
         payload["slate"] = slate.build(SEASON, payload, payload.get("board") or {}, sim, weekly)
         if payload["slate"]:

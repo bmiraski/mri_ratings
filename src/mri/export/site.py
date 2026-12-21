@@ -2231,6 +2231,79 @@ def _cfp_check_section(check: dict, teams: dict) -> str:
 """
 
 
+def _playoff_section(playoff: dict, teams: dict) -> str:
+    """Championship odds from the real bracket: every seed's chance to reach each round, and the games still ahead."""
+    def link(name):
+        return f'<a href="team/{slug(name)}.html">{esc(name)}</a>' if name in teams else esc(name)
+
+    ordered = sorted(playoff["teams"].items(), key=lambda kv: (-kv[1]["title"], kv[1]["seed"]))
+    rows = []
+    for name, o in ordered:
+        change = o.get("titleChange")
+        chip = ""
+        if change is not None and abs(change) >= 0.0005:
+            chip = f'<span class="{"over" if change > 0 else "under"}">{_pct(change, signed=True)}</span>'
+        elif change is not None:
+            chip = '<span class="muted">0</span>'
+        out = o["state"] == "out"
+        cells = "".join(
+            f'<td class="num">{"&ndash;" if out else _pct(o[k])}</td>' for k in ("semifinal", "final"))
+        rows.append(f"""<tr{' class="muted"' if out else ''}>
+          <td class="rk">{o['seed']}</td>
+          <td class="opp"><span class="nmcell">{link(name)}</span> <span class="muted sub">{esc(o['detail'])}</span></td>
+          {cells}
+          <td class="num prob"><span class="pbar alt" style="width:{min(o['title'] * 2, 1) * 64:.0f}px"></span>{'&ndash;' if out else _pct(o['title'])}</td>
+          <td class="num">{chip}</td>
+        </tr>""")
+
+    ahead = [g for g in playoff["games"] if not g["played"]]
+    done = [g for g in playoff["games"] if g["played"]]
+
+    def matchup(g):
+        site = "neutral site" if g["neutral"] else f"at {esc(g['home'])}"
+        p = g.get("homeWinProbability")
+        odds = (f'<span class="gv">{link(g["home"])} {_pct(p)}</span>' if p is not None else "")
+        return f'<li><span class="gnm">{esc(g["roundName"])}: {link(g["away"])} vs {link(g["home"])}</span> <span class="muted sub">{site}</span> {odds}</li>'
+
+    def result(g):
+        return (f'<li><span class="gnm">{link(g["winner"])} {g["homeScore"] if g["winner"] == g["home"] else g["awayScore"]}'
+                f'&ndash;{g["awayScore"] if g["winner"] == g["home"] else g["homeScore"]} {link(g["loser"])}</span>'
+                f' <span class="muted sub">{esc(g["roundName"])}</span></li>')
+
+    ahead_html = "".join(matchup(g) for g in ahead) or '<li class="empty">No games left.</li>'
+    done_html = "".join(result(g) for g in done) or '<li class="empty">No playoff games played yet.</li>'
+    if playoff["complete"]:
+        champ = next((n for n, o in playoff["teams"].items() if o["state"] == "champion"), None)
+        lead = (f"The playoff is over and <strong>{link(champ)}</strong> won it." if champ
+                else "The playoff is over.")
+    else:
+        leader, lo = ordered[0]
+        lead = (f"The 12-team bracket played out from the committee's real seeds, with every finished game held as it "
+                f"happened. <strong>{link(leader)}</strong> is the favorite at {_pct(lo['title'])}.")
+    return f"""
+  <h2 id="playoff">Championship odds</h2>
+  <p class="lead">{lead} {playoff['gamesPlayed']} of {playoff['gamesPlayed'] + playoff['gamesLeft']} games played so far;
+  re-run after every one. The change column compares with {esc(playoff['comparedTo'])}.</p>
+  <section class="panel">
+    <div class="tablewrap"><table class="simtable">
+      <thead><tr><th class="rk">Seed</th><th>Team</th>
+      <th class="num" title="Chance to win the quarterfinal and reach the semifinals">Semifinal</th>
+      <th class="num" title="Chance to reach the national championship game">Final</th>
+      <th class="num" title="Chance to win the national championship">Title</th>
+      <th class="num" title="Change in title chance since the last comparison point, in points">&Delta;</th></tr></thead>
+      <tbody>{''.join(rows)}</tbody>
+    </table></div>
+  </section>
+  <div class="grid two">
+    <section class="panel"><p class="ptitle">Still to play</p><ul class="list">{ahead_html}</ul></section>
+    <section class="panel"><p class="ptitle">Played</p><ul class="list">{done_html}</ul></section>
+  </div>
+  <p class="muted">{playoff['sims']:,} runs of the bracket from each team's current power rating. Game noise as in the
+  season simulation; first-round games were hosted by the higher seed, everything after is at a neutral site.
+  The season simulation's earlier numbers stay on this page below.</p>
+"""
+
+
 def simulation_page(payload: dict) -> str:
     sim = payload["sim"]
     odds = sim["teams"]
@@ -2320,6 +2393,7 @@ def simulation_page(payload: dict) -> str:
         knowing nothing but the base rate. <a href="method.html#simulation">How it is built and how it did.</a></p>""")
 
     cfp_check = _cfp_check_section(payload["cfpCheck"], teams) if payload.get("cfpCheck") else ""
+    playoff = _playoff_section(payload["playoff"], teams) if payload.get("playoff") else ""
     body = f"""
   <article class="prose wide">
   <h1>Season simulation</h1>
@@ -2331,6 +2405,7 @@ def simulation_page(payload: dict) -> str:
   champions, the best team from the other six conferences, Notre Dame if it is ranked in the top 12,
   and the highest-ranked rest. <strong>Bye</strong> is a top-four seed. <strong>Title</strong> is winning
   the whole thing. Ratings are treated as estimates, not facts, so early in the season the range is wide.</p>
+  {playoff}
   {check}
   {cfp_check}
 
