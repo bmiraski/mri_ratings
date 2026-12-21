@@ -1,751 +1,9 @@
 {
   "bidStakes": true,
   "season": 2027,
-  "date": "2026-12-20",
-  "dateLabel": "Sunday, December 20",
+  "date": "2026-12-21",
+  "dateLabel": "Monday, December 21",
   "days": [
-    {
-      "date": "2026-12-20",
-      "label": "Sun, Dec 20",
-      "games": [
-        {
-          "id": 373225,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "12:00\u202fPM ET",
-          "sort": "1200",
-          "home": "Rutgers",
-          "away": "Army",
-          "neutral": false,
-          "conferences": [
-            "Big Ten",
-            "Patriot"
-          ],
-          "predicted": 25.0,
-          "homeWinProbability": 0.989,
-          "market": 22.5,
-          "open": 25.5,
-          "edge": -0.5,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 373230,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "12:00\u202fPM ET",
-          "sort": "1200",
-          "home": "Boston College",
-          "away": "New Haven",
-          "neutral": false,
-          "conferences": [
-            "ACC",
-            "NEC"
-          ],
-          "predicted": 22.9,
-          "homeWinProbability": 0.981,
-          "market": 24.5,
-          "open": 25.5,
-          "edge": -2.6,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376053,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "12:00\u202fPM ET",
-          "sort": "1200",
-          "home": "Colgate",
-          "away": "Siena",
-          "neutral": false,
-          "conferences": [
-            "Metro",
-            "Patriot"
-          ],
-          "predicted": -0.5,
-          "homeWinProbability": 0.481,
-          "market": -3.5,
-          "open": -4.5,
-          "edge": 4.0,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 373229,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "1:00\u202fPM ET",
-          "sort": "1300",
-          "home": "Florida State",
-          "away": "Houston",
-          "neutral": true,
-          "conferences": [
-            "ACC",
-            "Big 12"
-          ],
-          "predicted": -16.6,
-          "homeWinProbability": 0.065,
-          "market": -12.5,
-          "open": -11.5,
-          "edge": -5.1,
-          "played": false,
-          "tracked": {},
-          "event": {
-            "kind": "event",
-            "name": "Jacksonville Hoops Showdown",
-            "region": null,
-            "round": null,
-            "label": "Jacksonville Hoops Showdown",
-            "detail": null
-          }
-        },
-        {
-          "id": 376056,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "1:00\u202fPM ET",
-          "sort": "1300",
-          "home": "Oklahoma State",
-          "away": "Northwestern",
-          "neutral": true,
-          "conferences": [
-            "Big 12",
-            "Big Ten"
-          ],
-          "predicted": 14.8,
-          "homeWinProbability": 0.911,
-          "market": 15.5,
-          "open": 13.5,
-          "edge": 1.3,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376062,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "1:00\u202fPM ET",
-          "sort": "1300",
-          "home": "Bryant",
-          "away": "Delaware",
-          "neutral": false,
-          "conferences": [
-            "Am. East",
-            "CUSA"
-          ],
-          "predicted": -7.4,
-          "homeWinProbability": 0.251,
-          "market": -2.5,
-          "open": -1.5,
-          "edge": -5.9,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376060,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "1:00\u202fPM ET",
-          "sort": "1300",
-          "home": "UMass Lowell",
-          "away": "Boston University",
-          "neutral": false,
-          "conferences": [
-            "Am. East",
-            "Patriot"
-          ],
-          "predicted": 1.4,
-          "homeWinProbability": 0.55,
-          "market": -1.5,
-          "open": -1.5,
-          "edge": 2.9,
-          "played": false,
-          "tracked": {
-            "dog": "UMass Lowell"
-          }
-        },
-        {
-          "id": 376061,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "1:00\u202fPM ET",
-          "sort": "1300",
-          "home": "New Hampshire",
-          "away": "Manhattan",
-          "neutral": false,
-          "conferences": [
-            "Am. East",
-            "Metro"
-          ],
-          "predicted": 5.5,
-          "homeWinProbability": 0.691,
-          "market": 1.5,
-          "open": 1.5,
-          "edge": 4.0,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 373232,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Georgia",
-          "away": "Gardner-Webb",
-          "neutral": false,
-          "conferences": [
-            "Big South",
-            "SEC"
-          ],
-          "predicted": 35.8,
-          "homeWinProbability": 0.999,
-          "market": 29.5,
-          "open": 31.5,
-          "edge": 4.3,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 373223,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Minnesota",
-          "away": "Alcorn State",
-          "neutral": false,
-          "conferences": [
-            "Big Ten",
-            "SWAC"
-          ],
-          "predicted": 37.3,
-          "homeWinProbability": 1.0,
-          "market": 36.5,
-          "open": 37.5,
-          "edge": -0.2,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Alcorn State"
-            ]
-          }
-        },
-        {
-          "id": 373228,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Fordham",
-          "away": "Central Connecticut",
-          "neutral": false,
-          "conferences": [
-            "A-10",
-            "NEC"
-          ],
-          "predicted": 15.9,
-          "homeWinProbability": 0.926,
-          "market": 17.5,
-          "open": 17.5,
-          "edge": -1.6,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376052,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Duquesne",
-          "away": "Niagara",
-          "neutral": false,
-          "conferences": [
-            "A-10",
-            "Metro"
-          ],
-          "predicted": 17.7,
-          "homeWinProbability": 0.946,
-          "market": 16.5,
-          "open": 17.5,
-          "edge": 0.2,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 378266,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Florida International",
-          "away": "Lehigh",
-          "neutral": false,
-          "conferences": [
-            "CUSA",
-            "Patriot"
-          ],
-          "predicted": 7.0,
-          "homeWinProbability": 0.738,
-          "market": 10.5,
-          "open": 11.5,
-          "edge": -4.5,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376064,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Dartmouth",
-          "away": "Sacred Heart",
-          "neutral": false,
-          "conferences": [
-            "Ivy",
-            "Metro"
-          ],
-          "predicted": 8.4,
-          "homeWinProbability": 0.778,
-          "market": 3.5,
-          "open": 3.5,
-          "edge": 4.9,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376063,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Robert Morris",
-          "away": "Vermont",
-          "neutral": false,
-          "conferences": [
-            "Am. East",
-            "Horizon"
-          ],
-          "predicted": 1.3,
-          "homeWinProbability": 0.546,
-          "market": -1.5,
-          "open": -1.5,
-          "edge": 2.8,
-          "played": false,
-          "tracked": {
-            "dog": "Robert Morris",
-            "fade": [
-              "Vermont"
-            ]
-          }
-        },
-        {
-          "id": 376065,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "North Dakota State",
-          "away": "Idaho State",
-          "neutral": false,
-          "conferences": [
-            "Big Sky",
-            "Summit"
-          ],
-          "predicted": 7.2,
-          "homeWinProbability": 0.742,
-          "market": 7.5,
-          "open": 7.5,
-          "edge": -0.3,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "North Dakota State"
-            ]
-          }
-        },
-        {
-          "id": 376066,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "3:00\u202fPM ET",
-          "sort": "1500",
-          "home": "UConn",
-          "away": "Virginia",
-          "neutral": true,
-          "conferences": [
-            "ACC",
-            "Big East"
-          ],
-          "predicted": 1.4,
-          "homeWinProbability": 0.552,
-          "market": 3.5,
-          "open": 2.5,
-          "edge": -1.1,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Virginia"
-            ]
-          }
-        },
-        {
-          "id": 373226,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "3:00\u202fPM ET",
-          "sort": "1500",
-          "home": "Saint Louis",
-          "away": "Jackson State",
-          "neutral": false,
-          "conferences": [
-            "A-10",
-            "SWAC"
-          ],
-          "predicted": 29.2,
-          "homeWinProbability": 0.996,
-          "market": 31.5,
-          "open": 30.5,
-          "edge": -1.3,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376057,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "3:00\u202fPM ET",
-          "sort": "1500",
-          "home": "California",
-          "away": "Southern",
-          "neutral": false,
-          "conferences": [
-            "ACC",
-            "SWAC"
-          ],
-          "predicted": 20.4,
-          "homeWinProbability": 0.968,
-          "market": 23.5,
-          "open": 24.5,
-          "edge": -4.1,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376055,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "4:00\u202fPM ET",
-          "sort": "1600",
-          "home": "Nebraska",
-          "away": "Fairleigh Dickinson",
-          "neutral": false,
-          "conferences": [
-            "Big Ten",
-            "NEC"
-          ],
-          "predicted": 35.7,
-          "homeWinProbability": 0.999,
-          "market": 33.5,
-          "open": 33.5,
-          "edge": 2.2,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 373231,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "4:00\u202fPM ET",
-          "sort": "1600",
-          "home": "Tennessee",
-          "away": "Marist",
-          "neutral": false,
-          "conferences": [
-            "Metro",
-            "SEC"
-          ],
-          "predicted": 33.9,
-          "homeWinProbability": 0.999,
-          "market": 28.5,
-          "open": 29.5,
-          "edge": 4.4,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376051,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "4:00\u202fPM ET",
-          "sort": "1600",
-          "home": "North Texas",
-          "away": "Bethune-Cookman",
-          "neutral": false,
-          "conferences": [
-            "American",
-            "SWAC"
-          ],
-          "predicted": 6.9,
-          "homeWinProbability": 0.736,
-          "market": 11.5,
-          "open": 11.5,
-          "edge": -4.6,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "North Texas"
-            ]
-          }
-        },
-        {
-          "id": 376067,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "4:00\u202fPM ET",
-          "sort": "1600",
-          "home": "Harvard",
-          "away": "Northern Kentucky",
-          "neutral": false,
-          "conferences": [
-            "Horizon",
-            "Ivy"
-          ],
-          "predicted": 6.9,
-          "homeWinProbability": 0.736,
-          "market": 6.5,
-          "open": 6.5,
-          "edge": 0.4,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376049,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "4:30\u202fPM ET",
-          "sort": "1630",
-          "home": "Oregon",
-          "away": "Portland State",
-          "neutral": false,
-          "conferences": [
-            "Big Sky",
-            "Big Ten"
-          ],
-          "predicted": 14.0,
-          "homeWinProbability": 0.899,
-          "market": 13.5,
-          "open": 14.5,
-          "edge": -0.5,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376069,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "5:00\u202fPM ET",
-          "sort": "1700",
-          "home": "Cal State Fullerton",
-          "away": "Utah Tech",
-          "neutral": false,
-          "conferences": [
-            "Big Sky",
-            "Big West"
-          ],
-          "predicted": 5.9,
-          "homeWinProbability": 0.705,
-          "market": 9.5,
-          "open": 7.5,
-          "edge": -1.6,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376068,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "6:00\u202fPM ET",
-          "sort": "1800",
-          "home": "Florida Atlantic",
-          "away": "Colorado State",
-          "neutral": true,
-          "conferences": [
-            "American",
-            "Pac-12"
-          ],
-          "predicted": -5.6,
-          "homeWinProbability": 0.306,
-          "market": -4.5,
-          "open": -4.5,
-          "edge": -1.1,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376070,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "6:00\u202fPM ET",
-          "sort": "1800",
-          "home": "Montana State",
-          "away": "North Dakota",
-          "neutral": false,
-          "conferences": [
-            "Big Sky",
-            "Summit"
-          ],
-          "predicted": 11.5,
-          "homeWinProbability": 0.852,
-          "market": 10.5,
-          "open": 10.5,
-          "edge": 1.0,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376058,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Arizona State",
-          "away": "San Diego",
-          "neutral": false,
-          "conferences": [
-            "Big 12",
-            "WCC"
-          ],
-          "predicted": 14.1,
-          "homeWinProbability": 0.9,
-          "market": 13.5,
-          "open": 12.5,
-          "edge": 1.6,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 378267,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Omaha",
-          "away": "Kent State",
-          "neutral": true,
-          "conferences": [
-            "MAC",
-            "Summit"
-          ],
-          "predicted": -10.4,
-          "homeWinProbability": 0.172,
-          "market": -9.5,
-          "open": -9.5,
-          "edge": -0.9,
-          "played": false,
-          "tracked": {},
-          "event": {
-            "kind": "event",
-            "name": "Sun Bowl Invitational",
-            "region": null,
-            "round": null,
-            "label": "Sun Bowl Invitational",
-            "detail": null
-          }
-        },
-        {
-          "id": 373224,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "7:30\u202fPM ET",
-          "sort": "1930",
-          "home": "Missouri",
-          "away": "Illinois",
-          "neutral": true,
-          "conferences": [
-            "Big Ten",
-            "SEC"
-          ],
-          "predicted": -21.5,
-          "homeWinProbability": 0.025,
-          "market": -20.5,
-          "open": -19.5,
-          "edge": -2.0,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Missouri"
-            ]
-          }
-        },
-        {
-          "id": 373227,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "8:30\u202fPM ET",
-          "sort": "2030",
-          "home": "Loyola Chicago",
-          "away": "Nevada",
-          "neutral": true,
-          "conferences": [
-            "A-10",
-            "Mountain West"
-          ],
-          "predicted": -10.4,
-          "homeWinProbability": 0.173,
-          "market": -7.5,
-          "open": -8.5,
-          "edge": -1.9,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 378268,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "9:00\u202fPM ET",
-          "sort": "2100",
-          "home": "UTEP",
-          "away": "Howard",
-          "neutral": false,
-          "conferences": [
-            "MEAC",
-            "Mountain West"
-          ],
-          "predicted": 3.4,
-          "homeWinProbability": 0.622,
-          "market": 7.5,
-          "open": 7.5,
-          "edge": -4.1,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 378269,
-          "date": "2026-12-20",
-          "dateLabel": "Sun, Dec 20",
-          "time": "10:00\u202fPM ET",
-          "sort": "2200",
-          "home": "Hawai'i",
-          "away": "UC Irvine",
-          "neutral": false,
-          "conferences": [
-            "Big West",
-            "Mountain West"
-          ],
-          "predicted": -4.1,
-          "homeWinProbability": 0.354,
-          "market": -1.5,
-          "open": -1.5,
-          "edge": -2.6,
-          "played": false,
-          "tracked": {}
-        }
-      ]
-    },
     {
       "date": "2026-12-21",
       "label": "Mon, Dec 21",
@@ -762,13 +20,17 @@
           "conferences": [
             "Southland"
           ],
-          "predicted": 2.6,
-          "homeWinProbability": 0.593,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 2.7,
+          "homeWinProbability": 0.597,
+          "market": 1.5,
+          "open": 2.5,
+          "edge": 0.2,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "fade": [
+              "New Orleans"
+            ]
+          }
         },
         {
           "id": 376083,
@@ -783,11 +45,11 @@
             "ACC",
             "Big South"
           ],
-          "predicted": 42.6,
+          "predicted": 42.7,
           "homeWinProbability": 1.0,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 40.5,
+          "open": 41.5,
+          "edge": 1.2,
           "played": false,
           "tracked": {}
         },
@@ -804,11 +66,11 @@
             "ASUN",
             "SEC"
           ],
-          "predicted": 30.1,
+          "predicted": 30.2,
           "homeWinProbability": 0.997,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 32.5,
+          "open": 32.5,
+          "edge": -2.3,
           "played": false,
           "tracked": {}
         },
@@ -825,11 +87,11 @@
             "ACC",
             "NEC"
           ],
-          "predicted": 27.9,
+          "predicted": 27.8,
           "homeWinProbability": 0.994,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 27.5,
+          "open": 27.5,
+          "edge": 0.3,
           "played": false,
           "tracked": {}
         },
@@ -848,9 +110,9 @@
           ],
           "predicted": -9.0,
           "homeWinProbability": 0.207,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": -4.5,
+          "open": -4.5,
+          "edge": -4.5,
           "played": false,
           "tracked": {}
         },
@@ -867,11 +129,11 @@
             "Am. East",
             "Metro"
           ],
-          "predicted": -7.7,
-          "homeWinProbability": 0.242,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -7.8,
+          "homeWinProbability": 0.24,
+          "market": -6.5,
+          "open": -6.5,
+          "edge": -1.3,
           "played": false,
           "tracked": {}
         },
@@ -888,11 +150,11 @@
             "CUSA",
             "MVC"
           ],
-          "predicted": -8.9,
-          "homeWinProbability": 0.209,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -8.8,
+          "homeWinProbability": 0.213,
+          "market": -8.5,
+          "open": -9.5,
+          "edge": 0.7,
           "played": false,
           "tracked": {}
         },
@@ -910,12 +172,16 @@
             "Big South"
           ],
           "predicted": 9.3,
-          "homeWinProbability": 0.8,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.802,
+          "market": 11.5,
+          "open": 11.5,
+          "edge": -2.2,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "fade": [
+              "UAB"
+            ]
+          }
         },
         {
           "id": 376085,
@@ -931,12 +197,14 @@
             "Summit"
           ],
           "predicted": -2.5,
-          "homeWinProbability": 0.408,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.41,
+          "market": 3.5,
+          "open": 2.5,
+          "edge": -5.0,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "dog": "SIU Edwardsville"
+          }
         },
         {
           "id": 373245,
@@ -952,10 +220,10 @@
             "UAC"
           ],
           "predicted": 1.2,
-          "homeWinProbability": 0.545,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.543,
+          "market": 6.5,
+          "open": 5.5,
+          "edge": -4.3,
           "played": false,
           "tracked": {}
         },
@@ -972,13 +240,17 @@
             "Big Ten",
             "Horizon"
           ],
-          "predicted": 40.1,
+          "predicted": 39.9,
           "homeWinProbability": 1.0,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 35.5,
+          "open": 37.5,
+          "edge": 2.4,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "fade": [
+              "Michigan"
+            ]
+          }
         },
         {
           "id": 376098,
@@ -993,11 +265,11 @@
             "American",
             "WCC"
           ],
-          "predicted": -7.8,
-          "homeWinProbability": 0.24,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -7.7,
+          "homeWinProbability": 0.242,
+          "market": -3.5,
+          "open": -3.5,
+          "edge": -4.2,
           "played": false,
           "tracked": {}
         },
@@ -1014,13 +286,17 @@
             "Horizon",
             "SEC"
           ],
-          "predicted": 39.2,
+          "predicted": 39.3,
           "homeWinProbability": 1.0,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 32.5,
+          "open": 32.5,
+          "edge": 6.8,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "fade": [
+              "Milwaukee"
+            ]
+          }
         },
         {
           "id": 376102,
@@ -1036,10 +312,10 @@
             "WCC"
           ],
           "predicted": 2.9,
-          "homeWinProbability": 0.603,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.606,
+          "market": 4.5,
+          "open": 4.5,
+          "edge": -1.6,
           "played": false,
           "tracked": {}
         },
@@ -1058,9 +334,9 @@
           ],
           "predicted": 35.1,
           "homeWinProbability": 0.999,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 28.5,
+          "open": 28.5,
+          "edge": 6.6,
           "played": false,
           "tracked": {}
         },
@@ -1079,9 +355,9 @@
           ],
           "predicted": 28.7,
           "homeWinProbability": 0.995,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 22.5,
+          "open": 23.5,
+          "edge": 5.2,
           "played": false,
           "tracked": {}
         },
@@ -1098,11 +374,11 @@
             "ACC",
             "SoCon"
           ],
-          "predicted": 28.1,
+          "predicted": 28.2,
           "homeWinProbability": 0.995,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 27.5,
+          "open": 24.5,
+          "edge": 3.7,
           "played": false,
           "tracked": {}
         },
@@ -1119,11 +395,11 @@
             "A-10",
             "Pac-12"
           ],
-          "predicted": -14.7,
-          "homeWinProbability": 0.091,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -14.6,
+          "homeWinProbability": 0.092,
+          "market": -9.5,
+          "open": -8.5,
+          "edge": -6.1,
           "played": false,
           "tracked": {}
         },
@@ -1140,13 +416,17 @@
             "ACC",
             "Big 12"
           ],
-          "predicted": 4.9,
-          "homeWinProbability": 0.673,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 4.7,
+          "homeWinProbability": 0.666,
+          "market": 3.5,
+          "open": 2.5,
+          "edge": 2.2,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "fade": [
+              "Duke"
+            ]
+          }
         },
         {
           "id": 373243,
@@ -1161,11 +441,11 @@
             "SEC",
             "SWAC"
           ],
-          "predicted": 51.8,
+          "predicted": 51.9,
           "homeWinProbability": 1.0,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 48.5,
+          "open": 47.5,
+          "edge": 4.4,
           "played": false,
           "tracked": {}
         },
@@ -1182,13 +462,17 @@
             "Big Ten",
             "SEC"
           ],
-          "predicted": 5.6,
-          "homeWinProbability": 0.694,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 5.5,
+          "homeWinProbability": 0.692,
+          "market": 1.5,
+          "open": 2.5,
+          "edge": 3.0,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "fade": [
+              "Alabama"
+            ]
+          }
         },
         {
           "id": 376082,
@@ -1203,11 +487,11 @@
             "Big 12",
             "MEAC"
           ],
-          "predicted": 38.6,
+          "predicted": 38.7,
           "homeWinProbability": 1.0,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 36.5,
+          "open": 34.5,
+          "edge": 4.2,
           "played": false,
           "tracked": {}
         },
@@ -1224,11 +508,11 @@
             "ACC",
             "Horizon"
           ],
-          "predicted": 28.2,
+          "predicted": 28.3,
           "homeWinProbability": 0.995,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 25.5,
+          "open": 25.5,
+          "edge": 2.8,
           "played": false,
           "tracked": {}
         },
@@ -1247,9 +531,9 @@
           ],
           "predicted": 22.5,
           "homeWinProbability": 0.98,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 15.5,
+          "open": 15.5,
+          "edge": 7.0,
           "played": false,
           "tracked": {}
         },
@@ -1266,11 +550,11 @@
             "Big South",
             "Patriot"
           ],
-          "predicted": 32.4,
+          "predicted": 32.2,
           "homeWinProbability": 0.998,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 30.5,
+          "open": 31.5,
+          "edge": 0.7,
           "played": false,
           "tracked": {}
         },
@@ -1288,10 +572,10 @@
             "Patriot"
           ],
           "predicted": 13.8,
-          "homeWinProbability": 0.895,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.896,
+          "market": 13.5,
+          "open": 13.5,
+          "edge": 0.3,
           "played": false,
           "tracked": {}
         },
@@ -1308,11 +592,34 @@
             "CAA",
             "Ivy"
           ],
-          "predicted": -4.5,
-          "homeWinProbability": 0.342,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -4.6,
+          "homeWinProbability": 0.337,
+          "market": 1.5,
+          "open": -1.5,
+          "edge": -3.1,
+          "played": false,
+          "tracked": {
+            "dog": "Cornell"
+          }
+        },
+        {
+          "id": 376107,
+          "date": "2026-12-21",
+          "dateLabel": "Mon, Dec 21",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "West Georgia",
+          "away": "Queens University",
+          "neutral": false,
+          "conferences": [
+            "ASUN",
+            "UAC"
+          ],
+          "predicted": -9.2,
+          "homeWinProbability": 0.202,
+          "market": -6.5,
+          "open": -8.5,
+          "edge": -0.7,
           "played": false,
           "tracked": {}
         },
@@ -1330,30 +637,34 @@
           ],
           "predicted": 9.0,
           "homeWinProbability": 0.794,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 3.5,
+          "open": 5.5,
+          "edge": 3.5,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "fade": [
+              "Bradley"
+            ]
+          }
         },
         {
-          "id": 376107,
+          "id": 376076,
           "date": "2026-12-21",
           "dateLabel": "Mon, Dec 21",
           "time": "7:00\u202fPM ET",
           "sort": "1900",
-          "home": "West Georgia",
-          "away": "Queens University",
+          "home": "Hofstra",
+          "away": "Bucknell",
           "neutral": false,
           "conferences": [
-            "ASUN",
-            "UAC"
+            "CAA",
+            "Patriot"
           ],
-          "predicted": -9.1,
-          "homeWinProbability": 0.204,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 13.2,
+          "homeWinProbability": 0.885,
+          "market": 6.5,
+          "open": 7.5,
+          "edge": 5.7,
           "played": false,
           "tracked": {}
         },
@@ -1370,34 +681,17 @@
             "Metro",
             "WCC"
           ],
-          "predicted": 9.0,
-          "homeWinProbability": 0.794,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 8.9,
+          "homeWinProbability": 0.791,
+          "market": 14.5,
+          "open": 15.5,
+          "edge": -6.6,
           "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376076,
-          "date": "2026-12-21",
-          "dateLabel": "Mon, Dec 21",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Hofstra",
-          "away": "Bucknell",
-          "neutral": false,
-          "conferences": [
-            "CAA",
-            "Patriot"
-          ],
-          "predicted": 12.9,
-          "homeWinProbability": 0.88,
-          "market": null,
-          "open": null,
-          "edge": null,
-          "played": false,
-          "tracked": {}
+          "tracked": {
+            "fade": [
+              "Pepperdine"
+            ]
+          }
         },
         {
           "id": 376096,
@@ -1412,13 +706,42 @@
             "ASUN",
             "UAC"
           ],
-          "predicted": 7.2,
+          "predicted": 7.1,
           "homeWinProbability": 0.742,
+          "market": 4.5,
+          "open": 5.5,
+          "edge": 1.6,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 378750,
+          "date": "2026-12-21",
+          "dateLabel": "Mon, Dec 21",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Howard",
+          "away": "Omaha",
+          "neutral": true,
+          "conferences": [
+            "MEAC",
+            "Summit"
+          ],
+          "predicted": 4.4,
+          "homeWinProbability": 0.657,
           "market": null,
           "open": null,
           "edge": null,
           "played": false,
-          "tracked": {}
+          "tracked": {},
+          "event": {
+            "kind": "event",
+            "name": "Sun Bowl Invitational",
+            "region": null,
+            "round": "Consolation",
+            "label": "Sun Bowl Invitational \u00b7 Consolation",
+            "detail": "Consolation"
+          }
         },
         {
           "id": 376104,
@@ -1433,11 +756,11 @@
             "ASUN",
             "UAC"
           ],
-          "predicted": -1.3,
-          "homeWinProbability": 0.455,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -1.2,
+          "homeWinProbability": 0.456,
+          "market": -1.5,
+          "open": -1.5,
+          "edge": 0.3,
           "played": false,
           "tracked": {}
         },
@@ -1454,11 +777,11 @@
             "ASUN",
             "UAC"
           ],
-          "predicted": 4.0,
+          "predicted": 4.1,
           "homeWinProbability": 0.644,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 2.5,
+          "open": 4.5,
+          "edge": -0.4,
           "played": false,
           "tracked": {}
         },
@@ -1474,11 +797,11 @@
           "conferences": [
             "Southland"
           ],
-          "predicted": -14.3,
-          "homeWinProbability": 0.097,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -14.2,
+          "homeWinProbability": 0.099,
+          "market": -10.5,
+          "open": -10.5,
+          "edge": -3.7,
           "played": false,
           "tracked": {}
         },
@@ -1494,13 +817,17 @@
           "conferences": [
             "Southland"
           ],
-          "predicted": 1.6,
-          "homeWinProbability": 0.557,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 1.7,
+          "homeWinProbability": 0.562,
+          "market": 2.5,
+          "open": 2.5,
+          "edge": -0.8,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "fade": [
+              "Lamar"
+            ]
+          }
         },
         {
           "id": 376089,
@@ -1516,9 +843,9 @@
           ],
           "predicted": 3.6,
           "homeWinProbability": 0.629,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 2.5,
+          "open": 2.5,
+          "edge": 1.1,
           "played": false,
           "tracked": {}
         },
@@ -1535,11 +862,11 @@
             "SEC",
             "SWAC"
           ],
-          "predicted": 36.3,
+          "predicted": 36.4,
           "homeWinProbability": 1.0,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 38.5,
+          "open": 39.5,
+          "edge": -3.1,
           "played": false,
           "tracked": {}
         },
@@ -1558,9 +885,9 @@
           ],
           "predicted": 31.0,
           "homeWinProbability": 0.998,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 26.5,
+          "open": 27.5,
+          "edge": 3.5,
           "played": false,
           "tracked": {}
         },
@@ -1577,11 +904,11 @@
             "Mountain West",
             "Pac-12"
           ],
-          "predicted": -1.9,
-          "homeWinProbability": 0.432,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -1.8,
+          "homeWinProbability": 0.434,
+          "market": -1.5,
+          "open": -1.5,
+          "edge": -0.3,
           "played": false,
           "tracked": {}
         },
@@ -1599,10 +926,10 @@
             "OVC"
           ],
           "predicted": 12.3,
-          "homeWinProbability": 0.868,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.869,
+          "market": 18.5,
+          "open": 18.5,
+          "edge": -6.2,
           "played": false,
           "tracked": {}
         },
@@ -1619,12 +946,14 @@
             "Southland"
           ],
           "predicted": -2.4,
-          "homeWinProbability": 0.414,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.415,
+          "market": 1.5,
+          "open": -1.5,
+          "edge": -0.9,
           "played": false,
-          "tracked": {}
+          "tracked": {
+            "dog": "Stephen F. Austin"
+          }
         },
         {
           "id": 378273,
@@ -1639,11 +968,11 @@
             "Horizon",
             "Summit"
           ],
-          "predicted": 6.4,
-          "homeWinProbability": 0.72,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 6.5,
+          "homeWinProbability": 0.724,
+          "market": 5.5,
+          "open": 8.5,
+          "edge": -2.0,
           "played": false,
           "tracked": {}
         },
@@ -1661,10 +990,10 @@
             "UAC"
           ],
           "predicted": 3.1,
-          "homeWinProbability": 0.611,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.612,
+          "market": 5.5,
+          "open": 5.5,
+          "edge": -2.4,
           "played": false,
           "tracked": {}
         },
@@ -1683,9 +1012,9 @@
           ],
           "predicted": 33.6,
           "homeWinProbability": 0.999,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 25.5,
+          "open": 28.5,
+          "edge": 5.1,
           "played": false,
           "tracked": {}
         },
@@ -1701,8 +1030,1610 @@
           "conferences": [
             "MVC"
           ],
-          "predicted": 5.6,
-          "homeWinProbability": 0.695,
+          "predicted": 5.7,
+          "homeWinProbability": 0.697,
+          "market": 7.5,
+          "open": 6.5,
+          "edge": -0.8,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 378749,
+          "date": "2026-12-21",
+          "dateLabel": "Mon, Dec 21",
+          "time": "9:00\u202fPM ET",
+          "sort": "2100",
+          "home": "UTEP",
+          "away": "Kent State",
+          "neutral": false,
+          "conferences": [
+            "MAC",
+            "Mountain West"
+          ],
+          "predicted": -1.4,
+          "homeWinProbability": 0.451,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "event": {
+            "kind": "event",
+            "name": "Sun Bowl Invitational",
+            "region": null,
+            "round": "Championship",
+            "label": "Sun Bowl Invitational \u00b7 Championship",
+            "detail": "Championship"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Tue, Dec 22",
+      "games": [
+        {
+          "id": 376143,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "12:00\u202fPM ET",
+          "sort": "1200",
+          "home": "Tulane",
+          "away": "Western Kentucky",
+          "neutral": true,
+          "conferences": [
+            "American",
+            "CUSA"
+          ],
+          "predicted": -10.8,
+          "homeWinProbability": 0.163,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376147,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "12:00\u202fPM ET",
+          "sort": "1200",
+          "home": "William & Mary",
+          "away": "Coastal Carolina",
+          "neutral": false,
+          "conferences": [
+            "CAA",
+            "Sun Belt"
+          ],
+          "predicted": 8.0,
+          "homeWinProbability": 0.767,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373256,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "12:00\u202fPM ET",
+          "sort": "1200",
+          "home": "IU Indianapolis",
+          "away": "Charleston Southern",
+          "neutral": false,
+          "conferences": [
+            "Big South",
+            "Horizon"
+          ],
+          "predicted": 0.2,
+          "homeWinProbability": 0.507,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376123,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "1:00\u202fPM ET",
+          "sort": "1300",
+          "home": "Kentucky",
+          "away": "Sacred Heart",
+          "neutral": false,
+          "conferences": [
+            "Metro",
+            "SEC"
+          ],
+          "predicted": 32.4,
+          "homeWinProbability": 0.998,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376146,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "1:00\u202fPM ET",
+          "sort": "1300",
+          "home": "NC State",
+          "away": "Alabama A&M",
+          "neutral": false,
+          "conferences": [
+            "ACC",
+            "SWAC"
+          ],
+          "predicted": 29.4,
+          "homeWinProbability": 0.996,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376125,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "1:00\u202fPM ET",
+          "sort": "1300",
+          "home": "UCF",
+          "away": "Towson",
+          "neutral": false,
+          "conferences": [
+            "Big 12",
+            "CAA"
+          ],
+          "predicted": 13.2,
+          "homeWinProbability": 0.886,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376118,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "1:00\u202fPM ET",
+          "sort": "1300",
+          "home": "New Hampshire",
+          "away": "Fairfield",
+          "neutral": false,
+          "conferences": [
+            "Am. East",
+            "Metro"
+          ],
+          "predicted": -1.4,
+          "homeWinProbability": 0.45,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376148,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "2:00\u202fPM ET",
+          "sort": "1400",
+          "home": "Clemson",
+          "away": "Colgate",
+          "neutral": false,
+          "conferences": [
+            "ACC",
+            "Patriot"
+          ],
+          "predicted": 12.3,
+          "homeWinProbability": 0.869,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376152,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "2:00\u202fPM ET",
+          "sort": "1400",
+          "home": "Davidson",
+          "away": "UT Martin",
+          "neutral": false,
+          "conferences": [
+            "A-10",
+            "OVC"
+          ],
+          "predicted": 13.3,
+          "homeWinProbability": 0.886,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376153,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "2:00\u202fPM ET",
+          "sort": "1400",
+          "home": "Rice",
+          "away": "Texas Southern",
+          "neutral": false,
+          "conferences": [
+            "American",
+            "SWAC"
+          ],
+          "predicted": 15.8,
+          "homeWinProbability": 0.925,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373262,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "3:00\u202fPM ET",
+          "sort": "1500",
+          "home": "Colorado",
+          "away": "North Dakota",
+          "neutral": false,
+          "conferences": [
+            "Big 12",
+            "Summit"
+          ],
+          "predicted": 18.9,
+          "homeWinProbability": 0.957,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376156,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "3:00\u202fPM ET",
+          "sort": "1500",
+          "home": "James Madison",
+          "away": "Coppin State",
+          "neutral": false,
+          "conferences": [
+            "MEAC",
+            "Sun Belt"
+          ],
+          "predicted": 21.5,
+          "homeWinProbability": 0.975,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376130,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "3:00\u202fPM ET",
+          "sort": "1500",
+          "home": "Louisiana Tech",
+          "away": "Jackson State",
+          "neutral": false,
+          "conferences": [
+            "SWAC",
+            "Sun Belt"
+          ],
+          "predicted": 11.5,
+          "homeWinProbability": 0.852,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376112,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "UCLA",
+          "away": "UC Riverside",
+          "neutral": false,
+          "conferences": [
+            "Big Ten",
+            "Big West"
+          ],
+          "predicted": 34.3,
+          "homeWinProbability": 0.999,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 378281,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "Ole Miss",
+          "away": "Southern Miss",
+          "neutral": true,
+          "conferences": [
+            "SEC",
+            "Sun Belt"
+          ],
+          "predicted": 31.5,
+          "homeWinProbability": 0.998,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373247,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "Ohio State",
+          "away": "Mississippi Valley State",
+          "neutral": false,
+          "conferences": [
+            "Big Ten",
+            "SWAC"
+          ],
+          "predicted": 40.4,
+          "homeWinProbability": 1.0,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373264,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "Syracuse",
+          "away": "Binghamton",
+          "neutral": false,
+          "conferences": [
+            "ACC",
+            "Am. East"
+          ],
+          "predicted": 30.0,
+          "homeWinProbability": 0.997,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373263,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "Wake Forest",
+          "away": "Presbyterian",
+          "neutral": false,
+          "conferences": [
+            "ACC",
+            "Big South"
+          ],
+          "predicted": 18.6,
+          "homeWinProbability": 0.955,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376121,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "South Carolina",
+          "away": "North Carolina Central",
+          "neutral": false,
+          "conferences": [
+            "MEAC",
+            "SEC"
+          ],
+          "predicted": 26.4,
+          "homeWinProbability": 0.992,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376114,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "Liberty",
+          "away": "Maryland Eastern Shore",
+          "neutral": false,
+          "conferences": [
+            "CUSA",
+            "MEAC"
+          ],
+          "predicted": 26.3,
+          "homeWinProbability": 0.992,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373269,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "Brown",
+          "away": "Stony Brook",
+          "neutral": false,
+          "conferences": [
+            "CAA",
+            "Ivy"
+          ],
+          "predicted": -5.9,
+          "homeWinProbability": 0.295,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376158,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "San Diego",
+          "away": "Cal State Bakersfield",
+          "neutral": false,
+          "conferences": [
+            "Big West",
+            "WCC"
+          ],
+          "predicted": 9.4,
+          "homeWinProbability": 0.805,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376159,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "5:00\u202fPM ET",
+          "sort": "1700",
+          "home": "Long Beach State",
+          "away": "Portland",
+          "neutral": false,
+          "conferences": [
+            "Big West",
+            "WCC"
+          ],
+          "predicted": 0.6,
+          "homeWinProbability": 0.523,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373261,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "Kansas",
+          "away": "Indiana State",
+          "neutral": false,
+          "conferences": [
+            "Big 12",
+            "MVC"
+          ],
+          "predicted": 40.6,
+          "homeWinProbability": 1.0,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376116,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "Michigan State",
+          "away": "Oakland",
+          "neutral": false,
+          "conferences": [
+            "Big Ten",
+            "Horizon"
+          ],
+          "predicted": 33.5,
+          "homeWinProbability": 0.999,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376122,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "LSU",
+          "away": "Louisiana",
+          "neutral": false,
+          "conferences": [
+            "SEC",
+            "Sun Belt"
+          ],
+          "predicted": 32.4,
+          "homeWinProbability": 0.998,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376140,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "San Diego State",
+          "away": "Long Island University",
+          "neutral": false,
+          "conferences": [
+            "NEC",
+            "Pac-12"
+          ],
+          "predicted": 29.4,
+          "homeWinProbability": 0.996,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373265,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "Florida State",
+          "away": "Bethune-Cookman",
+          "neutral": false,
+          "conferences": [
+            "ACC",
+            "SWAC"
+          ],
+          "predicted": 18.6,
+          "homeWinProbability": 0.954,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376149,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "California",
+          "away": "Northeastern",
+          "neutral": false,
+          "conferences": [
+            "ACC",
+            "CAA"
+          ],
+          "predicted": 17.6,
+          "homeWinProbability": 0.945,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376163,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "Loyola Marymount",
+          "away": "Wyoming",
+          "neutral": false,
+          "conferences": [
+            "Mountain West",
+            "WCC"
+          ],
+          "predicted": -9.7,
+          "homeWinProbability": 0.189,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376128,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "Charlotte",
+          "away": "North Carolina A&T",
+          "neutral": false,
+          "conferences": [
+            "American",
+            "CAA"
+          ],
+          "predicted": 16.6,
+          "homeWinProbability": 0.935,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373259,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "Rhode Island",
+          "away": "Buffalo",
+          "neutral": false,
+          "conferences": [
+            "A-10",
+            "MAC"
+          ],
+          "predicted": 8.5,
+          "homeWinProbability": 0.781,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373249,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "Pennsylvania",
+          "away": "American University",
+          "neutral": false,
+          "conferences": [
+            "Ivy",
+            "Patriot"
+          ],
+          "predicted": 6.0,
+          "homeWinProbability": 0.706,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373250,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "Wofford",
+          "away": "Western Carolina",
+          "neutral": false,
+          "conferences": [
+            "SoCon"
+          ],
+          "predicted": 1.2,
+          "homeWinProbability": 0.542,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376113,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:00\u202fPM ET",
+          "sort": "1800",
+          "home": "Drexel",
+          "away": "Norfolk State",
+          "neutral": false,
+          "conferences": [
+            "CAA",
+            "MEAC"
+          ],
+          "predicted": 10.7,
+          "homeWinProbability": 0.834,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376135,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "6:30\u202fPM ET",
+          "sort": "1830",
+          "home": "Villanova",
+          "away": "Providence",
+          "neutral": false,
+          "conferences": [
+            "Big East"
+          ],
+          "predicted": 4.7,
+          "homeWinProbability": 0.664,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373248,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Indiana",
+          "away": "Fairleigh Dickinson",
+          "neutral": false,
+          "conferences": [
+            "Big Ten",
+            "NEC"
+          ],
+          "predicted": 33.9,
+          "homeWinProbability": 0.999,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376126,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Cincinnati",
+          "away": "Marist",
+          "neutral": false,
+          "conferences": [
+            "Big 12",
+            "Metro"
+          ],
+          "predicted": 33.6,
+          "homeWinProbability": 0.999,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373258,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Arkansas",
+          "away": "Central Michigan",
+          "neutral": false,
+          "conferences": [
+            "MAC",
+            "SEC"
+          ],
+          "predicted": 31.4,
+          "homeWinProbability": 0.998,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376161,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "VCU",
+          "away": "Morgan State",
+          "neutral": false,
+          "conferences": [
+            "A-10",
+            "MEAC"
+          ],
+          "predicted": 37.6,
+          "homeWinProbability": 1.0,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376144,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Charleston",
+          "away": "South Florida",
+          "neutral": false,
+          "conferences": [
+            "American",
+            "CAA"
+          ],
+          "predicted": -7.3,
+          "homeWinProbability": 0.253,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376139,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "George Mason",
+          "away": "Bryant",
+          "neutral": false,
+          "conferences": [
+            "A-10",
+            "Am. East"
+          ],
+          "predicted": 22.7,
+          "homeWinProbability": 0.981,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 378282,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Fresno State",
+          "away": "UC Santa Barbara",
+          "neutral": false,
+          "conferences": [
+            "Big West",
+            "Pac-12"
+          ],
+          "predicted": -13.5,
+          "homeWinProbability": 0.11,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373266,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Boston College",
+          "away": "Stonehill",
+          "neutral": false,
+          "conferences": [
+            "ACC",
+            "NEC"
+          ],
+          "predicted": 21.6,
+          "homeWinProbability": 0.975,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373257,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Miami (OH)",
+          "away": "Wright State",
+          "neutral": false,
+          "conferences": [
+            "Horizon",
+            "MAC"
+          ],
+          "predicted": 1.9,
+          "homeWinProbability": 0.57,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376151,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Penn State",
+          "away": "Saint Joseph's",
+          "neutral": true,
+          "conferences": [
+            "A-10",
+            "Big Ten"
+          ],
+          "predicted": 1.2,
+          "homeWinProbability": 0.543,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373253,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "East Tennessee State",
+          "away": "Furman",
+          "neutral": false,
+          "conferences": [
+            "SoCon"
+          ],
+          "predicted": -2.7,
+          "homeWinProbability": 0.402,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376160,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Princeton",
+          "away": "Temple",
+          "neutral": false,
+          "conferences": [
+            "American",
+            "Ivy"
+          ],
+          "predicted": 3.6,
+          "homeWinProbability": 0.629,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376120,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Drake",
+          "away": "Southern Illinois",
+          "neutral": false,
+          "conferences": [
+            "MVC"
+          ],
+          "predicted": 2.3,
+          "homeWinProbability": 0.583,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376137,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Georgia Tech",
+          "away": "Longwood",
+          "neutral": false,
+          "conferences": [
+            "ACC",
+            "Big South"
+          ],
+          "predicted": 7.0,
+          "homeWinProbability": 0.738,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373251,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Chattanooga",
+          "away": "Samford",
+          "neutral": false,
+          "conferences": [
+            "SoCon"
+          ],
+          "predicted": 1.6,
+          "homeWinProbability": 0.558,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376129,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Radford",
+          "away": "Elon",
+          "neutral": false,
+          "conferences": [
+            "Big South",
+            "CAA"
+          ],
+          "predicted": 1.8,
+          "homeWinProbability": 0.564,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373252,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:30\u202fPM ET",
+          "sort": "1930",
+          "home": "Tennessee Tech",
+          "away": "Mercer",
+          "neutral": false,
+          "conferences": [
+            "SoCon"
+          ],
+          "predicted": 9.9,
+          "homeWinProbability": 0.815,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373255,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "7:30\u202fPM ET",
+          "sort": "1930",
+          "home": "San Jos\u00e9 State",
+          "away": "UC San Diego",
+          "neutral": false,
+          "conferences": [
+            "Big West",
+            "Mountain West"
+          ],
+          "predicted": 3.2,
+          "homeWinProbability": 0.614,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376142,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "8:00\u202fPM ET",
+          "sort": "2000",
+          "home": "TCU",
+          "away": "Houston Christian",
+          "neutral": false,
+          "conferences": [
+            "Big 12",
+            "Southland"
+          ],
+          "predicted": 24.0,
+          "homeWinProbability": 0.985,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373270,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "8:00\u202fPM ET",
+          "sort": "2000",
+          "home": "Grand Canyon",
+          "away": "UMBC",
+          "neutral": false,
+          "conferences": [
+            "Am. East",
+            "Mountain West"
+          ],
+          "predicted": 26.6,
+          "homeWinProbability": 0.992,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376131,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "8:00\u202fPM ET",
+          "sort": "2000",
+          "home": "Wisconsin",
+          "away": "Purdue Fort Wayne",
+          "neutral": false,
+          "conferences": [
+            "Big Ten",
+            "Horizon"
+          ],
+          "predicted": 24.2,
+          "homeWinProbability": 0.986,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376141,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "8:00\u202fPM ET",
+          "sort": "2000",
+          "home": "Missouri",
+          "away": "Chicago State",
+          "neutral": false,
+          "conferences": [
+            "NEC",
+            "SEC"
+          ],
+          "predicted": 30.8,
+          "homeWinProbability": 0.997,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373267,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "8:00\u202fPM ET",
+          "sort": "2000",
+          "home": "DePaul",
+          "away": "Canisius",
+          "neutral": false,
+          "conferences": [
+            "Big East",
+            "Metro"
+          ],
+          "predicted": 36.2,
+          "homeWinProbability": 1.0,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376145,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "8:00\u202fPM ET",
+          "sort": "2000",
+          "home": "Memphis",
+          "away": "Little Rock",
+          "neutral": false,
+          "conferences": [
+            "American",
+            "UAC"
+          ],
+          "predicted": 22.3,
+          "homeWinProbability": 0.979,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376132,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "8:00\u202fPM ET",
+          "sort": "2000",
+          "home": "Stanford",
+          "away": "St. Thomas-Minnesota",
+          "neutral": false,
+          "conferences": [
+            "ACC",
+            "Summit"
+          ],
+          "predicted": 10.0,
+          "homeWinProbability": 0.819,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376133,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "8:30\u202fPM ET",
+          "sort": "2030",
+          "home": "Auburn",
+          "away": "Lehigh",
+          "neutral": false,
+          "conferences": [
+            "Patriot",
+            "SEC"
+          ],
+          "predicted": 30.4,
+          "homeWinProbability": 0.997,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376136,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "8:30\u202fPM ET",
+          "sort": "2030",
+          "home": "Xavier",
+          "away": "Creighton",
+          "neutral": false,
+          "conferences": [
+            "Big East"
+          ],
+          "predicted": -0.8,
+          "homeWinProbability": 0.472,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373268,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "8:30\u202fPM ET",
+          "sort": "2030",
+          "home": "SMU",
+          "away": "Oklahoma",
+          "neutral": false,
+          "conferences": [
+            "ACC",
+            "SEC"
+          ],
+          "predicted": 3.9,
+          "homeWinProbability": 0.638,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376127,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "9:00\u202fPM ET",
+          "sort": "2100",
+          "home": "BYU",
+          "away": "La Salle",
+          "neutral": false,
+          "conferences": [
+            "A-10",
+            "Big 12"
+          ],
+          "predicted": 29.1,
+          "homeWinProbability": 0.996,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376150,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "9:00\u202fPM ET",
+          "sort": "2100",
+          "home": "Saint Mary's",
+          "away": "Harvard",
+          "neutral": false,
+          "conferences": [
+            "Ivy",
+            "WCC"
+          ],
+          "predicted": 20.2,
+          "homeWinProbability": 0.967,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376119,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "9:00\u202fPM ET",
+          "sort": "2100",
+          "home": "Valparaiso",
+          "away": "Evansville",
+          "neutral": false,
+          "conferences": [
+            "MVC"
+          ],
+          "predicted": 9.8,
+          "homeWinProbability": 0.815,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376124,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "9:00\u202fPM ET",
+          "sort": "2100",
+          "home": "Utah",
+          "away": "Southern Utah",
+          "neutral": false,
+          "conferences": [
+            "Big 12",
+            "Big Sky"
+          ],
+          "predicted": 10.9,
+          "homeWinProbability": 0.839,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 377904,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "10:00\u202fPM ET",
+          "sort": "2200",
+          "home": "USC",
+          "away": "Western Michigan",
+          "neutral": false,
+          "conferences": [
+            "Big Ten",
+            "MAC"
+          ],
+          "predicted": 21.5,
+          "homeWinProbability": 0.975,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 373254,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "10:00\u202fPM ET",
+          "sort": "2200",
+          "home": "Seattle U",
+          "away": "UC Davis",
+          "neutral": false,
+          "conferences": [
+            "Mountain West",
+            "WCC"
+          ],
+          "predicted": 15.0,
+          "homeWinProbability": 0.914,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376138,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "10:00\u202fPM ET",
+          "sort": "2200",
+          "home": "UNLV",
+          "away": "Cal Poly",
+          "neutral": false,
+          "conferences": [
+            "Big West",
+            "Mountain West"
+          ],
+          "predicted": 13.2,
+          "homeWinProbability": 0.885,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376164,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "10:00\u202fPM ET",
+          "sort": "2200",
+          "home": "Sacramento State",
+          "away": "Pacific",
+          "neutral": false,
+          "conferences": [
+            "Big West",
+            "WCC"
+          ],
+          "predicted": -6.7,
+          "homeWinProbability": 0.27,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376134,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "10:00\u202fPM ET",
+          "sort": "2200",
+          "home": "Eastern Washington",
+          "away": "Washington State",
+          "neutral": true,
+          "conferences": [
+            "Big Sky",
+            "Pac-12"
+          ],
+          "predicted": -3.7,
+          "homeWinProbability": 0.368,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376162,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "10:00\u202fPM ET",
+          "sort": "2200",
+          "home": "Cal State Northridge",
+          "away": "North Dakota State",
+          "neutral": false,
+          "conferences": [
+            "Big West",
+            "Summit"
+          ],
+          "predicted": 4.3,
+          "homeWinProbability": 0.651,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {}
+        },
+        {
+          "id": 376117,
+          "date": "2026-12-22",
+          "dateLabel": "Tue, Dec 22",
+          "time": "11:59\u202fPM ET",
+          "sort": "2359",
+          "home": "Hawai'i",
+          "away": "Alabama State",
+          "neutral": false,
+          "conferences": [
+            "Mountain West",
+            "SWAC"
+          ],
+          "predicted": 17.7,
+          "homeWinProbability": 0.946,
           "market": null,
           "open": null,
           "edge": null,
@@ -1713,19 +2644,19 @@
     }
   ],
   "watch": [
-    376066,
-    373229,
-    373224,
-    376053,
-    376068,
-    378269,
-    373227,
-    376056
+    373241,
+    373244,
+    378271,
+    376102,
+    373246,
+    376079,
+    378749,
+    376098
   ],
   "watchKind": "best",
   "results": [],
   "fcs": [],
-  "games": 33,
+  "games": 48,
   "fades": {
     "Clemson": {
       "covers": 2,
@@ -1745,11 +2676,23 @@
       "coverRate": 0.2,
       "againstSpread": -7.8
     },
+    "Harvard": {
+      "covers": 2,
+      "misses": 8,
+      "coverRate": 0.2,
+      "againstSpread": -7.2
+    },
     "Morgan State": {
       "covers": 2,
       "misses": 8,
       "coverRate": 0.2,
       "againstSpread": -6.8
+    },
+    "Alcorn State": {
+      "covers": 3,
+      "misses": 10,
+      "coverRate": 0.231,
+      "againstSpread": -7.7
     },
     "Ohio State": {
       "covers": 3,
@@ -1769,17 +2712,17 @@
       "coverRate": 0.25,
       "againstSpread": -8.0
     },
-    "Alcorn State": {
-      "covers": 3,
-      "misses": 9,
-      "coverRate": 0.25,
-      "againstSpread": -6.9
-    },
     "Navy": {
       "covers": 3,
       "misses": 9,
       "coverRate": 0.25,
       "againstSpread": -5.8
+    },
+    "North Texas": {
+      "covers": 3,
+      "misses": 9,
+      "coverRate": 0.25,
+      "againstSpread": -2.5
     },
     "UTSA": {
       "covers": 3,
@@ -1823,12 +2766,6 @@
       "coverRate": 0.273,
       "againstSpread": -2.8
     },
-    "North Texas": {
-      "covers": 3,
-      "misses": 8,
-      "coverRate": 0.273,
-      "againstSpread": -1.5
-    },
     "New Orleans": {
       "covers": 3,
       "misses": 7,
@@ -1847,17 +2784,17 @@
       "coverRate": 0.3,
       "againstSpread": -3.8
     },
+    "Marist": {
+      "covers": 3,
+      "misses": 7,
+      "coverRate": 0.3,
+      "againstSpread": -2.9
+    },
     "Lamar": {
       "covers": 3,
       "misses": 7,
       "coverRate": 0.3,
       "againstSpread": 0.6
-    },
-    "North Dakota State": {
-      "covers": 4,
-      "misses": 9,
-      "coverRate": 0.308,
-      "againstSpread": -5.6
     },
     "Providence": {
       "covers": 4,
@@ -1877,17 +2814,17 @@
       "coverRate": 0.308,
       "againstSpread": -3.2
     },
-    "Vermont": {
-      "covers": 4,
-      "misses": 9,
-      "coverRate": 0.308,
-      "againstSpread": -3.0
-    },
     "Long Island University": {
       "covers": 4,
       "misses": 9,
       "coverRate": 0.308,
       "againstSpread": -2.0
+    },
+    "Robert Morris": {
+      "covers": 4,
+      "misses": 8,
+      "coverRate": 0.333,
+      "againstSpread": -6.8
     },
     "Mount St. Mary's": {
       "covers": 4,
@@ -1918,12 +2855,6 @@
       "misses": 8,
       "coverRate": 0.333,
       "againstSpread": -4.8
-    },
-    "Missouri": {
-      "covers": 4,
-      "misses": 8,
-      "coverRate": 0.333,
-      "againstSpread": -4.7
     },
     "Norfolk State": {
       "covers": 4,
@@ -1973,6 +2904,12 @@
       "coverRate": 0.333,
       "againstSpread": -3.9
     },
+    "Duquesne": {
+      "covers": 4,
+      "misses": 8,
+      "coverRate": 0.333,
+      "againstSpread": -3.8
+    },
     "Rider": {
       "covers": 4,
       "misses": 8,
@@ -1991,11 +2928,11 @@
       "coverRate": 0.333,
       "againstSpread": -1.8
     },
-    "Virginia": {
+    "Oregon": {
       "covers": 4,
       "misses": 8,
       "coverRate": 0.333,
-      "againstSpread": -1.0
+      "againstSpread": -0.2
     }
   }
 }

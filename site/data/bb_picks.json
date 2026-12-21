@@ -4100,7 +4100,12 @@
    "side": "away",
    "team": "Bethune-Cookman",
    "faded": "North Texas",
-   "fadedRecord": "3-8"
+   "fadedRecord": "3-8",
+   "actual": -4.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 9.5,
+   "clv": 2.0
   },
   {
    "game_id": 376060,
@@ -4112,7 +4117,12 @@
    "loggedAt": "2026-12-20T14:14:05Z",
    "strategy": "dog",
    "side": "home",
-   "team": "UMass Lowell"
+   "team": "UMass Lowell",
+   "actual": -23.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 376063,
@@ -4124,7 +4134,12 @@
    "loggedAt": "2026-12-20T14:14:05Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Robert Morris"
+   "team": "Robert Morris",
+   "actual": -31.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 376063,
@@ -4138,7 +4153,12 @@
    "side": "home",
    "team": "Robert Morris",
    "faded": "Vermont",
-   "fadedRecord": "4-9"
+   "fadedRecord": "4-9",
+   "actual": -31.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 373224,
@@ -4152,7 +4172,12 @@
    "side": "away",
    "team": "Illinois",
    "faded": "Missouri",
-   "fadedRecord": "4-8"
+   "fadedRecord": "4-8",
+   "actual": -12.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -19.5,
+   "clv": -1.0
   },
   {
    "game_id": 376066,
@@ -4166,7 +4191,12 @@
    "side": "home",
    "team": "UConn",
    "faded": "Virginia",
-   "fadedRecord": "4-8"
+   "fadedRecord": "4-8",
+   "actual": -11.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 3.5,
+   "clv": 0.0
   },
   {
    "game_id": 376065,
@@ -4180,7 +4210,12 @@
    "side": "away",
    "team": "Idaho State",
    "faded": "North Dakota State",
-   "fadedRecord": "4-9"
+   "fadedRecord": "4-9",
+   "actual": 21.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 7.5,
+   "clv": 0.0
   },
   {
    "game_id": 373223,
@@ -4194,7 +4229,174 @@
    "side": "home",
    "team": "Minnesota",
    "faded": "Alcorn State",
-   "fadedRecord": "3-9"
+   "fadedRecord": "3-9",
+   "actual": 54.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 36.5,
+   "clv": 0.0
+  },
+  {
+   "game_id": 376081,
+   "day": "2026-12-21",
+   "home": "Vanderbilt",
+   "away": "Milwaukee",
+   "predicted": 39.3,
+   "taken": 32.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Vanderbilt",
+   "faded": "Milwaukee",
+   "fadedRecord": "4-8"
+  },
+  {
+   "game_id": 376077,
+   "day": "2026-12-21",
+   "home": "Pepperdine",
+   "away": "Quinnipiac",
+   "predicted": 8.9,
+   "taken": 14.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Quinnipiac",
+   "faded": "Pepperdine",
+   "fadedRecord": "3-8"
+  },
+  {
+   "game_id": 376085,
+   "day": "2026-12-21",
+   "home": "Kansas City",
+   "away": "SIU Edwardsville",
+   "predicted": -2.5,
+   "taken": 3.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "SIU Edwardsville"
+  },
+  {
+   "game_id": 376078,
+   "day": "2026-12-21",
+   "home": "Northern Iowa",
+   "away": "Bradley",
+   "predicted": 9.0,
+   "taken": 3.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Northern Iowa",
+   "faded": "Bradley",
+   "fadedRecord": "2-8"
+  },
+  {
+   "game_id": 376103,
+   "day": "2026-12-21",
+   "home": "Monmouth",
+   "away": "Cornell",
+   "predicted": -4.6,
+   "taken": 1.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Cornell"
+  },
+  {
+   "game_id": 373244,
+   "day": "2026-12-21",
+   "home": "Alabama",
+   "away": "Iowa",
+   "predicted": 5.5,
+   "taken": 1.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Iowa",
+   "faded": "Alabama",
+   "fadedRecord": "4-8"
+  },
+  {
+   "game_id": 376073,
+   "day": "2026-12-21",
+   "home": "Michigan",
+   "away": "Detroit Mercy",
+   "predicted": 39.9,
+   "taken": 35.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Detroit Mercy",
+   "faded": "Michigan",
+   "fadedRecord": "4-8"
+  },
+  {
+   "game_id": 376095,
+   "day": "2026-12-21",
+   "home": "UAB",
+   "away": "UNC Asheville",
+   "predicted": 9.3,
+   "taken": 11.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "UNC Asheville",
+   "faded": "UAB",
+   "fadedRecord": "4-8"
+  },
+  {
+   "game_id": 373241,
+   "day": "2026-12-21",
+   "home": "Duke",
+   "away": "Texas Tech",
+   "predicted": 4.7,
+   "taken": 3.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Texas Tech",
+   "faded": "Duke",
+   "fadedRecord": "4-8"
+  },
+  {
+   "game_id": 376074,
+   "day": "2026-12-21",
+   "home": "Texas A&M-Corpus Christi",
+   "away": "Stephen F. Austin",
+   "predicted": -2.4,
+   "taken": 1.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Stephen F. Austin"
+  },
+  {
+   "game_id": 376108,
+   "day": "2026-12-21",
+   "home": "UT Rio Grande Valley",
+   "away": "Lamar",
+   "predicted": 1.7,
+   "taken": 2.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "UT Rio Grande Valley",
+   "faded": "Lamar",
+   "fadedRecord": "3-7"
+  },
+  {
+   "game_id": 376075,
+   "day": "2026-12-21",
+   "home": "Incarnate Word",
+   "away": "New Orleans",
+   "predicted": 2.7,
+   "taken": 1.5,
+   "loggedAt": "2026-12-21T15:31:30Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Incarnate Word",
+   "faded": "New Orleans",
+   "fadedRecord": "3-7"
   }
  ]
 }
