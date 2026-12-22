@@ -3,8 +3,8 @@
  "season": 2027,
  "week": null,
  "date": "2026-12-22",
- "updated": "2026-12-22T20:58:46Z",
- "updatedLabel": "3:58 PM ET",
+ "updated": "2026-12-22T21:03:49Z",
+ "updatedLabel": "4:03 PM ET",
  "games": {
   "373256": {
    "status": "completed",
@@ -84,10 +84,10 @@
    "upset": null
   },
   "376148": {
-   "status": "in_progress",
-   "label": "2nd 0:35",
-   "period": 2,
-   "clock": "0:35",
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
    "home": 72,
    "away": 61,
    "possession": null,
@@ -96,10 +96,10 @@
   },
   "376152": {
    "status": "in_progress",
-   "label": "2nd 1:07",
+   "label": "2nd 0:31",
    "period": 2,
-   "clock": "1:07",
-   "home": 93,
+   "clock": "0:31",
+   "home": 98,
    "away": 79,
    "possession": null,
    "homeWinProbability": 1.0,
@@ -107,20 +107,20 @@
   },
   "376153": {
    "status": "in_progress",
-   "label": "2nd 6:17",
+   "label": "2nd 4:45",
    "period": 2,
-   "clock": "6:17",
-   "home": 61,
+   "clock": "4:45",
+   "home": 65,
    "away": 62,
    "possession": null,
-   "homeWinProbability": 0.634,
-   "upset": "Texas Southern leads; the model gave them 7% before tip-off"
+   "homeWinProbability": 0.901,
+   "upset": null
   },
   "373262": {
    "status": "in_progress",
-   "label": "Half",
-   "period": 1,
-   "clock": "00:00",
+   "label": "2nd 19:36",
+   "period": 2,
+   "clock": "19:36",
    "home": 52,
    "away": 25,
    "possession": null,
@@ -129,13 +129,13 @@
   },
   "376130": {
    "status": "in_progress",
-   "label": "Half",
-   "period": 1,
-   "clock": "00:00",
-   "home": 27,
+   "label": "2nd 17:52",
+   "period": 2,
+   "clock": "17:52",
+   "home": 31,
    "away": 19,
    "possession": null,
-   "homeWinProbability": 0.962,
+   "homeWinProbability": 0.99,
    "upset": null
   },
   "376156": {
@@ -147,6 +147,83 @@
    "away": 28,
    "possession": null,
    "homeWinProbability": 1.0,
+   "upset": null
+  },
+  "373247": {
+   "status": "in_progress",
+   "label": "1st 19:17",
+   "period": 1,
+   "clock": "19:17",
+   "home": 2,
+   "away": 0,
+   "possession": null,
+   "homeWinProbability": 1.0,
+   "upset": null
+  },
+  "376112": {
+   "status": "in_progress",
+   "label": "1st 19:41",
+   "period": 1,
+   "clock": "19:41",
+   "home": 0,
+   "away": 0,
+   "possession": null,
+   "homeWinProbability": 0.999,
+   "upset": null
+  },
+  "376121": {
+   "status": "in_progress",
+   "label": "1st 18:42",
+   "period": 1,
+   "clock": "18:42",
+   "home": 5,
+   "away": 3,
+   "possession": null,
+   "homeWinProbability": 0.995,
+   "upset": null
+  },
+  "373264": {
+   "status": "in_progress",
+   "label": "1st 19:34",
+   "period": 1,
+   "clock": "19:34",
+   "home": 2,
+   "away": 0,
+   "possession": null,
+   "homeWinProbability": 0.998,
+   "upset": null
+  },
+  "378281": {
+   "status": "in_progress",
+   "label": "1st 19:33",
+   "period": 1,
+   "clock": "19:33",
+   "home": 2,
+   "away": 0,
+   "possession": null,
+   "homeWinProbability": 0.999,
+   "upset": null
+  },
+  "376158": {
+   "status": "in_progress",
+   "label": "1st 19:54",
+   "period": 1,
+   "clock": "19:54",
+   "home": 0,
+   "away": 0,
+   "possession": null,
+   "homeWinProbability": 0.803,
+   "upset": null
+  },
+  "373263": {
+   "status": "in_progress",
+   "label": "1st 19:25",
+   "period": 1,
+   "clock": "19:25",
+   "home": 0,
+   "away": 0,
+   "possession": null,
+   "homeWinProbability": 0.953,
    "upset": null
   }
  }
