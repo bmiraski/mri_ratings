@@ -2,14 +2,44 @@
   "season": 2026,
   "current": {
     "partial": true,
-    "gamesPlayed": 9,
+    "gamesPlayed": 11,
     "missingPregame": 0,
-    "games": 9,
-    "upsets": null,
-    "expectedUpsets": 15.74,
-    "z": null,
-    "shocks": [],
-    "note": "not_enough_games"
+    "games": 11,
+    "upsets": 3,
+    "expectedUpsets": 3.193,
+    "z": -0.6840820695385799,
+    "shocks": [
+      {
+        "gameId": 401874296,
+        "winner": "Iowa",
+        "loser": "Tennessee",
+        "pregameWinProb": 0.31599999999999995,
+        "winnerScore": 25,
+        "loserScore": 24,
+        "homeScore": 24,
+        "awayScore": 25
+      },
+      {
+        "gameId": 401874405,
+        "winner": "UConn",
+        "loser": "Florida Atlantic",
+        "pregameWinProb": 0.41500000000000004,
+        "winnerScore": 42,
+        "loserScore": 17,
+        "homeScore": 17,
+        "awayScore": 42
+      },
+      {
+        "gameId": 401874295,
+        "winner": "BYU",
+        "loser": "Indiana",
+        "pregameWinProb": 0.468,
+        "winnerScore": 31,
+        "loserScore": 21,
+        "homeScore": 31,
+        "awayScore": 21
+      }
+    ]
   },
   "archive": {
     "calibration": {
