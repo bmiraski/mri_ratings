@@ -54,3 +54,25 @@ def test_shipped_settings_are_all_model_and_every_override_is_well_formed():
         for conf, o in confs.items():
             assert all(isinstance(t, int) and t > 0 for t in o["tiers"]), conf
             assert isinstance(o["announced"], bool), conf
+
+
+def test_games_that_will_never_be_played_are_not_simulated(build):
+    """The feed keeps cancelled and postponed games, with no result, beside the ones still to come."""
+    import datetime as dt
+
+    rows = [("final", "2026-11-10", True), ("cancelled", "2026-12-02", False), ("postponed", "2026-11-14", False),
+            ("postponed", "2027-01-20", False), ("scheduled", "2026-12-18", False),      # never given a result
+            ("scheduled", "2026-12-22", False),                                          # last night, not in yet
+            ("scheduled", "2027-01-05", False)]
+    games = pd.DataFrame([{"game_id": i, "status": s, "start_date": f"{d}T19:00:00.000Z", "played": p}
+                          for i, (s, d, p) in enumerate(rows)])
+    assert build.drop_dead_games(games, dt.date(2026, 12, 23))["game_id"].tolist() == [0, 5, 6]
+    assert len(build.drop_dead_games(games.drop(columns="status"), dt.date(2026, 12, 23))) == len(games)
+
+
+def test_a_misspelled_ineligible_team_is_an_error(build):
+    settings = {"ineligible": {"2027": ["Mercyhurst"]}}
+    assert build.ineligible_teams(2027, settings, {"Mercyhurst", "Wagner"}) == {"Mercyhurst"}
+    assert build.ineligible_teams(2028, settings, {"Wagner"}) == frozenset()
+    with pytest.raises(ValueError, match="Mercyhust"):
+        build.ineligible_teams(2027, {"ineligible": {"2027": ["Mercyhust"]}}, {"Mercyhurst"})

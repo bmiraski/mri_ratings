@@ -45,8 +45,9 @@ matrix product rather than thousands of refits.
 
 **What's approximate.** A conference tournament that's underway when this runs is
 finished by reseeding whoever is still alive rather than following the real
-bracket's remaining path; conference-tournament eligibility (a reclassifying
-program, a postseason ban) isn't modelled; standings ties are broken by
+bracket's remaining path; a team that can't take a bid (``ineligible``: a reclassifying
+program) still plays in its conference tournament, as the NEC's and ASUN's did in 2026, and if it wins the
+bid goes to the beaten finalist, though some conferences send their regular-season champion; standings ties are broken by
 conference wins and then at random, not by each league's own tiebreakers.
 """
 
@@ -105,6 +106,8 @@ class Inputs:
     # Upcoming games starting before this ISO date get a leverage entry: each side's chance of making the
     # field in the worlds where it wins that game against the worlds where it loses. The slate's bid stakes.
     leverage_through: str | None = None
+    # Teams that can't be in the field this season. They play every game, conference tournament included.
+    ineligible: frozenset[str] = frozenset()
 
 
 @dataclass
@@ -253,6 +256,7 @@ def run(inputs: Inputs) -> Result:
         # the score likes would come out a certainty and ~1 in 6 of those would miss.
         score = score + rng.normal(0.0, inputs.committee_noise, score.shape)
 
+    barred = np.array([t in inputs.ineligible for t in universe], dtype=bool)
     in_field = np.zeros(n)
     field_world = np.zeros((n, S), dtype=bool) if inputs.leverage_through else None
     auto = np.zeros(n)
@@ -265,7 +269,7 @@ def run(inputs: Inputs) -> Result:
         is_auto_team = np.zeros(n, dtype=bool)
         is_auto_team[autos] = True
         slots = fmt.size - len(autos)
-        candidates = np.flatnonzero(~is_auto_team)
+        candidates = np.flatnonzero(~is_auto_team & ~barred)
         pick = candidates[np.argpartition(score[candidates, s], slots - 1)[:slots]] if slots > 0 else candidates[:0]
         chosen = np.concatenate([autos, pick])
         chosen = chosen[np.argsort(score[chosen, s], kind="stable")]
@@ -405,6 +409,7 @@ def _conference_tournaments(inputs, results, ct_results, future, future_home_won
         # P[a, b, s]: in world s, the chance a beats b when a is the better-rated side there.
         P = norm.cdf((world_ratings[:, None, :] - world_ratings[None, :, :] + edge) / inputs.game_sigma)
         champs_local = np.empty(S, dtype=int)
+        runner_up = np.full(S, -1, dtype=int)                      # the beaten finalist, where there was a final
         record_all: list[tuple[int, int, int, int]] = []           # (world, winner, loser, better-rated)
 
         forced = [r for r in scheduled[scheduled["conf1"] == conf].itertuples()
@@ -430,6 +435,8 @@ def _conference_tournaments(inputs, results, ct_results, future, future_home_won
             if decided:
                 status[conf] = "decided"
                 champs_local[:] = alive[0]
+                final = played_ct.sort_values("start_date").iloc[-1]
+                runner_up[:] = m_idx.get(final["team1"] if final["win2"] == 1.0 else final["team2"], -1)
             else:
                 status[conf] = "underway" if not played_ct.empty else "not started"
                 won_by_home = {r.game_id: np.full(S, np.nan) for r in forced}
@@ -449,6 +456,10 @@ def _conference_tournaments(inputs, results, ct_results, future, future_home_won
                     w = simulate.run_once([list(range(len(pool)))], world_ratings[pool, s], rng,
                                           prob=lambda a, b, s=s, pool=pool: P[pool[a], pool[b], s], record=rec)
                     champs_local[s] = pool[w]
+                    if rec:
+                        runner_up[s] = pool[rec[-1][1]]
+                    elif forced and record_all and record_all[-1][0] == s:     # the final itself was on the schedule
+                        runner_up[s] = record_all[-1][2]
                     record_all += [(s, pool[x], pool[y], pool[z]) for x, y, z in rec]
                 for r in forced:
                     played = won_by_home[r.game_id]
@@ -468,15 +479,30 @@ def _conference_tournaments(inputs, results, ct_results, future, future_home_won
                 w = simulate.run_once(bracket_order, world_ratings[seeds, s], rng,
                                       prob=lambda a, b, seeds=seeds, s=s: P[seeds[a], seeds[b], s], record=rec)
                 champs_local[s] = seeds[0] if mode == "placeholder" else seeds[w]
+                if rec and mode != "placeholder":
+                    runner_up[s] = seeds[rec[-1][1]]
                 record_all += [(s, seeds[x], seeds[y], seeds[z]) for x, y, z in rec]
 
         if record_all:
             _add_tournament_games(features, record_all, members, ratings, hosted, inputs, rank_arr, index)
+        _pass_on_bids(champs_local, runner_up, order, np.array([t in inputs.ineligible for t in members], dtype=bool))
         uni = np.array([index.get(members[i], -1) for i in range(len(members))])
         champions_idx[ci] = uni[champs_local]
         vals, cnts = np.unique(champions_idx[ci][champions_idx[ci] >= 0], return_counts=True)
         counts[conf] = dict(zip(vals.tolist(), cnts.tolist()))
     return champions_idx, counts, status, ct_played
+
+
+def _pass_on_bids(champs: np.ndarray, runner_up: np.ndarray, order: np.ndarray, barred: np.ndarray) -> None:
+    """Where an ineligible team won, give the bid to the runner-up - or, if that team can't take it either (or
+    there was no final), to the best eligible team in that world's standings. In place."""
+    if not barred.any() or barred.all():
+        return
+    for s in np.flatnonzero(barred[champs]):
+        if runner_up[s] >= 0 and not barred[runner_up[s]]:
+            champs[s] = runner_up[s]
+        else:
+            champs[s] = next(i for i in order[:, s] if not barred[i])
 
 
 def _add_tournament_games(features, record, members, ratings, hosted, inputs, rank, index) -> None:

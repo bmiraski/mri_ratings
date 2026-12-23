@@ -79,6 +79,33 @@ def format_warnings(templates: dict, source: dict, members: dict[str, int]) -> l
     return out
 
 
+# Days past its tip-off that a game with no result is still taken to be one the feed hasn't finished recording.
+RESULT_GRACE = 2
+
+
+def drop_dead_games(games: pd.DataFrame, today: dt.date) -> pd.DataFrame:
+    """The schedule without the games that will never be played as listed.
+
+    Cancelled and postponed games stay in the feed with no result, exactly like a game still to come, and
+    the simulation would otherwise play them: a phantom win or loss on both résumés, and a second one when
+    the postponed game was made up under a new id. So would a game left "scheduled" long after its date.
+    """
+    if "status" not in games.columns:
+        return games
+    called_off = games["status"].fillna("").str.lower().isin(["cancelled", "canceled", "postponed"])
+    abandoned = games["start_date"] < (today - dt.timedelta(days=RESULT_GRACE)).isoformat()
+    return games[games["played"].astype(bool) | ~(called_off | abandoned)]
+
+
+def ineligible_teams(season: int, settings: dict, teams: set[str]) -> frozenset[str]:
+    """This season's teams that can't be in the field. A name that matches nobody is an error: skipping it
+    quietly would hand a bid to the team it was meant to bar."""
+    listed = {bb_registry.resolve(t, t, season=season) for t in settings.get("ineligible", {}).get(str(season), [])}
+    if unknown := sorted(listed - teams):
+        raise ValueError(f"ineligible teams not in {season}'s Division I: {', '.join(unknown)}")
+    return frozenset(listed)
+
+
 def _round(x, digits=4):
     return None if x is None or (isinstance(x, float) and np.isnan(x)) else round(float(x), digits)
 
@@ -89,6 +116,8 @@ def build(season: int, as_of: str | None, settings: dict, sims: int, field_size:
     games = history._canonical(games, season)
     if "played" not in games.columns:
         games["played"] = True
+    if live:
+        games = drop_dead_games(games, dt.date.today())
 
     previous = None
     if live:
@@ -110,9 +139,11 @@ def build(season: int, as_of: str | None, settings: dict, sims: int, field_size:
     fmt = seeding.FORMATS[field_size or seeding.field_size(season)]
     modes = {c: settings.get("autoBid", {}).get(c, joint.DEFAULT_MODE) for c in conferences}
 
+    ineligible = ineligible_teams(season, settings, set(conf_of))
+
     res = joint.run(joint.Inputs(season=season, games=games, power=ratings.power, home_field=ratings.home_field,
                                  resume_sigma=ratings.sigma, conference_of=conf_of, templates=templates, beta=beta,
-                                 fmt=fmt, auto_mode=modes, as_of=as_of, sims=sims, seed=0,
+                                 fmt=fmt, auto_mode=modes, as_of=as_of, ineligible=ineligible, sims=sims, seed=0,
                                  committee_noise=model.get("committeeNoise", 0.0),
                                  leverage_through=((dt.date.fromisoformat(as_of[:10]) if as_of else dt.date.today())
                                                    + dt.timedelta(days=LEVERAGE_DAYS)).isoformat()))
