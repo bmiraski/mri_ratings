@@ -433,7 +433,11 @@ Settings live in `data/bracketology_settings.json`. `autoBid` can put a single
 conference back on the placeholder (none are). `formatOverride` is keyed by
 season and gives a conference its tournament shape when its last three
 tournaments no longer describe it, each marked `announced` (published by the
-conference) or provisional (our guess, to replace when it is). Every other
+conference) or provisional (our guess, to replace when it is). `ineligible`, also
+keyed by season, lists teams that can't be in the field (2027: Mercyhurst, New
+Haven and West Georgia, still reclassifying); they play in their conference
+tournaments, and if one wins, the bid goes to the runner-up. Review it every
+season. Every other
 conference's format is still read from its own recent tournaments, and the build
 prints - and writes to `formatWarnings` - any conference whose inferred bracket
 is now bigger than its league, which is how a realignment gets noticed rather

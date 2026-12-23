@@ -213,3 +213,30 @@ def test_scheduled_conference_tournament_games_get_bid_stakes_live_only(league):
 
     backtest = joint.run(_inputs(schedule, power, teams, sims=400, leverage_through="2025-03-09", as_of="2025-03-08"))
     assert "200000" not in backtest.leverage
+
+
+def test_an_ineligible_team_plays_but_never_makes_the_field(league):
+    barred = frozenset({"C0-T0", "C1-T0"})
+    before, res = joint.run(_inputs(*league)), joint.run(_inputs(*league, ineligible=barred))
+    t = res.teams.set_index("team")
+    assert (t.loc[list(barred), "pField"] == 0).all()
+    assert t["pField"].sum() == pytest.approx(68) and t["pAuto"].sum() == pytest.approx(len(CONFS))
+    for c in ("C0", "C1"):
+        assert f"{c}-T0" not in res.champions[c] and sum(res.champions[c].values()) == pytest.approx(1)
+    was = before.teams.set_index("team")
+    assert t.at["C0-T0", "projectedWins"] == pytest.approx(was.at["C0-T0", "projectedWins"])   # still in the bracket
+
+
+def test_a_finished_tournament_won_by_an_ineligible_team_sends_the_runner_up(league):
+    games, power, teams = league
+    t = lambda j: f"C0-T{j}"  # noqa: E731
+    games = _tournament(games, "C0", [(t(5), t(0), False, 0), (t(2), t(1), False, 0), (t(5), t(2), False, 1)])
+    res = joint.run(_inputs(games, power, teams, ineligible=frozenset({t(5)})))
+    assert res.conference_status["C0"] == "decided" and res.champions["C0"] == {t(2): 1.0}
+
+
+def test_when_neither_finalist_is_eligible_the_standings_decide():
+    champs, runner_up = np.array([0, 0, 3]), np.array([2, 1, 0])
+    order = np.array([[0, 0, 0], [1, 1, 1], [2, 2, 2], [3, 3, 3]])
+    joint._pass_on_bids(champs, runner_up, order, np.array([True, True, False, False]))
+    assert champs.tolist() == [2, 2, 3]

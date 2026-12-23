@@ -68,3 +68,11 @@ def test_games_that_will_never_be_played_are_not_simulated(build):
                           for i, (s, d, p) in enumerate(rows)])
     assert build.drop_dead_games(games, dt.date(2026, 12, 23))["game_id"].tolist() == [0, 5, 6]
     assert len(build.drop_dead_games(games.drop(columns="status"), dt.date(2026, 12, 23))) == len(games)
+
+
+def test_a_misspelled_ineligible_team_is_an_error(build):
+    settings = {"ineligible": {"2027": ["Mercyhurst"]}}
+    assert build.ineligible_teams(2027, settings, {"Mercyhurst", "Wagner"}) == {"Mercyhurst"}
+    assert build.ineligible_teams(2028, settings, {"Wagner"}) == frozenset()
+    with pytest.raises(ValueError, match="Mercyhust"):
+        build.ineligible_teams(2027, {"ineligible": {"2027": ["Mercyhust"]}}, {"Mercyhurst"})
