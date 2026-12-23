@@ -6,26 +6,26 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 786,
-      "accuracy": 0.7226,
-      "mae": 12.64,
-      "priced": 786,
-      "modelMaePriced": 12.64,
+      "games": 789,
+      "accuracy": 0.7237,
+      "mae": 12.62,
+      "priced": 789,
+      "modelMaePriced": 12.62,
       "marketMae": 11.64,
-      "marketAccuracy": 0.7494,
-      "modelAccuracyPriced": 0.7226,
-      "maeGap": 1.0,
+      "marketAccuracy": 0.749,
+      "modelAccuracyPriced": 0.7237,
+      "maeGap": 0.98,
       "maeGapError": 0.31,
       "slope": 0.86,
-      "marketSlope": 1.02,
+      "marketSlope": 1.01,
       "bets": {
-        "count": 384,
-        "wins": 189,
+        "count": 385,
+        "wins": 190,
         "losses": 188,
         "pushes": 7,
-        "ats": 0.5013,
-        "units": -16.2,
-        "clv": 1.08
+        "ats": 0.5026,
+        "units": -15.29,
+        "clv": 1.09
       }
     },
     "weeks": [
@@ -181,14 +181,14 @@
       },
       {
         "week": 16,
-        "games": 11,
+        "games": 14,
         "label": "Bowls",
-        "accuracy": 0.7273,
-        "mae": 16.84,
-        "marketMae": 13.5,
-        "bets": 4,
-        "record": "0-4",
-        "units": -4.0
+        "accuracy": 0.7857,
+        "mae": 15.22,
+        "marketMae": 13.25,
+        "bets": 5,
+        "record": "1-4",
+        "units": -3.09
       }
     ],
     "bets": [
@@ -5921,6 +5921,21 @@
         "result": "loss",
         "units": -1.0,
         "clv": 1.5
+      },
+      {
+        "week": 16,
+        "home": "Washington",
+        "away": "Arizona State",
+        "side": "home",
+        "team": "Washington",
+        "predicted": 10.1,
+        "open": 4.5,
+        "close": 9.5,
+        "edge": 5.6,
+        "actual": 18,
+        "result": "win",
+        "units": 0.909,
+        "clv": 5.0
       },
       {
         "week": 16,
@@ -13116,7 +13131,10 @@
         "week": 16
       },
       {
+        "actual": 18,
         "away": "Arizona State",
+        "close": 9.5,
+        "clv": 4.0,
         "edge": 5.6,
         "game_id": 401874411,
         "home": "Washington",
@@ -13127,8 +13145,10 @@
         "neutral": true,
         "open": 4.5,
         "predicted": 10.1,
+        "result": "win",
         "side": "home",
         "taken": 5.5,
+        "units": 0.909,
         "week": 16
       },
       {
@@ -13320,12 +13340,12 @@
     ],
     "logged": 374,
     "earlier": 48,
-    "graded": 355,
-    "wins": 171,
+    "graded": 356,
+    "wins": 172,
     "losses": 176,
     "pushes": 8,
-    "ats": 0.4928,
-    "units": -20.56,
-    "clv": 0.4
+    "ats": 0.4943,
+    "units": -19.65,
+    "clv": 0.41
   }
 }
