@@ -79,6 +79,24 @@ def format_warnings(templates: dict, source: dict, members: dict[str, int]) -> l
     return out
 
 
+# Days past its tip-off that a game with no result is still taken to be one the feed hasn't finished recording.
+RESULT_GRACE = 2
+
+
+def drop_dead_games(games: pd.DataFrame, today: dt.date) -> pd.DataFrame:
+    """The schedule without the games that will never be played as listed.
+
+    Cancelled and postponed games stay in the feed with no result, exactly like a game still to come, and
+    the simulation would otherwise play them: a phantom win or loss on both résumés, and a second one when
+    the postponed game was made up under a new id. So would a game left "scheduled" long after its date.
+    """
+    if "status" not in games.columns:
+        return games
+    called_off = games["status"].fillna("").str.lower().isin(["cancelled", "canceled", "postponed"])
+    abandoned = games["start_date"] < (today - dt.timedelta(days=RESULT_GRACE)).isoformat()
+    return games[games["played"].astype(bool) | ~(called_off | abandoned)]
+
+
 def _round(x, digits=4):
     return None if x is None or (isinstance(x, float) and np.isnan(x)) else round(float(x), digits)
 
@@ -89,6 +107,8 @@ def build(season: int, as_of: str | None, settings: dict, sims: int, field_size:
     games = history._canonical(games, season)
     if "played" not in games.columns:
         games["played"] = True
+    if live:
+        games = drop_dead_games(games, dt.date.today())
 
     previous = None
     if live:
