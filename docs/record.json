@@ -6,26 +6,26 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 789,
-      "accuracy": 0.7237,
-      "mae": 12.62,
-      "priced": 789,
-      "modelMaePriced": 12.62,
+      "games": 793,
+      "accuracy": 0.7226,
+      "mae": 12.65,
+      "priced": 793,
+      "modelMaePriced": 12.65,
       "marketMae": 11.64,
-      "marketAccuracy": 0.749,
-      "modelAccuracyPriced": 0.7237,
-      "maeGap": 0.98,
+      "marketAccuracy": 0.7478,
+      "modelAccuracyPriced": 0.7226,
+      "maeGap": 1.01,
       "maeGapError": 0.31,
       "slope": 0.86,
-      "marketSlope": 1.01,
+      "marketSlope": 1.02,
       "bets": {
-        "count": 385,
-        "wins": 190,
-        "losses": 188,
+        "count": 389,
+        "wins": 192,
+        "losses": 190,
         "pushes": 7,
         "ats": 0.5026,
-        "units": -15.29,
-        "clv": 1.09
+        "units": -15.47,
+        "clv": 1.1
       }
     },
     "weeks": [
@@ -181,14 +181,14 @@
       },
       {
         "week": 16,
-        "games": 14,
+        "games": 18,
         "label": "Bowls",
-        "accuracy": 0.7857,
-        "mae": 15.22,
-        "marketMae": 13.25,
-        "bets": 5,
-        "record": "1-4",
-        "units": -3.09
+        "accuracy": 0.7222,
+        "mae": 15.59,
+        "marketMae": 12.92,
+        "bets": 9,
+        "record": "3-6",
+        "units": -3.27
       }
     ],
     "bets": [
@@ -5909,6 +5909,21 @@
       },
       {
         "week": 16,
+        "home": "Air Force",
+        "away": "UTSA",
+        "side": "away",
+        "team": "UTSA",
+        "predicted": -5.0,
+        "open": 7.5,
+        "close": 9.5,
+        "edge": -12.5,
+        "actual": 24,
+        "result": "loss",
+        "units": -1.0,
+        "clv": -2.0
+      },
+      {
+        "week": 16,
         "home": "Florida Atlantic",
         "away": "UConn",
         "side": "home",
@@ -5921,6 +5936,21 @@
         "result": "loss",
         "units": -1.0,
         "clv": 1.5
+      },
+      {
+        "week": 16,
+        "home": "Oregon State",
+        "away": "Stanford",
+        "side": "home",
+        "team": "Oregon State",
+        "predicted": 7.4,
+        "open": 1.5,
+        "close": 1.5,
+        "edge": 5.9,
+        "actual": -15,
+        "result": "loss",
+        "units": -1.0,
+        "clv": 0.0
       },
       {
         "week": 16,
@@ -5951,6 +5981,36 @@
         "result": "loss",
         "units": -1.0,
         "clv": -3.0
+      },
+      {
+        "week": 16,
+        "home": "New Mexico",
+        "away": "Liberty",
+        "side": "home",
+        "team": "New Mexico",
+        "predicted": 1.6,
+        "open": -2.5,
+        "close": -1.5,
+        "edge": 4.1,
+        "actual": 14,
+        "result": "win",
+        "units": 0.909,
+        "clv": 1.0
+      },
+      {
+        "week": 16,
+        "home": "Jacksonville State",
+        "away": "Louisiana",
+        "side": "away",
+        "team": "Louisiana",
+        "predicted": -2.3,
+        "open": 1.5,
+        "close": -6.5,
+        "edge": -3.8,
+        "actual": -6,
+        "result": "win",
+        "units": 0.909,
+        "clv": 8.0
       },
       {
         "week": 16,
@@ -12982,7 +13042,10 @@
         "week": 16
       },
       {
+        "actual": 24,
         "away": "UTSA",
+        "close": 9.5,
+        "clv": -2.0,
         "edge": -12.5,
         "game_id": 401874413,
         "home": "Air Force",
@@ -12993,8 +13056,10 @@
         "neutral": true,
         "open": 7.5,
         "predicted": -5.0,
+        "result": "loss",
         "side": "away",
         "taken": 7.5,
+        "units": -1.0,
         "week": 16
       },
       {
@@ -13115,7 +13180,10 @@
         "week": 16
       },
       {
+        "actual": -15,
         "away": "Stanford",
+        "close": 1.5,
+        "clv": -1.0,
         "edge": 5.9,
         "game_id": 401915245,
         "home": "Oregon State",
@@ -13126,8 +13194,10 @@
         "neutral": true,
         "open": 1.5,
         "predicted": 7.4,
+        "result": "loss",
         "side": "home",
         "taken": 2.5,
+        "units": -1.0,
         "week": 16
       },
       {
@@ -13253,7 +13323,10 @@
         "week": 16
       },
       {
+        "actual": 14,
         "away": "Liberty",
+        "close": -1.5,
+        "clv": 1.5,
         "edge": 4.1,
         "game_id": 401874414,
         "home": "New Mexico",
@@ -13264,8 +13337,10 @@
         "neutral": true,
         "open": -2.5,
         "predicted": 1.6,
+        "result": "win",
         "side": "home",
         "taken": -3.0,
+        "units": 0.909,
         "week": 16
       },
       {
@@ -13301,7 +13376,10 @@
         "week": 16
       },
       {
+        "actual": -6,
         "away": "Louisiana",
+        "close": -6.5,
+        "clv": 4.0,
         "edge": -3.8,
         "game_id": 401874412,
         "home": "Jacksonville State",
@@ -13312,8 +13390,10 @@
         "neutral": true,
         "open": 1.5,
         "predicted": -2.3,
+        "result": "win",
         "side": "away",
         "taken": -2.5,
+        "units": 0.909,
         "week": 16
       },
       {
@@ -13340,12 +13420,12 @@
     ],
     "logged": 374,
     "earlier": 48,
-    "graded": 356,
-    "wins": 172,
-    "losses": 176,
+    "graded": 360,
+    "wins": 174,
+    "losses": 178,
     "pushes": 8,
     "ats": 0.4943,
-    "units": -19.65,
+    "units": -19.83,
     "clv": 0.41
   }
 }
