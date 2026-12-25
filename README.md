@@ -473,7 +473,7 @@ Two views of one projection, linked by a toggle, under Basketball:
 
 - **Seed list** (`basketball/bracketology.html`): the projected field by seed line
   (overall rank beside each team), with each team's bid type, region, chance to
-  make the field, a week's movement and its likeliest seed line with a range; a
+  make the field, a week's movement and its projected seed line with a range; a
   bubble watch (the Opening Round at-large teams, first four out, next four out,
   each with its at-large chance); everyone else outside the field with at least
   a 5% chance; every conference's automatic-bid odds, marking any conference

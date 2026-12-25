@@ -225,3 +225,15 @@ def test_team_page_tile_carries_the_tournament_chance(bb_payload, built):
     text = site.team_page(team, bb_payload)
     assert "NCAA Tournament" in text and "projected No. 1 seed" in text and "../bracketology.html" in text
     assert "Playoff chance" not in text
+
+
+def test_the_seed_column_agrees_with_the_line_a_team_is_listed_under(bb_payload, built):
+    """Line 12 holds twice as many at-large teams as line 8, so it can be a team's most common line even
+    when its odds centre on 8. The column shows the projected line, never that."""
+    from mri.export.bracketpages import _seed_range
+
+    odds = [0, .01, .03, .07, .09, .12, .12, .11, .10, .04, .09, .13, 0, 0, 0, 0]
+    assert _seed_range({"seedOdds": odds}, 8) == '<strong>8</strong><span class="muted"> (4&ndash;12)</span>'
+    table = re.search(r'<table class="slate scurve">.*?</table>', (built / "bracketology.html").read_text(), re.S).group(0)
+    shown = [int(n) for n in re.findall(r'<td class="num"><strong>(\d+)</strong>', table)]
+    assert shown == sorted(f["seedLine"] for f in bb_payload["bracketology"]["projected"]["field"])

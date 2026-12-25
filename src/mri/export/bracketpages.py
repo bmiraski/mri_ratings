@@ -53,12 +53,17 @@ def _move(row: dict) -> str:
             f'{arrow}{abs(change) * 100:.0f}</span>')
 
 
-def _seed_range(row: dict) -> str:
-    """Likeliest seed line, and the range covering the middle 80% of the worlds it's in the field."""
+def _seed_range(row: dict, projected: int) -> str:
+    """The projected seed line, and the range covering the middle 80% of the worlds the team is in the field.
+
+    Not the single most common line: lines aren't the same size. Line 12 is eight at-large teams where most
+    lines are four, so it is the most common line even for teams whose odds centre on 8, and the column
+    contradicted the seed line the team was listed under.
+    """
     odds = row.get("seedOdds") or []
     total = sum(o or 0 for o in odds)
     if total <= 0:
-        return '<span class="muted">&ndash;</span>'
+        return f"<strong>{projected}</strong>"
     cum, lo, hi = 0.0, None, None
     for line, p in enumerate(odds, 1):
         cum += (p or 0) / total
@@ -66,9 +71,8 @@ def _seed_range(row: dict) -> str:
             lo = line
         if hi is None and cum >= 0.90:
             hi = line
-    likeliest = max(range(16), key=lambda i: odds[i] or 0) + 1
     span = f'<span class="muted"> ({lo}&ndash;{hi})</span>' if lo != hi else ""
-    return f"<strong>{likeliest}</strong>{span}"
+    return f"<strong>{projected}</strong>{span}"
 
 
 def _toggle(current: str) -> str:
@@ -202,7 +206,7 @@ def list_page(payload: dict) -> str:
       <td class="num small">{esc(one_seed.get(f['region'], ''))}</td>
       <td class="num prob"><span class="pbar" style="width:{min((t.get('pField') or 0) * 90, 90):.0f}px"></span>{_pct(t.get('pField'))}</td>
       <td>{_move(t)}</td>
-      <td class="num">{_seed_range(t)}</td></tr>""")
+      <td class="num">{_seed_range(t, f["seedLine"])}</td></tr>""")
 
     in_field = {f["team"] for f in field}
     outside = [t for t in b["teams"] if t["team"] not in in_field and t["pField"] >= BUBBLE_FLOOR]
@@ -245,7 +249,7 @@ def list_page(payload: dict) -> str:
   <h2>The projected field</h2>
   <p class="hint">By seed line; <strong>#</strong> is the committee-style overall rank, 1 the top overall seed. <strong>Region</strong> is named for its No. 1 seed; regions
   {semis[0][0]} and {semis[0][1]} meet in one national semifinal, {semis[1][0]} and {semis[1][1]} in the other. <strong>Field</strong> is the chance to make the
-  tournament at all; <strong>Seed</strong> is the likeliest line, with the range covering most of the rest.</p>
+  tournament at all; <strong>Seed</strong> is the projected line, with the range it lands in at least 80% of the time when it makes the field.</p>
   <div class="tablewrap"><table class="slate scurve"><thead><tr><th>#</th><th>Team</th><th>Bid</th><th class="num">Region</th>
     <th class="num">Field</th><th title="Change since last week">Wk</th><th class="num">Seed</th></tr></thead>
     <tbody>{''.join(rows)}</tbody></table></div>
