@@ -6,25 +6,25 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 793,
-      "accuracy": 0.7226,
-      "mae": 12.65,
-      "priced": 793,
-      "modelMaePriced": 12.65,
+      "games": 795,
+      "accuracy": 0.722,
+      "mae": 12.66,
+      "priced": 795,
+      "modelMaePriced": 12.66,
       "marketMae": 11.64,
-      "marketAccuracy": 0.7478,
-      "modelAccuracyPriced": 0.7226,
-      "maeGap": 1.01,
+      "marketAccuracy": 0.7484,
+      "modelAccuracyPriced": 0.722,
+      "maeGap": 1.02,
       "maeGapError": 0.31,
       "slope": 0.86,
       "marketSlope": 1.02,
       "bets": {
-        "count": 389,
+        "count": 390,
         "wins": 192,
-        "losses": 190,
+        "losses": 191,
         "pushes": 7,
-        "ats": 0.5026,
-        "units": -15.47,
+        "ats": 0.5013,
+        "units": -16.47,
         "clv": 1.1
       }
     },
@@ -181,14 +181,14 @@
       },
       {
         "week": 16,
-        "games": 18,
+        "games": 20,
         "label": "Bowls",
-        "accuracy": 0.7222,
-        "mae": 15.59,
-        "marketMae": 12.92,
-        "bets": 9,
-        "record": "3-6",
-        "units": -3.27
+        "accuracy": 0.7,
+        "mae": 15.77,
+        "marketMae": 12.7,
+        "bets": 10,
+        "record": "3-7",
+        "units": -4.27
       }
     ],
     "bets": [
@@ -5921,6 +5921,21 @@
         "result": "loss",
         "units": -1.0,
         "clv": -2.0
+      },
+      {
+        "week": 16,
+        "home": "Tulane",
+        "away": "Wyoming",
+        "side": "home",
+        "team": "Tulane",
+        "predicted": 5.2,
+        "open": -2.5,
+        "close": -1.5,
+        "edge": 7.7,
+        "actual": -8,
+        "result": "loss",
+        "units": -1.0,
+        "clv": 1.0
       },
       {
         "week": 16,
@@ -13095,7 +13110,10 @@
         "week": 16
       },
       {
+        "actual": -8,
         "away": "Wyoming",
+        "close": -1.5,
+        "clv": 1.0,
         "edge": 7.7,
         "game_id": 401874415,
         "home": "Tulane",
@@ -13106,8 +13124,10 @@
         "neutral": true,
         "open": -2.5,
         "predicted": 5.2,
+        "result": "loss",
         "side": "home",
         "taken": -2.5,
+        "units": -1.0,
         "week": 16
       },
       {
@@ -13420,12 +13440,12 @@
     ],
     "logged": 374,
     "earlier": 48,
-    "graded": 360,
+    "graded": 361,
     "wins": 174,
-    "losses": 178,
+    "losses": 179,
     "pushes": 8,
-    "ats": 0.4943,
-    "units": -19.83,
+    "ats": 0.4929,
+    "units": -20.83,
     "clv": 0.41
   }
 }
