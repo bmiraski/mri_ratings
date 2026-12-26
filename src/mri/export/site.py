@@ -3022,7 +3022,8 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
         played = has_finals and any(str(g["id"]) in finals for g in d["games"])
         label = esc(d["label"])
         if bb and not archive:
-            label = f"Today &middot; {label}" if i == 0 and d["date"] == slate.get("date") else f"Tomorrow &middot; {label}"
+            ahead = (dt.date.fromisoformat(d["date"]) - dt.date.fromisoformat(slate["date"])).days if slate.get("date") else i
+            label = {0: "Today &middot; ", 1: "Tomorrow &middot; "}.get(ahead, "Next games &middot; ") + label
         return f"""
   <section class="slday{' live' if played else ''}{' bb' if bb else ''}{'' if show_stakes else ' nostakes'}" id="day{i + 1}"><h2>{label}</h2>
     <div class="slledger">{head}{groups}
@@ -3176,7 +3177,8 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
     if bb and not archive:
         yesterday = next((e for e in (archives or []) if e["data"].get("date", "") < slate["date"]), None)
         prev = f'<a href="{yesterday["href"]}">&lsaquo; {esc(yesterday["label"])}</a>' if yesterday else ""
-        nxt = f'<a href="#day2">{esc(slate["days"][1]["label"])} &rsaquo;</a>' if len(slate["days"]) > 1 else ""
+        later = next(((i, d) for i, d in enumerate(slate["days"], 1) if d["date"] > slate["date"]), None)
+        nxt = f'<a href="#day{later[0]}">{esc(later[1]["label"])} &rsaquo;</a>' if later else ""
         day_nav = f'\n  <nav class="slnav">{prev}<b>Today</b>{nxt}</nav>'
 
     if bb:
@@ -3185,9 +3187,17 @@ def slate_page(payload: dict, *, archive: dict | None = None, archives: list[dic
             heading = f"Slate for {when.strftime('%A, %B %-d, %Y')}"
             lead = (f"The day&rsquo;s games as the page stood that morning, with final scores. {slate['games']} Division I games; "
                     "the model&rsquo;s line and win chance for each were set before tip-off.")
+        elif not slate["games"]:
+            upcoming = slate["days"][0]
+            on = dt.date.fromisoformat(upcoming["date"])
+            n = len(upcoming["games"])
+            heading = "No games today"
+            lead = (f"Next up: {'tomorrow, ' if (on - when).days == 1 else ''}{on.strftime('%A, %B %-d')}, with {n} Division I "
+                    f"game{'s' if n != 1 else ''}. The model&rsquo;s line and win chance for each {'are' if n != 1 else 'is'} below, "
+                    "with the market&rsquo;s number beside it (DraftKings) once it is posted.")
         else:
             heading = f"{when.strftime('%A')}&rsquo;s slate"
-            lead = (f"{slate['games'] or 'No'} Division I games today. The model&rsquo;s line and win chance for each, the market&rsquo;s number "
+            lead = (f"{slate['games']} Division I games today. The model&rsquo;s line and win chance for each, the market&rsquo;s number "
                     "beside it (DraftKings), and scores with live win chances while games are on.")
         hint = (f"""<strong>Pre</strong> is the model&rsquo;s win chance before tip-off; <strong>Live</strong> is its chance now,
   from the score and the time left. <strong>Model</strong> is the favourite and the margin the ratings predict; <strong>Market</strong>

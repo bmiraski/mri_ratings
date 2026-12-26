@@ -116,7 +116,10 @@ def _quality(game: dict, power: dict) -> float:
 def build(season: int, payload: dict, board: dict, tracker: dict | None, *,
           now: dt.datetime | None = None, preseason: pd.Series | None = None) -> dict | None:
     """``preseason`` rates and ranks the teams by the coming season's prior, for a slate built before a game of the
-    season has been played, when the payload's own ratings are still last season's."""
+    season has been played, when the payload's own ratings are still last season's.
+
+    Today's games and tomorrow's. When neither day has any but the season is under way (the holiday break), the
+    next day on the board that does, so the page stays up through a gap instead of vanishing. None if there is none."""
     now = now or dt.datetime.now(dt.timezone.utc)
     today = now.astimezone(EASTERN).date()
     teams = {t["team"]: t for t in payload["teams"]}
@@ -131,12 +134,18 @@ def build(season: int, payload: dict, board: dict, tracker: dict | None, *,
     leverage = (live_bracket or {}).get("leverage") or {}
     fades = (tracker or {}).get("fades") or {}
 
+    wanted = {today, today + dt.timedelta(days=1)}
+    if preseason is None:
+        ahead = {_eastern(g["start"]).date() for g in board.get("games", []) if g.get("start")}
+        if not ahead & wanted:
+            wanted = {min((d for d in ahead if d > today), default=today)}
+
     days: dict[dt.date, list[dict]] = {}
     for g in board.get("games", []):
         if not g.get("start"):
             continue
         when = _eastern(g["start"])
-        if when.date() not in (today, today + dt.timedelta(days=1)):
+        if when.date() not in wanted:
             continue
         # The feed dates a game with no tip-off set at midnight Eastern; nothing really tips off then.
         tbd = when.hour == 0 and when.minute == 0
@@ -159,7 +168,7 @@ def build(season: int, payload: dict, board: dict, tracker: dict | None, *,
         if stake:
             entry["stake"] = stake
         days.setdefault(when.date(), []).append(entry)
-    if not days.get(today) and not days.get(today + dt.timedelta(days=1)):
+    if not days:
         return None
 
     rank = (lambda t: ranks.get(t, 999)) if ranks else (lambda t: teams.get(t, {}).get("rank", 999))   # noqa: E731
@@ -221,6 +230,8 @@ def snapshot(root: Path, new_slate: dict | None, finals_for_day) -> Path | None:
     if out.exists():
         return None
     old = {**old, "days": [d for d in old["days"] if d["date"] == old["date"]]}
+    if not old["days"]:
+        return None                       # a day with no games of its own: nothing to keep
     site_path = root / "basketball.json"
     site = json.loads(site_path.read_text()) if site_path.exists() else {}
     record = freeze(old, site, finals_for_day(old["date"]),

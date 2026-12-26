@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 
 from mri.betting import bb_tracker
-from mri.export import bb_slate, live
+from mri.export import bb_slate, live, site
 
 
 def game(gid=1, home="Hosts", away="Visitors", predicted=-2.0, market=3.0, start="2026-02-28T19:00:00Z", **extra):
@@ -358,3 +358,41 @@ def test_a_season_with_a_few_finals_is_still_priced_by_the_prior_and_keeps_today
     by_id = {g["id"]: g for g in board["games"]}
     assert by_id[1]["played"] and by_id[1]["predicted"] == 8.0         # the final stays on today's page, priced by the prior
     assert not by_id[2]["played"] and 2 in by_id and 1 not in {g["id"] for g in board["disagreements"]}
+
+
+# ---- days without games
+
+def test_a_break_shows_the_next_game_day_and_only_that_one() -> None:
+    board = {"games": [game(1, start="2026-12-28T20:00:00Z"), game(2, start="2026-12-29T20:00:00Z")]}
+    now = dt.datetime(2026, 12, 24, 15, tzinfo=dt.timezone.utc)
+    slate = bb_slate.build(2027, payload(), board, None, now=now)
+    assert slate["date"] == "2026-12-24" and slate["games"] == 0 and slate["watch"] == []
+    assert [d["date"] for d in slate["days"]] == ["2026-12-28"]
+    html = site.slate_page({**payload(), "slate": slate, "seasonLabel": "2026–27", "week": 9, "generated": "2026-12-24T15:00:00+00:00",
+                            "gamesRated": 1, "homeField": 2.5})
+    assert "<h1>No games today</h1>" in html and "Next up: Monday, December 28, with 1 Division I game." in html
+    assert "Next games &middot; Mon, Dec 28" in html and "Tomorrow &middot;" not in html
+    assert '<a href="#day1">Mon, Dec 28 &rsaquo;</a>' in html
+
+
+def test_no_games_today_but_some_tomorrow_says_so() -> None:
+    now = dt.datetime(2026, 12, 27, 15, tzinfo=dt.timezone.utc)
+    slate = bb_slate.build(2027, payload(), {"games": [game(1, start="2026-12-28T20:00:00Z")]}, None, now=now)
+    html = site.slate_page({**payload(), "slate": slate, "seasonLabel": "2026–27", "week": 9, "generated": "2026-12-24T15:00:00+00:00",
+                            "gamesRated": 1, "homeField": 2.5})
+    assert "Next up: tomorrow, Monday, December 28" in html and "Tomorrow &middot; Mon, Dec 28" in html
+
+
+def test_no_slate_when_the_board_is_empty_or_the_season_has_not_started() -> None:
+    now = dt.datetime(2026, 12, 24, 15, tzinfo=dt.timezone.utc)
+    assert bb_slate.build(2027, payload(), {"games": []}, None, now=now) is None
+    board = {"games": [game(1, start="2026-12-28T20:00:00Z")]}
+    assert bb_slate.build(2027, payload(), board, None, now=now, preseason=pd.Series({"Hosts": 1.0})) is None
+
+
+def test_a_day_without_games_is_not_archived(tmp_path) -> None:
+    (tmp_path / "slate.json").write_text(json.dumps(
+        {"season": 2027, "date": "2026-12-26", "watch": [], "games": 0,
+         "days": [{"date": "2026-12-28", "games": [{"id": 1}]}]}))
+    assert bb_slate.snapshot(tmp_path, {"date": "2026-12-27"}, lambda day: {}) is None
+    assert not (tmp_path / "slate").exists()
