@@ -364,6 +364,10 @@ def add_basketball_slate(basketball: dict, data_dir: Path, root: Path) -> None:
         # Before the first game of the coming season is final the site's ratings are last season's; rate by the prior.
         preseason = bb_board.preseason_power(season) if season != basketball["season"] else None
         slate_data = bb_slate.build(season, basketball, board, basketball.get("bbTracker"), preseason=preseason)
+        if slate_data is None and preseason is None:
+            # A break longer than the board looks ahead: find the next game day, for the slate only.
+            slate_data = bb_slate.build(season, basketball, bb_board.build_board(season, horizon=bb_board.BREAK_DAYS),
+                                        basketball.get("bbTracker"))
         try:
             saved = bb_slate.snapshot(root, slate_data, lambda day: _bb_finals(season, day))
             if saved:

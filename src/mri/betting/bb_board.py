@@ -64,11 +64,13 @@ SIGMA = 11.0
 # How far ahead to look. Basketball schedules thinly beyond a couple of days and
 # lines are not posted much earlier than that.
 HORIZON_DAYS = 3
+# How far ahead the slate looks for the next game day when the usual horizon has none (the holiday break).
+BREAK_DAYS = 10
 
 
 def build_board(season: int | None = None, ratings: mri2.Ratings | None = None,
-                *, today: dt.date | None = None) -> dict:
-    """The next few days of games, model line beside market line."""
+                *, today: dt.date | None = None, horizon: int = HORIZON_DAYS) -> dict:
+    """The next few days of games (``horizon`` of them), model line beside market line."""
     from scipy.stats import norm
 
     season = season or bb_sitedata.latest_playing_season()
@@ -86,7 +88,7 @@ def build_board(season: int | None = None, ratings: mri2.Ratings | None = None,
     # must not vanish from it the moment it goes final.
     slate = schedule[
         (schedule["day"] >= today)
-        & (schedule["day"] <= today + dt.timedelta(days=HORIZON_DAYS))
+        & (schedule["day"] <= today + dt.timedelta(days=horizon))
         & (~schedule["played"] | (schedule["day"] == today))
     ]
     if slate.empty:
@@ -173,7 +175,7 @@ def build_board(season: int | None = None, ratings: mri2.Ratings | None = None,
         "season": season,
         "seasonLabel": bb_sitedata.season_label(season),
         "from": today.isoformat(),
-        "to": (today + dt.timedelta(days=HORIZON_DAYS)).isoformat(),
+        "to": (today + dt.timedelta(days=horizon)).isoformat(),
         "games": rows,
         # Named for what it is. Football calls its equivalent "flagged", which
         # reads as a recommendation; nothing here has earned that word.
