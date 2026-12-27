@@ -6,26 +6,26 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 795,
-      "accuracy": 0.722,
-      "mae": 12.66,
-      "priced": 795,
-      "modelMaePriced": 12.66,
-      "marketMae": 11.64,
-      "marketAccuracy": 0.7484,
-      "modelAccuracyPriced": 0.722,
+      "games": 800,
+      "accuracy": 0.7225,
+      "mae": 12.67,
+      "priced": 800,
+      "modelMaePriced": 12.67,
+      "marketMae": 11.65,
+      "marketAccuracy": 0.7475,
+      "modelAccuracyPriced": 0.7225,
       "maeGap": 1.02,
       "maeGapError": 0.31,
       "slope": 0.86,
       "marketSlope": 1.02,
       "bets": {
-        "count": 390,
-        "wins": 192,
-        "losses": 191,
+        "count": 393,
+        "wins": 194,
+        "losses": 192,
         "pushes": 7,
-        "ats": 0.5013,
-        "units": -16.47,
-        "clv": 1.1
+        "ats": 0.5026,
+        "units": -15.65,
+        "clv": 1.07
       }
     },
     "weeks": [
@@ -181,14 +181,14 @@
       },
       {
         "week": 16,
-        "games": 20,
+        "games": 25,
         "label": "Bowls",
-        "accuracy": 0.7,
-        "mae": 15.77,
-        "marketMae": 12.7,
-        "bets": 10,
-        "record": "3-7",
-        "units": -4.27
+        "accuracy": 0.72,
+        "mae": 15.51,
+        "marketMae": 12.88,
+        "bets": 13,
+        "record": "5-8",
+        "units": -3.46
       }
     ],
     "bets": [
@@ -5954,6 +5954,21 @@
       },
       {
         "week": 16,
+        "home": "Northwestern",
+        "away": "Virginia",
+        "side": "home",
+        "team": "Northwestern",
+        "predicted": 7.7,
+        "open": 1.5,
+        "close": -1.5,
+        "edge": 6.2,
+        "actual": 6,
+        "result": "win",
+        "units": 0.909,
+        "clv": -3.0
+      },
+      {
+        "week": 16,
         "home": "Oregon State",
         "away": "Stanford",
         "side": "home",
@@ -5984,6 +5999,21 @@
       },
       {
         "week": 16,
+        "home": "UCF",
+        "away": "Minnesota",
+        "side": "away",
+        "team": "Minnesota",
+        "predicted": -1.4,
+        "open": 3.5,
+        "close": 3.5,
+        "edge": -4.9,
+        "actual": 21,
+        "result": "loss",
+        "units": -1.0,
+        "clv": -0.0
+      },
+      {
+        "week": 16,
         "home": "Tulsa",
         "away": "Kennesaw State",
         "side": "home",
@@ -6011,6 +6041,21 @@
         "result": "win",
         "units": 0.909,
         "clv": 1.0
+      },
+      {
+        "week": 16,
+        "home": "North Carolina",
+        "away": "Illinois",
+        "side": "away",
+        "team": "Illinois",
+        "predicted": -0.1,
+        "open": 4.0,
+        "close": 9.5,
+        "edge": -4.1,
+        "actual": -21,
+        "result": "win",
+        "units": 0.909,
+        "clv": -5.5
       },
       {
         "week": 16,
@@ -13168,7 +13213,10 @@
         "week": 16
       },
       {
+        "actual": 6,
         "away": "Virginia",
+        "close": -1.5,
+        "clv": -3.0,
         "edge": 6.2,
         "game_id": 401874417,
         "home": "Northwestern",
@@ -13179,8 +13227,10 @@
         "neutral": true,
         "open": 1.5,
         "predicted": 7.7,
+        "result": "win",
         "side": "home",
         "taken": 1.5,
+        "units": 0.909,
         "week": 16
       },
       {
@@ -13258,7 +13308,10 @@
         "week": 16
       },
       {
+        "actual": 21,
         "away": "Minnesota",
+        "close": 3.5,
+        "clv": -0.0,
         "edge": -4.9,
         "game_id": 401874422,
         "home": "UCF",
@@ -13269,8 +13322,10 @@
         "neutral": true,
         "open": 3.5,
         "predicted": -1.4,
+        "result": "loss",
         "side": "away",
         "taken": 3.5,
+        "units": -1.0,
         "week": 16
       },
       {
@@ -13364,7 +13419,10 @@
         "week": 16
       },
       {
+        "actual": -21,
         "away": "Illinois",
+        "close": 9.5,
+        "clv": -3.0,
         "edge": -4.1,
         "game_id": 401874419,
         "home": "North Carolina",
@@ -13375,8 +13433,10 @@
         "neutral": true,
         "open": 4.0,
         "predicted": -0.1,
+        "result": "win",
         "side": "away",
         "taken": 6.5,
+        "units": 0.909,
         "week": 16
       },
       {
@@ -13440,12 +13500,12 @@
     ],
     "logged": 374,
     "earlier": 48,
-    "graded": 361,
-    "wins": 174,
-    "losses": 179,
+    "graded": 364,
+    "wins": 176,
+    "losses": 180,
     "pushes": 8,
-    "ats": 0.4929,
-    "units": -20.83,
-    "clv": 0.41
+    "ats": 0.4944,
+    "units": -20.02,
+    "clv": 0.39
   }
 }

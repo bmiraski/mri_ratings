@@ -704,7 +704,7 @@
           "neutral": true,
           "predicted": 7.7,
           "homeWinProbability": 0.68,
-          "played": false,
+          "played": true,
           "event": {
             "kind": "bowl",
             "name": "Bad Boy Mowers Pinstripe Bowl",
@@ -715,8 +715,13 @@
           "market": -1.5,
           "open": 1.5,
           "total": 46.5,
-          "edge": 6.2,
-          "flagged": true
+          "result": {
+            "homeScore": 20,
+            "awayScore": 14,
+            "modelCorrect": true,
+            "modelError": 1.7,
+            "marketError": 7.5
+          }
         },
         {
           "id": 401874418,
@@ -728,9 +733,9 @@
           "home": "Pittsburgh",
           "away": "James Madison",
           "neutral": true,
-          "predicted": -3.4,
-          "homeWinProbability": 0.418,
-          "played": false,
+          "predicted": -3.5,
+          "homeWinProbability": 0.417,
+          "played": true,
           "event": {
             "kind": "bowl",
             "name": "Wasabi Fenway Bowl",
@@ -741,8 +746,13 @@
           "market": -11.5,
           "open": -2.5,
           "total": 47.5,
-          "edge": -0.9,
-          "flagged": false
+          "result": {
+            "homeScore": 17,
+            "awayScore": 31,
+            "modelCorrect": true,
+            "modelError": 10.5,
+            "marketError": 2.5
+          }
         },
         {
           "id": 401874419,
@@ -754,9 +764,9 @@
           "home": "North Carolina",
           "away": "Illinois",
           "neutral": true,
-          "predicted": 0.1,
-          "homeWinProbability": 0.502,
-          "played": false,
+          "predicted": -0.1,
+          "homeWinProbability": 0.499,
+          "played": true,
           "event": {
             "kind": "bowl",
             "name": "Duke's Mayo Bowl",
@@ -764,11 +774,16 @@
             "label": "Duke's Mayo Bowl",
             "detail": "Duke's Mayo Bowl"
           },
-          "market": 7.5,
+          "market": 9.5,
           "open": 4.0,
           "total": 45.5,
-          "edge": -3.9,
-          "flagged": true
+          "result": {
+            "homeScore": 14,
+            "awayScore": 35,
+            "modelCorrect": true,
+            "modelError": 20.9,
+            "marketError": 30.5
+          }
         },
         {
           "id": 401874420,
@@ -780,9 +795,9 @@
           "home": "Central Michigan",
           "away": "Marshall",
           "neutral": true,
-          "predicted": -0.0,
-          "homeWinProbability": 0.499,
-          "played": false,
+          "predicted": -0.2,
+          "homeWinProbability": 0.494,
+          "played": true,
           "event": {
             "kind": "bowl",
             "name": "68 Ventures Bowl",
@@ -790,11 +805,16 @@
             "label": "68 Ventures Bowl",
             "detail": "68 Ventures Bowl"
           },
-          "market": -6.5,
+          "market": -7.0,
           "open": -2.5,
           "total": 42.5,
-          "edge": 2.5,
-          "flagged": false
+          "result": {
+            "homeScore": 24,
+            "awayScore": 41,
+            "modelCorrect": true,
+            "modelError": 16.8,
+            "marketError": 10.0
+          }
         },
         {
           "id": 401874422,
@@ -806,9 +826,9 @@
           "home": "UCF",
           "away": "Minnesota",
           "neutral": true,
-          "predicted": -1.3,
-          "homeWinProbability": 0.468,
-          "played": false,
+          "predicted": -1.4,
+          "homeWinProbability": 0.467,
+          "played": true,
           "event": {
             "kind": "bowl",
             "name": "Cactus Bowl",
@@ -819,8 +839,13 @@
           "market": 3.5,
           "open": 3.5,
           "total": 41.5,
-          "edge": -4.8,
-          "flagged": true
+          "result": {
+            "homeScore": 24,
+            "awayScore": 3,
+            "modelCorrect": false,
+            "modelError": 22.4,
+            "marketError": 17.5
+          }
         }
       ]
     },
@@ -838,8 +863,8 @@
           "home": "Virginia Tech",
           "away": "Army",
           "neutral": true,
-          "predicted": -0.4,
-          "homeWinProbability": 0.491,
+          "predicted": -0.5,
+          "homeWinProbability": 0.488,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -848,10 +873,10 @@
             "label": "Freedom Mortgage Military Bowl",
             "detail": "Freedom Mortgage Military Bowl"
           },
-          "market": 1.5,
+          "market": -1.5,
           "open": 3.5,
           "total": 45.5,
-          "edge": -3.9,
+          "edge": -4.0,
           "flagged": true
         },
         {
@@ -864,8 +889,8 @@
           "home": "Arizona",
           "away": "Duke",
           "neutral": true,
-          "predicted": 5.2,
-          "homeWinProbability": 0.623,
+          "predicted": 5.3,
+          "homeWinProbability": 0.626,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -874,10 +899,10 @@
             "label": "The Onion Holiday Bowl",
             "detail": "The Onion Holiday Bowl"
           },
-          "market": 6.5,
+          "market": 7.0,
           "open": 5.5,
           "total": 51.5,
-          "edge": -0.3,
+          "edge": -0.2,
           "flagged": false
         }
       ]
@@ -897,7 +922,7 @@
           "away": "East Carolina",
           "neutral": true,
           "predicted": 19.5,
-          "homeWinProbability": 0.882,
+          "homeWinProbability": 0.881,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -906,7 +931,7 @@
             "label": "JLab Birmingham Bowl",
             "detail": "JLab Birmingham Bowl"
           },
-          "market": 15.5,
+          "market": 14.5,
           "open": 11.5,
           "total": 46.5,
           "edge": 8.0,
@@ -922,8 +947,8 @@
           "home": "Clemson",
           "away": "Oklahoma State",
           "neutral": true,
-          "predicted": 1.7,
-          "homeWinProbability": 0.542,
+          "predicted": 1.4,
+          "homeWinProbability": 0.534,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -935,7 +960,7 @@
           "market": 2.5,
           "open": -2.5,
           "total": 51.5,
-          "edge": 4.2,
+          "edge": 3.9,
           "flagged": true
         },
         {
@@ -948,8 +973,8 @@
           "home": "Oregon",
           "away": "Houston",
           "neutral": true,
-          "predicted": 11.6,
-          "homeWinProbability": 0.758,
+          "predicted": 11.5,
+          "homeWinProbability": 0.757,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -960,8 +985,8 @@
           },
           "market": 3.0,
           "open": 4.0,
-          "total": 57.5,
-          "edge": 7.6,
+          "total": 60.5,
+          "edge": 7.5,
           "flagged": true
         }
       ]
@@ -980,8 +1005,8 @@
           "home": "Auburn",
           "away": "Louisville",
           "neutral": true,
-          "predicted": -1.9,
-          "homeWinProbability": 0.455,
+          "predicted": -1.6,
+          "homeWinProbability": 0.461,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -993,7 +1018,7 @@
           "market": 7.5,
           "open": 7.0,
           "total": 50.5,
-          "edge": -8.9,
+          "edge": -8.6,
           "flagged": true
         },
         {
@@ -1032,8 +1057,8 @@
           "home": "Utah",
           "away": "Miami (FL)",
           "neutral": true,
-          "predicted": -2.0,
-          "homeWinProbability": 0.452,
+          "predicted": -1.6,
+          "homeWinProbability": 0.46,
           "played": false,
           "event": {
             "kind": "cfp",
@@ -1046,13 +1071,18 @@
             "home": 2,
             "away": 7
           },
+          "market": -1.5,
+          "open": -1.5,
+          "total": 59.5,
+          "edge": -0.1,
+          "flagged": false,
           "stake": {
             "side": "away",
-            "ifWin": 0.1346,
+            "ifWin": 0.1317,
             "ifLose": 0.0,
-            "swing": 0.1346,
+            "swing": 0.1317,
             "team": "Miami (FL)",
-            "now": 0.074
+            "now": 0.0713
           }
         }
       ]
@@ -1071,8 +1101,8 @@
           "home": "Nebraska",
           "away": "Florida",
           "neutral": true,
-          "predicted": -1.7,
-          "homeWinProbability": 0.46,
+          "predicted": -1.6,
+          "homeWinProbability": 0.462,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1083,8 +1113,8 @@
           },
           "market": -3.0,
           "open": -2.5,
-          "total": 46.5,
-          "edge": 0.8,
+          "total": 47.5,
+          "edge": 0.9,
           "flagged": false
         },
         {
@@ -1097,8 +1127,8 @@
           "home": "UCLA",
           "away": "SMU",
           "neutral": true,
-          "predicted": 5.9,
-          "homeWinProbability": 0.64,
+          "predicted": 6.0,
+          "homeWinProbability": 0.642,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1107,10 +1137,10 @@
             "label": "Old El Paso Sun Bowl",
             "detail": "Old El Paso Sun Bowl"
           },
-          "market": 6.0,
+          "market": 6.5,
           "open": 4.5,
           "total": 49.5,
-          "edge": 1.4,
+          "edge": 1.5,
           "flagged": false
         },
         {
@@ -1124,7 +1154,7 @@
           "away": "USC",
           "neutral": true,
           "predicted": 1.2,
-          "homeWinProbability": 0.53,
+          "homeWinProbability": 0.529,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1135,7 +1165,7 @@
           },
           "market": -1.5,
           "open": -1.5,
-          "total": 62.5,
+          "total": 64.5,
           "edge": 2.7,
           "flagged": false
         },
@@ -1149,8 +1179,8 @@
           "home": "Missouri",
           "away": "Baylor",
           "neutral": true,
-          "predicted": 4.3,
-          "homeWinProbability": 0.602,
+          "predicted": 4.1,
+          "homeWinProbability": 0.599,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1162,7 +1192,7 @@
           "market": 3.0,
           "open": 6.5,
           "total": 42.5,
-          "edge": -2.2,
+          "edge": -2.4,
           "flagged": false
         }
       ]
@@ -1181,8 +1211,8 @@
           "home": "Notre Dame",
           "away": "Iowa",
           "neutral": true,
-          "predicted": 11.3,
-          "homeWinProbability": 0.753,
+          "predicted": 11.2,
+          "homeWinProbability": 0.751,
           "played": false,
           "event": {
             "kind": "cfp",
@@ -1198,15 +1228,15 @@
           "market": 10.0,
           "open": 10.0,
           "total": 43.5,
-          "edge": 1.3,
+          "edge": 1.2,
           "flagged": false,
           "stake": {
             "side": "home",
-            "ifWin": 0.3051,
+            "ifWin": 0.3033,
             "ifLose": 0.0,
-            "swing": 0.3051,
+            "swing": 0.3033,
             "team": "Notre Dame",
-            "now": 0.2307
+            "now": 0.2286
           }
         },
         {
@@ -1219,8 +1249,8 @@
           "home": "Georgia",
           "away": "BYU",
           "neutral": true,
-          "predicted": 18.1,
-          "homeWinProbability": 0.864,
+          "predicted": 18.0,
+          "homeWinProbability": 0.862,
           "played": false,
           "event": {
             "kind": "cfp",
@@ -1236,15 +1266,15 @@
           "market": 17.5,
           "open": 17.5,
           "total": 49.5,
-          "edge": 0.6,
+          "edge": 0.5,
           "flagged": false,
           "stake": {
             "side": "home",
-            "ifWin": 0.5135,
+            "ifWin": 0.5159,
             "ifLose": 0.0,
-            "swing": 0.5135,
+            "swing": 0.5159,
             "team": "Georgia",
-            "now": 0.4437
+            "now": 0.4449
           }
         },
         {
@@ -1257,8 +1287,8 @@
           "home": "Wake Forest",
           "away": "Texas",
           "neutral": true,
-          "predicted": -8.7,
-          "homeWinProbability": 0.299,
+          "predicted": -8.8,
+          "homeWinProbability": 0.297,
           "played": false,
           "event": {
             "kind": "cfp",
@@ -1274,15 +1304,15 @@
           "market": -3.0,
           "open": -3.5,
           "total": 50.5,
-          "edge": -5.2,
+          "edge": -5.3,
           "flagged": true,
           "stake": {
             "side": "away",
-            "ifWin": 0.2076,
+            "ifWin": 0.2086,
             "ifLose": 0.0,
-            "swing": 0.2076,
+            "swing": 0.2086,
             "team": "Texas",
-            "now": 0.1448
+            "now": 0.1459
           }
         }
       ]
@@ -1301,8 +1331,8 @@
           "home": "Wisconsin",
           "away": "Oklahoma",
           "neutral": true,
-          "predicted": -5.1,
-          "homeWinProbability": 0.378,
+          "predicted": -5.2,
+          "homeWinProbability": 0.376,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1314,7 +1344,7 @@
           "market": -3.0,
           "open": -5.5,
           "total": 37.5,
-          "edge": 0.4,
+          "edge": 0.3,
           "flagged": false
         },
         {
@@ -1327,8 +1357,8 @@
           "home": "Louisiana Tech",
           "away": "Memphis",
           "neutral": true,
-          "predicted": -2.3,
-          "homeWinProbability": 0.444,
+          "predicted": -2.2,
+          "homeWinProbability": 0.446,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1353,8 +1383,8 @@
           "home": "North Dakota State",
           "away": "Ohio",
           "neutral": true,
-          "predicted": 4.7,
-          "homeWinProbability": 0.612,
+          "predicted": 4.8,
+          "homeWinProbability": 0.614,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1366,7 +1396,7 @@
           "market": 10.0,
           "open": 10.0,
           "total": 44.5,
-          "edge": -5.3,
+          "edge": -5.2,
           "flagged": true
         },
         {
@@ -1379,8 +1409,8 @@
           "home": "LSU",
           "away": "Iowa State",
           "neutral": true,
-          "predicted": 18.8,
-          "homeWinProbability": 0.873,
+          "predicted": 18.7,
+          "homeWinProbability": 0.871,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1392,7 +1422,7 @@
           "market": 7.0,
           "open": 6.5,
           "total": 52.5,
-          "edge": 12.3,
+          "edge": 12.2,
           "flagged": true
         }
       ]
@@ -1406,6 +1436,6 @@
     401874321,
     401874299
   ],
-  "flagged": 13,
+  "flagged": 10,
   "games": 44
 }
