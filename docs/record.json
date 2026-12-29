@@ -6,26 +6,26 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 800,
-      "accuracy": 0.7225,
-      "mae": 12.67,
-      "priced": 800,
-      "modelMaePriced": 12.67,
-      "marketMae": 11.65,
-      "marketAccuracy": 0.7475,
-      "modelAccuracyPriced": 0.7225,
+      "games": 802,
+      "accuracy": 0.7232,
+      "mae": 12.66,
+      "priced": 802,
+      "modelMaePriced": 12.66,
+      "marketMae": 11.64,
+      "marketAccuracy": 0.7481,
+      "modelAccuracyPriced": 0.7232,
       "maeGap": 1.02,
       "maeGapError": 0.31,
       "slope": 0.86,
       "marketSlope": 1.02,
       "bets": {
-        "count": 393,
-        "wins": 194,
+        "count": 394,
+        "wins": 195,
         "losses": 192,
         "pushes": 7,
-        "ats": 0.5026,
-        "units": -15.65,
-        "clv": 1.07
+        "ats": 0.5039,
+        "units": -14.75,
+        "clv": 1.09
       }
     },
     "weeks": [
@@ -181,14 +181,14 @@
       },
       {
         "week": 16,
-        "games": 25,
+        "games": 27,
         "label": "Bowls",
-        "accuracy": 0.72,
-        "mae": 15.51,
-        "marketMae": 12.88,
-        "bets": 13,
-        "record": "5-8",
-        "units": -3.46
+        "accuracy": 0.7407,
+        "mae": 15.11,
+        "marketMae": 12.48,
+        "bets": 14,
+        "record": "6-8",
+        "units": -2.55
       }
     ],
     "bets": [
@@ -6011,6 +6011,21 @@
         "result": "loss",
         "units": -1.0,
         "clv": -0.0
+      },
+      {
+        "week": 16,
+        "home": "Virginia Tech",
+        "away": "Army",
+        "side": "away",
+        "team": "Army",
+        "predicted": -0.7,
+        "open": 3.5,
+        "close": -3.5,
+        "edge": -4.2,
+        "actual": -16,
+        "result": "win",
+        "units": 0.909,
+        "clv": 7.0
       },
       {
         "week": 16,
@@ -13361,7 +13376,10 @@
         "week": 16
       },
       {
+        "actual": -16,
         "away": "Army",
+        "close": -3.5,
+        "clv": 7.0,
         "edge": -4.2,
         "game_id": 401874423,
         "home": "Virginia Tech",
@@ -13372,8 +13390,10 @@
         "neutral": true,
         "open": 3.5,
         "predicted": -0.7,
+        "result": "win",
         "side": "away",
         "taken": 3.5,
+        "units": 0.909,
         "week": 16
       },
       {
@@ -13500,12 +13520,12 @@
     ],
     "logged": 374,
     "earlier": 48,
-    "graded": 364,
-    "wins": 176,
+    "graded": 365,
+    "wins": 177,
     "losses": 180,
     "pushes": 8,
-    "ats": 0.4944,
-    "units": -20.02,
-    "clv": 0.39
+    "ats": 0.4958,
+    "units": -19.11,
+    "clv": 0.41
   }
 }
