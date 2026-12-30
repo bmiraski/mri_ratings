@@ -6,26 +6,26 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 802,
-      "accuracy": 0.7232,
-      "mae": 12.66,
-      "priced": 802,
-      "modelMaePriced": 12.66,
-      "marketMae": 11.64,
-      "marketAccuracy": 0.7481,
-      "modelAccuracyPriced": 0.7232,
-      "maeGap": 1.02,
+      "games": 805,
+      "accuracy": 0.723,
+      "mae": 12.67,
+      "priced": 805,
+      "modelMaePriced": 12.67,
+      "marketMae": 11.66,
+      "marketAccuracy": 0.7478,
+      "modelAccuracyPriced": 0.723,
+      "maeGap": 1.01,
       "maeGapError": 0.31,
       "slope": 0.86,
       "marketSlope": 1.02,
       "bets": {
-        "count": 394,
-        "wins": 195,
-        "losses": 192,
+        "count": 397,
+        "wins": 196,
+        "losses": 194,
         "pushes": 7,
-        "ats": 0.5039,
-        "units": -14.75,
-        "clv": 1.09
+        "ats": 0.5026,
+        "units": -15.84,
+        "clv": 1.11
       }
     },
     "weeks": [
@@ -181,14 +181,14 @@
       },
       {
         "week": 16,
-        "games": 27,
+        "games": 30,
         "label": "Bowls",
-        "accuracy": 0.7407,
-        "mae": 15.11,
-        "marketMae": 12.48,
-        "bets": 14,
-        "record": "6-8",
-        "units": -2.55
+        "accuracy": 0.7333,
+        "mae": 15.15,
+        "marketMae": 12.95,
+        "bets": 17,
+        "record": "7-10",
+        "units": -3.64
       }
     ],
     "bets": [
@@ -5924,6 +5924,21 @@
       },
       {
         "week": 16,
+        "home": "South Carolina",
+        "away": "East Carolina",
+        "side": "home",
+        "team": "South Carolina",
+        "predicted": 19.5,
+        "open": 11.5,
+        "close": 15.5,
+        "edge": 8.0,
+        "actual": 8,
+        "result": "loss",
+        "units": -1.0,
+        "clv": 4.0
+      },
+      {
+        "week": 16,
         "home": "Tulane",
         "away": "Wyoming",
         "side": "home",
@@ -5936,6 +5951,21 @@
         "result": "loss",
         "units": -1.0,
         "clv": 1.0
+      },
+      {
+        "week": 16,
+        "home": "Oregon",
+        "away": "Houston",
+        "side": "home",
+        "team": "Oregon",
+        "predicted": 11.6,
+        "open": 4.0,
+        "close": 6.5,
+        "edge": 7.6,
+        "actual": 22,
+        "result": "win",
+        "units": 0.909,
+        "clv": 2.5
       },
       {
         "week": 16,
@@ -6071,6 +6101,21 @@
         "result": "win",
         "units": 0.909,
         "clv": -5.5
+      },
+      {
+        "week": 16,
+        "home": "Clemson",
+        "away": "Oklahoma State",
+        "side": "home",
+        "team": "Clemson",
+        "predicted": 1.6,
+        "open": -2.5,
+        "close": 5.5,
+        "edge": 4.1,
+        "actual": -23,
+        "result": "loss",
+        "units": -1.0,
+        "clv": 8.0
       },
       {
         "week": 16,
@@ -13154,7 +13199,10 @@
         "week": 16
       },
       {
+        "actual": 8,
         "away": "East Carolina",
+        "close": 15.5,
+        "clv": 3.0,
         "edge": 8.0,
         "game_id": 401874424,
         "home": "South Carolina",
@@ -13165,8 +13213,10 @@
         "neutral": true,
         "open": 11.5,
         "predicted": 19.5,
+        "result": "loss",
         "side": "home",
         "taken": 12.5,
+        "units": -1.0,
         "week": 16
       },
       {
@@ -13191,7 +13241,10 @@
         "week": 16
       },
       {
+        "actual": 22,
         "away": "Houston",
+        "close": 6.5,
+        "clv": 2.5,
         "edge": 7.6,
         "game_id": 401874426,
         "home": "Oregon",
@@ -13202,8 +13255,10 @@
         "neutral": true,
         "open": 4.0,
         "predicted": 11.6,
+        "result": "win",
         "side": "home",
         "taken": 4.0,
+        "units": 0.909,
         "week": 16
       },
       {
@@ -13460,7 +13515,10 @@
         "week": 16
       },
       {
+        "actual": -23,
         "away": "Oklahoma State",
+        "close": 5.5,
+        "clv": 3.0,
         "edge": 4.1,
         "game_id": 401874425,
         "home": "Clemson",
@@ -13471,8 +13529,10 @@
         "neutral": true,
         "open": -2.5,
         "predicted": 1.6,
+        "result": "loss",
         "side": "home",
         "taken": 2.5,
+        "units": -1.0,
         "week": 16
       },
       {
@@ -13520,12 +13580,12 @@
     ],
     "logged": 374,
     "earlier": 48,
-    "graded": 365,
-    "wins": 177,
-    "losses": 180,
+    "graded": 368,
+    "wins": 178,
+    "losses": 182,
     "pushes": 8,
-    "ats": 0.4958,
-    "units": -19.11,
-    "clv": 0.41
+    "ats": 0.4944,
+    "units": -20.2,
+    "clv": 0.43
   }
 }
