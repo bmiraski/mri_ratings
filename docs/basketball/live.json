@@ -3,19 +3,19 @@
  "season": 2027,
  "week": null,
  "date": "2026-12-31",
- "updated": "2026-12-31T20:03:03Z",
- "updatedLabel": "3:03 PM ET",
+ "updated": "2026-12-31T20:08:06Z",
+ "updatedLabel": "3:08 PM ET",
  "games": {
   "373321": {
-   "status": "in_progress",
-   "label": "2nd 0:48",
-   "period": 2,
-   "clock": "0:48",
-   "home": 72,
-   "away": 83,
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
+   "home": 75,
+   "away": 85,
    "possession": null,
    "homeWinProbability": 0.0,
-   "upset": "Troy leads; the model gave them 14% before tip-off"
+   "upset": "Troy won; the model gave them 14% before tip-off"
   },
   "373330": {
    "status": "completed",
@@ -41,47 +41,47 @@
   },
   "373328": {
    "status": "in_progress",
-   "label": "Half",
-   "period": 1,
-   "clock": "00:00",
-   "home": 30,
-   "away": 38,
+   "label": "2nd 16:48",
+   "period": 2,
+   "clock": "16:48",
+   "home": 35,
+   "away": 40,
    "possession": null,
-   "homeWinProbability": 0.333,
-   "upset": null
+   "homeWinProbability": 0.439,
+   "upset": "North Carolina A&T leads; the model gave them 20% before tip-off"
   },
   "376269": {
    "status": "in_progress",
-   "label": "Half",
-   "period": 1,
-   "clock": "0:00",
-   "home": 35,
-   "away": 36,
+   "label": "2nd 17:07",
+   "period": 2,
+   "clock": "17:07",
+   "home": 39,
+   "away": 45,
    "possession": null,
-   "homeWinProbability": 0.703,
-   "upset": null
+   "homeWinProbability": 0.412,
+   "upset": "North Alabama leads; the model gave them 18% before tip-off"
   },
   "376274": {
    "status": "in_progress",
-   "label": "Half",
-   "period": 1,
-   "clock": "00:00",
-   "home": 48,
-   "away": 44,
+   "label": "2nd 16:35",
+   "period": 2,
+   "clock": "16:35",
+   "home": 58,
+   "away": 52,
    "possession": null,
-   "homeWinProbability": 0.836,
+   "homeWinProbability": 0.898,
    "upset": null
   },
   "376278": {
    "status": "in_progress",
-   "label": "Half",
-   "period": 1,
-   "clock": "00:00",
+   "label": "2nd 19:11",
+   "period": 2,
+   "clock": "19:11",
    "home": 31,
    "away": 41,
    "possession": null,
-   "homeWinProbability": 0.222,
-   "upset": null
+   "homeWinProbability": 0.211,
+   "upset": "Florida Gulf Coast leads; the model gave them 23% before tip-off"
   },
   "373317": {
    "status": "in_progress",
@@ -96,14 +96,14 @@
   },
   "373315": {
    "status": "in_progress",
-   "label": "2nd 18:28",
+   "label": "2nd 16:14",
    "period": 2,
-   "clock": "18:28",
-   "home": 36,
+   "clock": "16:14",
+   "home": 45,
    "away": 41,
    "possession": null,
-   "homeWinProbability": 0.678,
-   "upset": "UL Monroe leads; the model gave them 5% before tip-off"
+   "homeWinProbability": 0.949,
+   "upset": null
   },
   "373327": {
    "status": "in_progress",
@@ -125,6 +125,50 @@
    "away": 36,
    "possession": null,
    "homeWinProbability": 0.964,
+   "upset": null
+  },
+  "373319": {
+   "status": "in_progress",
+   "label": "1st 17:19",
+   "period": 1,
+   "clock": "17:19",
+   "home": 0,
+   "away": 7,
+   "possession": null,
+   "homeWinProbability": 0.333,
+   "upset": null
+  },
+  "373320": {
+   "status": "in_progress",
+   "label": "1st 16:59",
+   "period": 1,
+   "clock": "16:59",
+   "home": 4,
+   "away": 5,
+   "possession": null,
+   "homeWinProbability": 0.459,
+   "upset": null
+  },
+  "376279": {
+   "status": "in_progress",
+   "label": "1st 17:21",
+   "period": 1,
+   "clock": "17:21",
+   "home": 2,
+   "away": 4,
+   "possession": null,
+   "homeWinProbability": 0.659,
+   "upset": null
+  },
+  "376270": {
+   "status": "in_progress",
+   "label": "1st 16:26",
+   "period": 1,
+   "clock": "16:26",
+   "home": 3,
+   "away": 2,
+   "possession": null,
+   "homeWinProbability": 0.674,
    "upset": null
   }
  }
