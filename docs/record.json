@@ -6,26 +6,26 @@
   },
   "reconstructed": {
     "summary": {
-      "games": 805,
-      "accuracy": 0.723,
-      "mae": 12.67,
-      "priced": 805,
-      "modelMaePriced": 12.67,
-      "marketMae": 11.66,
-      "marketAccuracy": 0.7478,
-      "modelAccuracyPriced": 0.723,
-      "maeGap": 1.01,
+      "games": 808,
+      "accuracy": 0.7215,
+      "mae": 12.71,
+      "priced": 808,
+      "modelMaePriced": 12.71,
+      "marketMae": 11.69,
+      "marketAccuracy": 0.7463,
+      "modelAccuracyPriced": 0.7215,
+      "maeGap": 1.02,
       "maeGapError": 0.31,
-      "slope": 0.86,
+      "slope": 0.85,
       "marketSlope": 1.02,
       "bets": {
-        "count": 397,
-        "wins": 196,
-        "losses": 194,
+        "count": 399,
+        "wins": 197,
+        "losses": 195,
         "pushes": 7,
         "ats": 0.5026,
-        "units": -15.84,
-        "clv": 1.11
+        "units": -15.93,
+        "clv": 1.09
       }
     },
     "weeks": [
@@ -181,14 +181,14 @@
       },
       {
         "week": 16,
-        "games": 30,
+        "games": 33,
         "label": "Bowls",
-        "accuracy": 0.7333,
-        "mae": 15.15,
-        "marketMae": 12.95,
-        "bets": 17,
-        "record": "7-10",
-        "units": -3.64
+        "accuracy": 0.697,
+        "mae": 15.9,
+        "marketMae": 13.53,
+        "bets": 19,
+        "record": "8-11",
+        "units": -3.73
       }
     ],
     "bets": [
@@ -5924,6 +5924,21 @@
       },
       {
         "week": 16,
+        "home": "Auburn",
+        "away": "Louisville",
+        "side": "away",
+        "team": "Louisville",
+        "predicted": -1.5,
+        "open": 7.0,
+        "close": 14.0,
+        "edge": -8.5,
+        "actual": 44,
+        "result": "loss",
+        "units": -1.0,
+        "clv": -7.0
+      },
+      {
+        "week": 16,
         "home": "South Carolina",
         "away": "East Carolina",
         "side": "home",
@@ -6041,6 +6056,21 @@
         "result": "loss",
         "units": -1.0,
         "clv": -0.0
+      },
+      {
+        "week": 16,
+        "home": "Kentucky",
+        "away": "Penn State",
+        "side": "away",
+        "team": "Penn State",
+        "predicted": -1.5,
+        "open": 3.0,
+        "close": 2.5,
+        "edge": -4.5,
+        "actual": -7,
+        "result": "win",
+        "units": 0.909,
+        "clv": 0.5
       },
       {
         "week": 16,
@@ -13183,7 +13213,10 @@
         "week": 16
       },
       {
+        "actual": 44,
         "away": "Louisville",
+        "close": 14.0,
+        "clv": -6.5,
         "edge": -8.5,
         "game_id": 401874427,
         "home": "Auburn",
@@ -13194,8 +13227,10 @@
         "neutral": true,
         "open": 7.0,
         "predicted": -1.5,
+        "result": "loss",
         "side": "away",
         "taken": 7.5,
+        "units": -1.0,
         "week": 16
       },
       {
@@ -13415,7 +13450,10 @@
         "week": 16
       },
       {
+        "actual": -7,
         "away": "Penn State",
+        "close": 2.5,
+        "clv": 0.5,
         "edge": -4.5,
         "game_id": 401874428,
         "home": "Kentucky",
@@ -13426,8 +13464,10 @@
         "neutral": true,
         "open": 3.0,
         "predicted": -1.5,
+        "result": "win",
         "side": "away",
         "taken": 3.0,
+        "units": 0.909,
         "week": 16
       },
       {
@@ -13580,12 +13620,12 @@
     ],
     "logged": 374,
     "earlier": 48,
-    "graded": 368,
-    "wins": 178,
-    "losses": 182,
+    "graded": 370,
+    "wins": 179,
+    "losses": 183,
     "pushes": 8,
-    "ats": 0.4944,
-    "units": -20.2,
-    "clv": 0.43
+    "ats": 0.4945,
+    "units": -20.29,
+    "clv": 0.41
   }
 }

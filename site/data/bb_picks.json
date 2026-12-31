@@ -5176,7 +5176,12 @@
    "side": "away",
    "team": "Duke",
    "faded": "Georgia Tech",
-   "fadedRecord": "4-10"
+   "fadedRecord": "4-10",
+   "actual": -20.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -20.5,
+   "clv": 0.0
   },
   {
    "game_id": 378318,
@@ -5190,7 +5195,12 @@
    "side": "away",
    "team": "Davidson",
    "faded": "Duquesne",
-   "fadedRecord": "4-8"
+   "fadedRecord": "4-8",
+   "actual": -28.0,
+   "result": "win",
+   "units": 0.909,
+   "close": -3.5,
+   "clv": 0.0
   },
   {
    "game_id": 376251,
@@ -5204,7 +5214,12 @@
    "side": "away",
    "team": "St. John's",
    "faded": "Providence",
-   "fadedRecord": "4-10"
+   "fadedRecord": "4-10",
+   "actual": 21.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -2.5,
+   "clv": -1.0
   },
   {
    "game_id": 376242,
@@ -5218,7 +5233,12 @@
    "side": "away",
    "team": "Stetson",
    "faded": "Little Rock",
-   "fadedRecord": "4-8"
+   "fadedRecord": "4-8",
+   "actual": 2.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 7.5,
+   "clv": 1.0
   },
   {
    "game_id": 378310,
@@ -5232,7 +5252,12 @@
    "side": "home",
    "team": "Memphis",
    "faded": "East Carolina",
-   "fadedRecord": "3-8"
+   "fadedRecord": "3-8",
+   "actual": 16.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 17.5,
+   "clv": -1.0
   },
   {
    "game_id": 376240,
@@ -5246,7 +5271,12 @@
    "side": "away",
    "team": "Toledo",
    "faded": "Michigan",
-   "fadedRecord": "4-9"
+   "fadedRecord": "4-9",
+   "actual": 25.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 24.5,
+   "clv": 0.0
   },
   {
    "game_id": 376254,
@@ -5260,7 +5290,12 @@
    "side": "home",
    "team": "Purdue Fort Wayne",
    "faded": "Robert Morris",
-   "fadedRecord": "4-9"
+   "fadedRecord": "4-9",
+   "actual": -6.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 1.5,
+   "clv": 0.0
   },
   {
    "game_id": 376265,
@@ -5274,7 +5309,12 @@
    "side": "away",
    "team": "Milwaukee",
    "faded": "Detroit Mercy",
-   "fadedRecord": "3-7"
+   "fadedRecord": "3-7",
+   "actual": -6.0,
+   "result": "win",
+   "units": 0.909,
+   "close": -3.5,
+   "clv": 1.0
   },
   {
    "game_id": 376256,
@@ -5286,7 +5326,12 @@
    "loggedAt": "2026-12-30T15:57:04Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Youngstown State"
+   "team": "Youngstown State",
+   "actual": -3.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -2.5,
+   "clv": -1.0
   },
   {
    "game_id": 376247,
@@ -5298,7 +5343,12 @@
    "loggedAt": "2026-12-30T15:57:04Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Navy"
+   "team": "Navy",
+   "actual": 2.0,
+   "result": "win",
+   "units": 0.909,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 376247,
@@ -5312,7 +5362,12 @@
    "side": "away",
    "team": "Lafayette",
    "faded": "Navy",
-   "fadedRecord": "3-9"
+   "fadedRecord": "3-9",
+   "actual": 2.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 376253,
@@ -5326,7 +5381,12 @@
    "side": "away",
    "team": "Xavier",
    "faded": "Georgetown",
-   "fadedRecord": "4-9"
+   "fadedRecord": "4-9",
+   "actual": 2.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 0.0
   },
   {
    "game_id": 378311,
@@ -5340,7 +5400,114 @@
    "side": "away",
    "team": "Tulane",
    "faded": "UAB",
-   "fadedRecord": "4-9"
+   "fadedRecord": "4-9",
+   "actual": -1.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 4.5,
+   "clv": 0.0
+  },
+  {
+   "game_id": 378324,
+   "day": "2026-12-31",
+   "home": "Wichita State",
+   "away": "North Texas",
+   "predicted": 14.4,
+   "taken": 9.5,
+   "loggedAt": "2026-12-31T16:11:05Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Wichita State",
+   "faded": "North Texas",
+   "fadedRecord": "3-9"
+  },
+  {
+   "game_id": 376281,
+   "day": "2026-12-31",
+   "home": "West Florida",
+   "away": "Eastern Kentucky",
+   "predicted": -2.3,
+   "taken": 1.5,
+   "loggedAt": "2026-12-31T16:11:05Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Eastern Kentucky"
+  },
+  {
+   "game_id": 376276,
+   "day": "2026-12-31",
+   "home": "UC Riverside",
+   "away": "Cal Poly",
+   "predicted": -1.2,
+   "taken": 1.5,
+   "loggedAt": "2026-12-31T16:11:05Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Cal Poly"
+  },
+  {
+   "game_id": 373324,
+   "day": "2026-12-31",
+   "home": "Kennesaw State",
+   "away": "Western Kentucky",
+   "predicted": 1.1,
+   "taken": -2.5,
+   "loggedAt": "2026-12-31T16:11:05Z",
+   "strategy": "dog",
+   "side": "home",
+   "team": "Kennesaw State"
+  },
+  {
+   "game_id": 373322,
+   "day": "2026-12-31",
+   "home": "Eastern Illinois",
+   "away": "Southeast Missouri State",
+   "predicted": -2.5,
+   "taken": -4.5,
+   "loggedAt": "2026-12-31T16:11:05Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Eastern Illinois",
+   "faded": "Southeast Missouri State",
+   "fadedRecord": "3-8"
+  },
+  {
+   "game_id": 376275,
+   "day": "2026-12-31",
+   "home": "Cal State Fullerton",
+   "away": "UC San Diego",
+   "predicted": 7.4,
+   "taken": 6.5,
+   "loggedAt": "2026-12-31T16:11:05Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Cal State Fullerton",
+   "faded": "UC San Diego",
+   "fadedRecord": "2-8"
+  },
+  {
+   "game_id": 376272,
+   "day": "2026-12-31",
+   "home": "Creighton",
+   "away": "Marquette",
+   "predicted": -0.4,
+   "taken": 2.5,
+   "loggedAt": "2026-12-31T16:11:05Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Marquette"
+  },
+  {
+   "game_id": 373325,
+   "day": "2026-12-31",
+   "home": "Jacksonville State",
+   "away": "Middle Tennessee",
+   "predicted": -0.4,
+   "taken": 2.5,
+   "loggedAt": "2026-12-31T16:11:05Z",
+   "strategy": "dog",
+   "side": "away",
+   "team": "Middle Tennessee"
   }
  ]
 }

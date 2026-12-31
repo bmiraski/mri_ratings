@@ -1,1261 +1,9 @@
 {
   "bidStakes": true,
   "season": 2027,
-  "date": "2026-12-30",
-  "dateLabel": "Wednesday, December 30",
+  "date": "2026-12-31",
+  "dateLabel": "Thursday, December 31",
   "days": [
-    {
-      "date": "2026-12-30",
-      "label": "Wed, Dec 30",
-      "games": [
-        {
-          "id": 376240,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "12:00\u202fPM ET",
-          "sort": "1200",
-          "home": "Michigan",
-          "away": "Toledo",
-          "neutral": false,
-          "conferences": [
-            "Big Ten",
-            "MAC"
-          ],
-          "predicted": 27.0,
-          "homeWinProbability": 0.993,
-          "market": 24.5,
-          "open": 23.5,
-          "edge": 3.5,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Michigan"
-            ]
-          },
-          "stake": {
-            "side": "home",
-            "team": "Michigan",
-            "ifWin": 0.987,
-            "ifLose": 0.9468,
-            "swing": 0.0402,
-            "now": 0.9862
-          }
-        },
-        {
-          "id": 373304,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "1:00\u202fPM ET",
-          "sort": "1300",
-          "home": "Western Carolina",
-          "away": "Chattanooga",
-          "neutral": false,
-          "conferences": [
-            "SoCon"
-          ],
-          "predicted": 4.1,
-          "homeWinProbability": 0.644,
-          "market": 2.5,
-          "open": 3.5,
-          "edge": 0.6,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "Western Carolina",
-            "ifWin": 0.0738,
-            "ifLose": 0.0388,
-            "swing": 0.035,
-            "now": 0.0606
-          }
-        },
-        {
-          "id": 376239,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Nebraska",
-          "away": "New Haven",
-          "neutral": false,
-          "conferences": [
-            "Big Ten",
-            "NEC"
-          ],
-          "predicted": 41.8,
-          "homeWinProbability": 1.0,
-          "market": 37.5,
-          "open": 38.5,
-          "edge": 3.3,
-          "played": false,
-          "tracked": {}
-        },
-        {
-          "id": 376259,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Notre Dame",
-          "away": "Stanford",
-          "neutral": false,
-          "conferences": [
-            "ACC"
-          ],
-          "predicted": 5.0,
-          "homeWinProbability": 0.675,
-          "market": 5.5,
-          "open": 5.5,
-          "edge": -0.5,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "Notre Dame",
-            "ifWin": 0.4528,
-            "ifLose": 0.2349,
-            "swing": 0.2179,
-            "now": 0.3758
-          }
-        },
-        {
-          "id": 378309,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Rice",
-          "away": "Temple",
-          "neutral": false,
-          "conferences": [
-            "American"
-          ],
-          "predicted": -1.8,
-          "homeWinProbability": 0.434,
-          "market": -1.5,
-          "open": -1.5,
-          "edge": -0.3,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Temple",
-            "ifWin": 0.0162,
-            "ifLose": 0.0051,
-            "swing": 0.0111,
-            "now": 0.0114
-          }
-        },
-        {
-          "id": 376246,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Loyola Maryland",
-          "away": "Boston University",
-          "neutral": false,
-          "conferences": [
-            "Patriot"
-          ],
-          "predicted": -11.4,
-          "homeWinProbability": 0.15,
-          "market": -9.5,
-          "open": -10.5,
-          "edge": -0.9,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Boston University",
-            "ifWin": 0.2955,
-            "ifLose": 0.1587,
-            "swing": 0.1368,
-            "now": 0.2702
-          }
-        },
-        {
-          "id": 376245,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "2:00\u202fPM ET",
-          "sort": "1400",
-          "home": "Holy Cross",
-          "away": "Army",
-          "neutral": false,
-          "conferences": [
-            "Patriot"
-          ],
-          "predicted": -1.9,
-          "homeWinProbability": 0.433,
-          "market": -1.5,
-          "open": -3.5,
-          "edge": 1.6,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Army",
-            "ifWin": 0.0228,
-            "ifLose": 0.0046,
-            "swing": 0.0182,
-            "now": 0.0148
-          }
-        },
-        {
-          "id": 376244,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "4:00\u202fPM ET",
-          "sort": "1600",
-          "home": "Ohio State",
-          "away": "Oregon",
-          "neutral": false,
-          "conferences": [
-            "Big Ten"
-          ],
-          "predicted": 8.8,
-          "homeWinProbability": 0.788,
-          "market": 9.5,
-          "open": 9.5,
-          "edge": -0.7,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "Ohio State",
-            "ifWin": 0.7066,
-            "ifLose": 0.5008,
-            "swing": 0.2058,
-            "now": 0.657
-          }
-        },
-        {
-          "id": 376260,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "4:00\u202fPM ET",
-          "sort": "1600",
-          "home": "North Carolina",
-          "away": "California",
-          "neutral": false,
-          "conferences": [
-            "ACC"
-          ],
-          "predicted": 8.5,
-          "homeWinProbability": 0.779,
-          "market": 5.5,
-          "open": 5.5,
-          "edge": 3.0,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "North Carolina",
-            "ifWin": 0.7869,
-            "ifLose": 0.5915,
-            "swing": 0.1954,
-            "now": 0.7382
-          }
-        },
-        {
-          "id": 376252,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "4:00\u202fPM ET",
-          "sort": "1600",
-          "home": "DePaul",
-          "away": "Seton Hall",
-          "neutral": false,
-          "conferences": [
-            "Big East"
-          ],
-          "predicted": 1.2,
-          "homeWinProbability": 0.545,
-          "market": 5.5,
-          "open": 4.5,
-          "edge": -3.3,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "DePaul",
-            "ifWin": 0.393,
-            "ifLose": 0.1685,
-            "swing": 0.2245,
-            "now": 0.2894
-          }
-        },
-        {
-          "id": 376247,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "4:00\u202fPM ET",
-          "sort": "1600",
-          "home": "Navy",
-          "away": "Lafayette",
-          "neutral": false,
-          "conferences": [
-            "Patriot"
-          ],
-          "predicted": 2.8,
-          "homeWinProbability": 0.602,
-          "market": -1.5,
-          "open": 1.5,
-          "edge": 1.3,
-          "played": false,
-          "tracked": {
-            "dog": "Navy",
-            "fade": [
-              "Navy"
-            ]
-          },
-          "stake": {
-            "side": "away",
-            "team": "Lafayette",
-            "ifWin": 0.0447,
-            "ifLose": 0.0169,
-            "swing": 0.0278,
-            "now": 0.0286
-          }
-        },
-        {
-          "id": 376241,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "4:30\u202fPM ET",
-          "sort": "1630",
-          "home": "Lehigh",
-          "away": "American University",
-          "neutral": false,
-          "conferences": [
-            "Patriot"
-          ],
-          "predicted": -3.0,
-          "homeWinProbability": 0.394,
-          "market": -1.5,
-          "open": -3.5,
-          "edge": 0.5,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "American University",
-            "ifWin": 0.2709,
-            "ifLose": 0.1649,
-            "swing": 0.106,
-            "now": 0.228
-          }
-        },
-        {
-          "id": 376251,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "6:00\u202fPM ET",
-          "sort": "1800",
-          "home": "Providence",
-          "away": "St. John's",
-          "neutral": false,
-          "conferences": [
-            "Big East"
-          ],
-          "predicted": -9.7,
-          "homeWinProbability": 0.189,
-          "market": -3.5,
-          "open": -3.5,
-          "edge": -6.2,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Providence"
-            ]
-          },
-          "stake": {
-            "side": "home",
-            "team": "Providence",
-            "ifWin": 0.6397,
-            "ifLose": 0.3328,
-            "swing": 0.3069,
-            "now": 0.4018
-          }
-        },
-        {
-          "id": 376243,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "6:00\u202fPM ET",
-          "sort": "1800",
-          "home": "Purdue",
-          "away": "USC",
-          "neutral": false,
-          "conferences": [
-            "Big Ten"
-          ],
-          "predicted": 0.1,
-          "homeWinProbability": 0.505,
-          "market": 2.5,
-          "open": 2.5,
-          "edge": -2.4,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "Purdue",
-            "ifWin": 0.9468,
-            "ifLose": 0.8205,
-            "swing": 0.1263,
-            "now": 0.8846
-          }
-        },
-        {
-          "id": 373288,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "6:00\u202fPM ET",
-          "sort": "1800",
-          "home": "Massachusetts",
-          "away": "Akron",
-          "neutral": false,
-          "conferences": [
-            "MAC"
-          ],
-          "predicted": -9.5,
-          "homeWinProbability": 0.194,
-          "market": -3.5,
-          "open": -3.5,
-          "edge": -6.0,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Akron",
-            "ifWin": 0.3862,
-            "ifLose": 0.2663,
-            "swing": 0.1199,
-            "now": 0.3572
-          }
-        },
-        {
-          "id": 373303,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "6:00\u202fPM ET",
-          "sort": "1800",
-          "home": "Wofford",
-          "away": "Tennessee Tech",
-          "neutral": false,
-          "conferences": [
-            "SoCon"
-          ],
-          "predicted": -9.1,
-          "homeWinProbability": 0.205,
-          "market": -11.5,
-          "open": -9.5,
-          "edge": 0.4,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Tennessee Tech",
-            "ifWin": 0.3638,
-            "ifLose": 0.253,
-            "swing": 0.1108,
-            "now": 0.338
-          }
-        },
-        {
-          "id": 373305,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "6:00\u202fPM ET",
-          "sort": "1800",
-          "home": "VMI",
-          "away": "Furman",
-          "neutral": false,
-          "conferences": [
-            "SoCon"
-          ],
-          "predicted": -12.2,
-          "homeWinProbability": 0.133,
-          "market": -6.5,
-          "open": -7.5,
-          "edge": -4.7,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Furman",
-            "ifWin": 0.3024,
-            "ifLose": 0.1856,
-            "swing": 0.1168,
-            "now": 0.2836
-          }
-        },
-        {
-          "id": 373306,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "6:00\u202fPM ET",
-          "sort": "1800",
-          "home": "Mercer",
-          "away": "East Tennessee State",
-          "neutral": false,
-          "conferences": [
-            "SoCon"
-          ],
-          "predicted": 1.9,
-          "homeWinProbability": 0.57,
-          "market": 1.5,
-          "open": -1.5,
-          "edge": 3.4,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "East Tennessee State",
-            "ifWin": 0.1146,
-            "ifLose": 0.0614,
-            "swing": 0.0532,
-            "now": 0.085
-          }
-        },
-        {
-          "id": 376256,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "6:00\u202fPM ET",
-          "sort": "1800",
-          "home": "Youngstown State",
-          "away": "Northern Illinois",
-          "neutral": false,
-          "conferences": [
-            "Horizon"
-          ],
-          "predicted": 0.3,
-          "homeWinProbability": 0.51,
-          "market": -1.5,
-          "open": -1.5,
-          "edge": 1.8,
-          "played": false,
-          "tracked": {
-            "dog": "Youngstown State"
-          },
-          "stake": {
-            "side": "away",
-            "team": "Northern Illinois",
-            "ifWin": 0.1514,
-            "ifLose": 0.0847,
-            "swing": 0.0667,
-            "now": 0.1178
-          }
-        },
-        {
-          "id": 378313,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Fordham",
-          "away": "Saint Louis",
-          "neutral": false,
-          "conferences": [
-            "A-10"
-          ],
-          "predicted": -6.4,
-          "homeWinProbability": 0.279,
-          "market": -5.5,
-          "open": -5.5,
-          "edge": -0.9,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Saint Louis",
-            "ifWin": 0.2697,
-            "ifLose": 0.1553,
-            "swing": 0.1144,
-            "now": 0.2336
-          }
-        },
-        {
-          "id": 378314,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "George Mason",
-          "away": "Richmond",
-          "neutral": false,
-          "conferences": [
-            "A-10"
-          ],
-          "predicted": 9.6,
-          "homeWinProbability": 0.809,
-          "market": 8.5,
-          "open": 8.5,
-          "edge": 1.1,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "George Mason",
-            "ifWin": 0.124,
-            "ifLose": 0.0461,
-            "swing": 0.0779,
-            "now": 0.1068
-          }
-        },
-        {
-          "id": 378318,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Duquesne",
-          "away": "Davidson",
-          "neutral": false,
-          "conferences": [
-            "A-10"
-          ],
-          "predicted": -9.2,
-          "homeWinProbability": 0.2,
-          "market": -3.5,
-          "open": -2.5,
-          "edge": -6.7,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Duquesne"
-            ]
-          },
-          "stake": {
-            "side": "away",
-            "team": "Davidson",
-            "ifWin": 0.0856,
-            "ifLose": 0.0375,
-            "swing": 0.0481,
-            "now": 0.0746
-          }
-        },
-        {
-          "id": 376264,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Cleveland State",
-          "away": "Wright State",
-          "neutral": false,
-          "conferences": [
-            "Horizon"
-          ],
-          "predicted": -15.6,
-          "homeWinProbability": 0.079,
-          "market": -11.5,
-          "open": -10.5,
-          "edge": -5.1,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Wright State",
-            "ifWin": 0.5837,
-            "ifLose": 0.4541,
-            "swing": 0.1296,
-            "now": 0.569
-          }
-        },
-        {
-          "id": 378316,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Dayton",
-          "away": "La Salle",
-          "neutral": false,
-          "conferences": [
-            "A-10"
-          ],
-          "predicted": 12.8,
-          "homeWinProbability": 0.878,
-          "market": 10.5,
-          "open": 10.5,
-          "edge": 2.3,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "Dayton",
-            "ifWin": 0.0281,
-            "ifLose": 0.0221,
-            "swing": 0.006,
-            "now": 0.0272
-          }
-        },
-        {
-          "id": 378315,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Saint Joseph's",
-          "away": "Rhode Island",
-          "neutral": false,
-          "conferences": [
-            "A-10"
-          ],
-          "predicted": 4.5,
-          "homeWinProbability": 0.658,
-          "market": 6.5,
-          "open": 6.5,
-          "edge": -2.0,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "Saint Joseph's",
-            "ifWin": 0.0334,
-            "ifLose": 0.012,
-            "swing": 0.0214,
-            "now": 0.0256
-          }
-        },
-        {
-          "id": 376250,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Bucknell",
-          "away": "Colgate",
-          "neutral": false,
-          "conferences": [
-            "Patriot"
-          ],
-          "predicted": -9.7,
-          "homeWinProbability": 0.19,
-          "market": -2.5,
-          "open": -3.5,
-          "edge": -6.2,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Colgate",
-            "ifWin": 0.391,
-            "ifLose": 0.2518,
-            "swing": 0.1392,
-            "now": 0.3594
-          }
-        },
-        {
-          "id": 376266,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Oakland",
-          "away": "Green Bay",
-          "neutral": false,
-          "conferences": [
-            "Horizon"
-          ],
-          "predicted": 0.2,
-          "homeWinProbability": 0.506,
-          "market": 2.5,
-          "open": 2.5,
-          "edge": -2.3,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Green Bay",
-            "ifWin": 0.1073,
-            "ifLose": 0.0488,
-            "swing": 0.0585,
-            "now": 0.0774
-          }
-        },
-        {
-          "id": 376255,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Northern Kentucky",
-          "away": "IU Indianapolis",
-          "neutral": false,
-          "conferences": [
-            "Horizon"
-          ],
-          "predicted": 4.1,
-          "homeWinProbability": 0.646,
-          "market": 2.5,
-          "open": 2.5,
-          "edge": 1.6,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "IU Indianapolis",
-            "ifWin": 0.0442,
-            "ifLose": 0.0155,
-            "swing": 0.0287,
-            "now": 0.0264
-          }
-        },
-        {
-          "id": 376254,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Purdue Fort Wayne",
-          "away": "Robert Morris",
-          "neutral": false,
-          "conferences": [
-            "Horizon"
-          ],
-          "predicted": 4.0,
-          "homeWinProbability": 0.643,
-          "market": 1.5,
-          "open": 1.5,
-          "edge": 2.5,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Robert Morris"
-            ]
-          },
-          "stake": {
-            "side": "home",
-            "team": "Purdue Fort Wayne",
-            "ifWin": 0.0286,
-            "ifLose": 0.0076,
-            "swing": 0.021,
-            "now": 0.0208
-          }
-        },
-        {
-          "id": 376265,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "Detroit Mercy",
-          "away": "Milwaukee",
-          "neutral": false,
-          "conferences": [
-            "Horizon"
-          ],
-          "predicted": -2.4,
-          "homeWinProbability": 0.412,
-          "market": -2.5,
-          "open": -4.5,
-          "edge": 2.1,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Detroit Mercy"
-            ]
-          },
-          "stake": {
-            "side": "away",
-            "team": "Milwaukee",
-            "ifWin": 0.0282,
-            "ifLose": 0.0079,
-            "swing": 0.0203,
-            "now": 0.0194
-          }
-        },
-        {
-          "id": 373307,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:00\u202fPM ET",
-          "sort": "1900",
-          "home": "UNC Greensboro",
-          "away": "The Citadel",
-          "neutral": false,
-          "conferences": [
-            "SoCon"
-          ],
-          "predicted": 7.0,
-          "homeWinProbability": 0.738,
-          "market": 7.5,
-          "open": 6.5,
-          "edge": 0.5,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "UNC Greensboro",
-            "ifWin": 0.0114,
-            "ifLose": 0.0036,
-            "swing": 0.0078,
-            "now": 0.0092
-          }
-        },
-        {
-          "id": 376258,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:30\u202fPM ET",
-          "sort": "1930",
-          "home": "Georgia Tech",
-          "away": "Duke",
-          "neutral": false,
-          "conferences": [
-            "ACC"
-          ],
-          "predicted": -27.2,
-          "homeWinProbability": 0.007,
-          "market": -20.5,
-          "open": -19.5,
-          "edge": -7.7,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Georgia Tech"
-            ]
-          },
-          "stake": {
-            "side": "away",
-            "team": "Duke",
-            "ifWin": 0.9998,
-            "ifLose": 1.0,
-            "swing": -0.0002,
-            "now": 0.9998
-          }
-        },
-        {
-          "id": 378311,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "7:30\u202fPM ET",
-          "sort": "1930",
-          "home": "UAB",
-          "away": "Tulane",
-          "neutral": false,
-          "conferences": [
-            "American"
-          ],
-          "predicted": 4.5,
-          "homeWinProbability": 0.658,
-          "market": 4.5,
-          "open": 4.5,
-          "edge": -0.0,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "UAB"
-            ]
-          },
-          "stake": {
-            "side": "away",
-            "team": "Tulane",
-            "ifWin": 0.0027,
-            "ifLose": 0.0003,
-            "swing": 0.0024
-          }
-        },
-        {
-          "id": 376257,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "8:00\u202fPM ET",
-          "sort": "2000",
-          "home": "Virginia Tech",
-          "away": "Louisville",
-          "neutral": false,
-          "conferences": [
-            "ACC"
-          ],
-          "predicted": -3.6,
-          "homeWinProbability": 0.373,
-          "market": -1.5,
-          "open": -1.5,
-          "edge": -2.1,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "Virginia Tech",
-            "ifWin": 0.5843,
-            "ifLose": 0.3138,
-            "swing": 0.2705,
-            "now": 0.4178
-          }
-        },
-        {
-          "id": 378312,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "8:00\u202fPM ET",
-          "sort": "2000",
-          "home": "St. Bonaventure",
-          "away": "VCU",
-          "neutral": false,
-          "conferences": [
-            "A-10"
-          ],
-          "predicted": -10.4,
-          "homeWinProbability": 0.172,
-          "market": -6.5,
-          "open": -6.5,
-          "edge": -3.9,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "VCU",
-            "ifWin": 0.3662,
-            "ifLose": 0.2509,
-            "swing": 0.1153,
-            "now": 0.34
-          }
-        },
-        {
-          "id": 376249,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "8:00\u202fPM ET",
-          "sort": "2000",
-          "home": "Wisconsin",
-          "away": "Colorado State",
-          "neutral": false,
-          "conferences": [
-            "Big Ten",
-            "Pac-12"
-          ],
-          "predicted": 10.4,
-          "homeWinProbability": 0.828,
-          "market": 10.5,
-          "open": 9.5,
-          "edge": 0.9,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "Wisconsin",
-            "ifWin": 0.6304,
-            "ifLose": 0.3848,
-            "swing": 0.2456,
-            "now": 0.5788
-          }
-        },
-        {
-          "id": 376253,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "8:00\u202fPM ET",
-          "sort": "2000",
-          "home": "Georgetown",
-          "away": "Xavier",
-          "neutral": false,
-          "conferences": [
-            "Big East"
-          ],
-          "predicted": -4.3,
-          "homeWinProbability": 0.349,
-          "market": -1.5,
-          "open": -3.5,
-          "edge": -0.8,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Georgetown"
-            ]
-          },
-          "stake": {
-            "side": "away",
-            "team": "Xavier",
-            "ifWin": 0.6476,
-            "ifLose": 0.4517,
-            "swing": 0.1959,
-            "now": 0.5746
-          }
-        },
-        {
-          "id": 378317,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "8:00\u202fPM ET",
-          "sort": "2000",
-          "home": "Loyola Chicago",
-          "away": "George Washington",
-          "neutral": false,
-          "conferences": [
-            "A-10"
-          ],
-          "predicted": -6.9,
-          "homeWinProbability": 0.266,
-          "market": -4.5,
-          "open": -3.5,
-          "edge": -3.4,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "George Washington",
-            "ifWin": 0.2542,
-            "ifLose": 0.1307,
-            "swing": 0.1235,
-            "now": 0.216
-          }
-        },
-        {
-          "id": 378308,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "8:00\u202fPM ET",
-          "sort": "2000",
-          "home": "Tulsa",
-          "away": "South Florida",
-          "neutral": false,
-          "conferences": [
-            "American"
-          ],
-          "predicted": 1.5,
-          "homeWinProbability": 0.553,
-          "market": 3.5,
-          "open": 4.5,
-          "edge": -3.0,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "South Florida",
-            "ifWin": 0.2754,
-            "ifLose": 0.1465,
-            "swing": 0.1289,
-            "now": 0.2052
-          }
-        },
-        {
-          "id": 376242,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "8:00\u202fPM ET",
-          "sort": "2000",
-          "home": "Little Rock",
-          "away": "Stetson",
-          "neutral": false,
-          "conferences": [
-            "ASUN",
-            "UAC"
-          ],
-          "predicted": 2.5,
-          "homeWinProbability": 0.589,
-          "market": 8.5,
-          "open": 7.5,
-          "edge": -5.0,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "Little Rock"
-            ]
-          },
-          "stake": {
-            "side": "away",
-            "team": "Stetson",
-            "ifWin": 0.0826,
-            "ifLose": 0.0415,
-            "swing": 0.0411,
-            "now": 0.0592
-          }
-        },
-        {
-          "id": 373308,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "9:00\u202fPM ET",
-          "sort": "2100",
-          "home": "UT Martin",
-          "away": "Morehead State",
-          "neutral": false,
-          "conferences": [
-            "OVC"
-          ],
-          "predicted": 8.2,
-          "homeWinProbability": 0.772,
-          "market": 10.5,
-          "open": 11.5,
-          "edge": -3.3,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "home",
-            "team": "UT Martin",
-            "ifWin": 0.2632,
-            "ifLose": 0.151,
-            "swing": 0.1122,
-            "now": 0.2348
-          }
-        },
-        {
-          "id": 373309,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "9:00\u202fPM ET",
-          "sort": "2100",
-          "home": "SIU Edwardsville",
-          "away": "Lindenwood",
-          "neutral": false,
-          "conferences": [
-            "OVC"
-          ],
-          "predicted": 3.7,
-          "homeWinProbability": 0.632,
-          "market": 5.5,
-          "open": 6.5,
-          "edge": -2.8,
-          "played": false,
-          "tracked": {},
-          "stake": {
-            "side": "away",
-            "team": "Lindenwood",
-            "ifWin": 0.1743,
-            "ifLose": 0.0732,
-            "swing": 0.1011,
-            "now": 0.1124
-          }
-        },
-        {
-          "id": 378310,
-          "date": "2026-12-30",
-          "dateLabel": "Wed, Dec 30",
-          "time": "9:30\u202fPM ET",
-          "sort": "2130",
-          "home": "Memphis",
-          "away": "East Carolina",
-          "neutral": false,
-          "conferences": [
-            "American"
-          ],
-          "predicted": 23.9,
-          "homeWinProbability": 0.985,
-          "market": 18.5,
-          "open": 19.5,
-          "edge": 4.4,
-          "played": false,
-          "tracked": {
-            "fade": [
-              "East Carolina"
-            ]
-          },
-          "stake": {
-            "side": "home",
-            "team": "Memphis",
-            "ifWin": 0.2894,
-            "ifLose": 0.1447,
-            "swing": 0.1447,
-            "now": 0.2848
-          }
-        }
-      ]
-    },
     {
       "date": "2026-12-31",
       "label": "Thu, Dec 31",
@@ -1273,19 +21,19 @@
             "Sun Belt"
           ],
           "predicted": 11.8,
-          "homeWinProbability": 0.857,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.858,
+          "market": 7.5,
+          "open": 9.5,
+          "edge": 2.3,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "App State",
-            "ifWin": 0.1787,
-            "ifLose": 0.0721,
-            "swing": 0.1066,
-            "now": 0.1592
+            "ifWin": 0.1845,
+            "ifLose": 0.0835,
+            "swing": 0.101,
+            "now": 0.1666
           }
         },
         {
@@ -1300,19 +48,19 @@
           "conferences": [
             "CAA"
           ],
-          "predicted": 8.7,
-          "homeWinProbability": 0.786,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 8.8,
+          "homeWinProbability": 0.788,
+          "market": 7.5,
+          "open": 7.5,
+          "edge": 1.3,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Stony Brook",
-            "ifWin": 0.0988,
-            "ifLose": 0.057,
-            "swing": 0.0418,
+            "ifWin": 0.1016,
+            "ifLose": 0.0484,
+            "swing": 0.0532,
             "now": 0.0884
           }
         },
@@ -1329,19 +77,19 @@
             "Sun Belt"
           ],
           "predicted": 8.0,
-          "homeWinProbability": 0.768,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.767,
+          "market": 7.5,
+          "open": 7.5,
+          "edge": 0.5,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Georgia State",
-            "ifWin": 0.0568,
-            "ifLose": 0.0136,
-            "swing": 0.0432,
-            "now": 0.0454
+            "ifWin": 0.0453,
+            "ifLose": 0.015,
+            "swing": 0.0303,
+            "now": 0.0372
           }
         },
         {
@@ -1356,20 +104,20 @@
           "conferences": [
             "CAA"
           ],
-          "predicted": 10.5,
-          "homeWinProbability": 0.829,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 10.4,
+          "homeWinProbability": 0.828,
+          "market": 7.5,
+          "open": 8.5,
+          "edge": 1.9,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "UNC Wilmington",
-            "ifWin": 0.3893,
-            "ifLose": 0.2467,
-            "swing": 0.1426,
-            "now": 0.3588
+            "ifWin": 0.4008,
+            "ifLose": 0.2495,
+            "swing": 0.1513,
+            "now": 0.3696
           }
         },
         {
@@ -1386,18 +134,18 @@
           ],
           "predicted": 2.5,
           "homeWinProbability": 0.591,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 2.5,
+          "open": 2.5,
+          "edge": 0.0,
           "played": false,
           "tracked": {},
           "stake": {
-            "side": "home",
-            "team": "James Madison",
-            "ifWin": 0.2843,
-            "ifLose": 0.1418,
-            "swing": 0.1425,
-            "now": 0.2236
+            "side": "away",
+            "team": "Arkansas State",
+            "ifWin": 0.3094,
+            "ifLose": 0.1785,
+            "swing": 0.1309,
+            "now": 0.235
           }
         },
         {
@@ -1413,20 +161,20 @@
             "ASUN",
             "UAC"
           ],
-          "predicted": 8.0,
-          "homeWinProbability": 0.767,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 8.1,
+          "homeWinProbability": 0.768,
+          "market": 6.5,
+          "open": 7.5,
+          "edge": 0.6,
           "played": false,
           "tracked": {},
           "stake": {
-            "side": "away",
-            "team": "Florida Gulf Coast",
-            "ifWin": 0.2709,
-            "ifLose": 0.1607,
-            "swing": 0.1102,
-            "now": 0.1894
+            "side": "home",
+            "team": "Central Arkansas",
+            "ifWin": 0.4817,
+            "ifLose": 0.3535,
+            "swing": 0.1282,
+            "now": 0.4464
           }
         },
         {
@@ -1441,20 +189,20 @@
           "conferences": [
             "CAA"
           ],
-          "predicted": 8.0,
-          "homeWinProbability": 0.766,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 7.9,
+          "homeWinProbability": 0.765,
+          "market": 10.5,
+          "open": 9.5,
+          "edge": -1.6,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "William & Mary",
-            "ifWin": 0.1287,
-            "ifLose": 0.0573,
-            "swing": 0.0714,
-            "now": 0.1088
+            "ifWin": 0.1197,
+            "ifLose": 0.0513,
+            "swing": 0.0684,
+            "now": 0.1018
           }
         },
         {
@@ -1469,20 +217,20 @@
           "conferences": [
             "Sun Belt"
           ],
-          "predicted": 18.4,
-          "homeWinProbability": 0.953,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 18.3,
+          "homeWinProbability": 0.952,
+          "market": 13.5,
+          "open": 14.5,
+          "edge": 3.8,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Old Dominion",
-            "ifWin": 0.11,
-            "ifLose": 0.0458,
+            "ifWin": 0.1062,
+            "ifLose": 0.042,
             "swing": 0.0642,
-            "now": 0.1052
+            "now": 0.1016
           }
         },
         {
@@ -1499,19 +247,19 @@
             "UAC"
           ],
           "predicted": 7.2,
-          "homeWinProbability": 0.744,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.745,
+          "market": 7.5,
+          "open": 6.5,
+          "edge": 0.7,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Queens University",
-            "ifWin": 0.3737,
-            "ifLose": 0.2677,
-            "swing": 0.106,
-            "now": 0.3432
+            "ifWin": 0.3792,
+            "ifLose": 0.273,
+            "swing": 0.1062,
+            "now": 0.3494
           }
         },
         {
@@ -1527,19 +275,19 @@
             "CAA"
           ],
           "predicted": 9.3,
-          "homeWinProbability": 0.8,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.801,
+          "market": 5.5,
+          "open": 7.5,
+          "edge": 1.8,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Elon",
-            "ifWin": 0.0474,
-            "ifLose": 0.0259,
-            "swing": 0.0215,
-            "now": 0.0424
+            "ifWin": 0.0525,
+            "ifLose": 0.0211,
+            "swing": 0.0314,
+            "now": 0.0448
           }
         },
         {
@@ -1555,20 +303,20 @@
             "ASUN",
             "UAC"
           ],
-          "predicted": 10.2,
-          "homeWinProbability": 0.824,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 10.3,
+          "homeWinProbability": 0.825,
+          "market": 5.5,
+          "open": 5.5,
+          "edge": 4.8,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Bellarmine",
-            "ifWin": 0.1617,
-            "ifLose": 0.0981,
-            "swing": 0.0636,
-            "now": 0.1486
+            "ifWin": 0.1578,
+            "ifLose": 0.1166,
+            "swing": 0.0412,
+            "now": 0.1488
           }
         },
         {
@@ -1583,20 +331,20 @@
           "conferences": [
             "Sun Belt"
           ],
-          "predicted": -0.2,
-          "homeWinProbability": 0.494,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -0.1,
+          "homeWinProbability": 0.495,
+          "market": -1.5,
+          "open": -1.5,
+          "edge": 1.4,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "away",
             "team": "Louisiana Tech",
-            "ifWin": 0.0872,
-            "ifLose": 0.0263,
-            "swing": 0.0609,
-            "now": 0.0572
+            "ifWin": 0.0831,
+            "ifLose": 0.0334,
+            "swing": 0.0497,
+            "now": 0.0584
           }
         },
         {
@@ -1612,20 +360,20 @@
             "ASUN",
             "UAC"
           ],
-          "predicted": 4.0,
-          "homeWinProbability": 0.643,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 4.1,
+          "homeWinProbability": 0.645,
+          "market": 3.5,
+          "open": 5.5,
+          "edge": -1.4,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "away",
             "team": "Jacksonville",
-            "ifWin": 0.1169,
-            "ifLose": 0.0597,
-            "swing": 0.0572,
-            "now": 0.0814
+            "ifWin": 0.1305,
+            "ifLose": 0.0639,
+            "swing": 0.0666,
+            "now": 0.0894
           }
         },
         {
@@ -1643,18 +391,18 @@
           ],
           "predicted": 6.8,
           "homeWinProbability": 0.731,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 5.5,
+          "open": 6.5,
+          "edge": 0.3,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Lipscomb",
-            "ifWin": 0.1177,
-            "ifLose": 0.0632,
-            "swing": 0.0545,
-            "now": 0.102
+            "ifWin": 0.1159,
+            "ifLose": 0.0516,
+            "swing": 0.0643,
+            "now": 0.0972
           }
         },
         {
@@ -1669,20 +417,20 @@
           "conferences": [
             "Sun Belt"
           ],
-          "predicted": 2.7,
-          "homeWinProbability": 0.596,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 2.6,
+          "homeWinProbability": 0.594,
+          "market": 1.5,
+          "open": 2.5,
+          "edge": 0.1,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "away",
             "team": "Louisiana",
-            "ifWin": 0.0142,
-            "ifLose": 0.0035,
-            "swing": 0.0107,
-            "now": 0.008
+            "ifWin": 0.0099,
+            "ifLose": 0.0017,
+            "swing": 0.0082,
+            "now": 0.0052
           }
         },
         {
@@ -1698,19 +446,19 @@
             "CUSA"
           ],
           "predicted": 15.3,
-          "homeWinProbability": 0.917,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.918,
+          "market": 14.5,
+          "open": 14.5,
+          "edge": 0.8,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Sam Houston",
-            "ifWin": 0.1539,
-            "ifLose": 0.0655,
-            "swing": 0.0884,
-            "now": 0.1434
+            "ifWin": 0.1484,
+            "ifLose": 0.049,
+            "swing": 0.0994,
+            "now": 0.1358
           }
         },
         {
@@ -1725,20 +473,20 @@
           "conferences": [
             "Big Sky"
           ],
-          "predicted": 6.4,
-          "homeWinProbability": 0.721,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 6.6,
+          "homeWinProbability": 0.724,
+          "market": 7.5,
+          "open": 6.5,
+          "edge": 0.1,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Montana State",
-            "ifWin": 0.4014,
-            "ifLose": 0.262,
-            "swing": 0.1394,
-            "now": 0.3592
+            "ifWin": 0.4001,
+            "ifLose": 0.2736,
+            "swing": 0.1265,
+            "now": 0.36
           }
         },
         {
@@ -1753,20 +501,20 @@
           "conferences": [
             "CAA"
           ],
-          "predicted": 9.2,
-          "homeWinProbability": 0.8,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 9.5,
+          "homeWinProbability": 0.805,
+          "market": 7.5,
+          "open": 7.5,
+          "edge": 2.0,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Charleston",
-            "ifWin": 0.1524,
-            "ifLose": 0.0826,
-            "swing": 0.0698,
-            "now": 0.136
+            "ifWin": 0.1482,
+            "ifLose": 0.079,
+            "swing": 0.0692,
+            "now": 0.1316
           }
         },
         {
@@ -1781,20 +529,20 @@
           "conferences": [
             "Sun Belt"
           ],
-          "predicted": 8.4,
-          "homeWinProbability": 0.777,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 8.5,
+          "homeWinProbability": 0.781,
+          "market": 8.5,
+          "open": 8.5,
+          "edge": 0.0,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Marshall",
-            "ifWin": 0.1297,
-            "ifLose": 0.047,
-            "swing": 0.0827,
-            "now": 0.1086
+            "ifWin": 0.1329,
+            "ifLose": 0.0566,
+            "swing": 0.0763,
+            "now": 0.1146
           }
         },
         {
@@ -1809,20 +557,20 @@
           "conferences": [
             "Big West"
           ],
-          "predicted": 8.1,
+          "predicted": 8.2,
           "homeWinProbability": 0.771,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 6.5,
+          "open": 5.5,
+          "edge": 2.7,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Utah Valley",
-            "ifWin": 0.0826,
-            "ifLose": 0.0224,
-            "swing": 0.0602,
-            "now": 0.0676
+            "ifWin": 0.0817,
+            "ifLose": 0.0231,
+            "swing": 0.0586,
+            "now": 0.066
           }
         },
         {
@@ -1837,20 +585,20 @@
           "conferences": [
             "CUSA"
           ],
-          "predicted": 1.9,
-          "homeWinProbability": 0.569,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 2.0,
+          "homeWinProbability": 0.574,
+          "market": 2.5,
+          "open": 3.5,
+          "edge": -1.5,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "away",
             "team": "Florida International",
-            "ifWin": 0.096,
-            "ifLose": 0.0406,
-            "swing": 0.0554,
-            "now": 0.0646
+            "ifWin": 0.1025,
+            "ifLose": 0.0365,
+            "swing": 0.066,
+            "now": 0.0652
           }
         },
         {
@@ -1866,19 +614,19 @@
             "Big West"
           ],
           "predicted": -3.4,
-          "homeWinProbability": 0.379,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.377,
+          "market": -1.5,
+          "open": -1.5,
+          "edge": -1.9,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "away",
             "team": "Cal State Northridge",
-            "ifWin": 0.0571,
-            "ifLose": 0.0236,
-            "swing": 0.0335,
-            "now": 0.0438
+            "ifWin": 0.0645,
+            "ifLose": 0.0253,
+            "swing": 0.0392,
+            "now": 0.0484
           }
         },
         {
@@ -1894,19 +642,19 @@
             "Big Sky"
           ],
           "predicted": -3.9,
-          "homeWinProbability": 0.362,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.363,
+          "market": -4.5,
+          "open": -2.5,
+          "edge": -1.4,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "away",
             "team": "Northern Arizona",
-            "ifWin": 0.0501,
-            "ifLose": 0.0211,
-            "swing": 0.029,
-            "now": 0.0388
+            "ifWin": 0.0469,
+            "ifLose": 0.0185,
+            "swing": 0.0284,
+            "now": 0.0362
           }
         },
         {
@@ -1922,20 +670,20 @@
             "ASUN",
             "UAC"
           ],
-          "predicted": 3.9,
-          "homeWinProbability": 0.639,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 4.0,
+          "homeWinProbability": 0.641,
+          "market": 6.5,
+          "open": 6.5,
+          "edge": -2.5,
           "played": false,
           "tracked": {},
           "stake": {
-            "side": "home",
-            "team": "Abilene Christian",
-            "ifWin": 0.1022,
-            "ifLose": 0.0473,
-            "swing": 0.0549,
-            "now": 0.0816
+            "side": "away",
+            "team": "North Florida",
+            "ifWin": 0.0851,
+            "ifLose": 0.0429,
+            "swing": 0.0422,
+            "now": 0.0586
           }
         },
         {
@@ -1951,20 +699,22 @@
             "ASUN",
             "UAC"
           ],
-          "predicted": -2.2,
-          "homeWinProbability": 0.422,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -2.3,
+          "homeWinProbability": 0.416,
+          "market": 1.5,
+          "open": 1.5,
+          "edge": -3.8,
           "played": false,
-          "tracked": {},
+          "tracked": {
+            "dog": "Eastern Kentucky"
+          },
           "stake": {
             "side": "away",
             "team": "Eastern Kentucky",
-            "ifWin": 0.0498,
-            "ifLose": 0.0298,
-            "swing": 0.02,
-            "now": 0.0412
+            "ifWin": 0.0612,
+            "ifLose": 0.0297,
+            "swing": 0.0315,
+            "now": 0.0476
           }
         },
         {
@@ -1979,20 +729,24 @@
           "conferences": [
             "OVC"
           ],
-          "predicted": -2.6,
-          "homeWinProbability": 0.406,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -2.5,
+          "homeWinProbability": 0.41,
+          "market": -4.5,
+          "open": -4.5,
+          "edge": 2.0,
           "played": false,
-          "tracked": {},
+          "tracked": {
+            "fade": [
+              "Southeast Missouri State"
+            ]
+          },
           "stake": {
             "side": "away",
             "team": "Southeast Missouri State",
-            "ifWin": 0.071,
-            "ifLose": 0.0334,
-            "swing": 0.0376,
-            "now": 0.0552
+            "ifWin": 0.0694,
+            "ifLose": 0.0345,
+            "swing": 0.0349,
+            "now": 0.0548
           }
         },
         {
@@ -2008,19 +762,21 @@
             "Big East"
           ],
           "predicted": -0.4,
-          "homeWinProbability": 0.484,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.486,
+          "market": 2.5,
+          "open": -1.5,
+          "edge": 1.1,
           "played": false,
-          "tracked": {},
+          "tracked": {
+            "dog": "Marquette"
+          },
           "stake": {
             "side": "away",
             "team": "Marquette",
-            "ifWin": 0.966,
-            "ifLose": 0.9034,
-            "swing": 0.0626,
-            "now": 0.935
+            "ifWin": 0.9642,
+            "ifLose": 0.8988,
+            "swing": 0.0654,
+            "now": 0.9324
           }
         },
         {
@@ -2036,19 +792,23 @@
             "Big West"
           ],
           "predicted": 7.4,
-          "homeWinProbability": 0.749,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.75,
+          "market": 6.5,
+          "open": 5.5,
+          "edge": 1.9,
           "played": false,
-          "tracked": {},
+          "tracked": {
+            "fade": [
+              "UC San Diego"
+            ]
+          },
           "stake": {
             "side": "home",
             "team": "Cal State Fullerton",
-            "ifWin": 0.1049,
-            "ifLose": 0.0429,
-            "swing": 0.062,
-            "now": 0.087
+            "ifWin": 0.1099,
+            "ifLose": 0.0359,
+            "swing": 0.074,
+            "now": 0.0884
           }
         },
         {
@@ -2064,19 +824,21 @@
             "CUSA"
           ],
           "predicted": -0.4,
-          "homeWinProbability": 0.485,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.486,
+          "market": 2.5,
+          "open": -1.5,
+          "edge": 1.1,
           "played": false,
-          "tracked": {},
+          "tracked": {
+            "dog": "Middle Tennessee"
+          },
           "stake": {
             "side": "away",
             "team": "Middle Tennessee",
-            "ifWin": 0.0887,
-            "ifLose": 0.0393,
-            "swing": 0.0494,
-            "now": 0.0646
+            "ifWin": 0.093,
+            "ifLose": 0.0375,
+            "swing": 0.0555,
+            "now": 0.066
           }
         },
         {
@@ -2093,18 +855,20 @@
           ],
           "predicted": -1.2,
           "homeWinProbability": 0.457,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 1.5,
+          "open": 1.5,
+          "edge": -2.7,
           "played": false,
-          "tracked": {},
+          "tracked": {
+            "dog": "Cal Poly"
+          },
           "stake": {
             "side": "away",
             "team": "Cal Poly",
-            "ifWin": 0.0292,
-            "ifLose": 0.0093,
-            "swing": 0.0199,
-            "now": 0.0198
+            "ifWin": 0.0284,
+            "ifLose": 0.011,
+            "swing": 0.0174,
+            "now": 0.0202
           }
         },
         {
@@ -2121,18 +885,18 @@
           ],
           "predicted": 7.6,
           "homeWinProbability": 0.756,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 5.5,
+          "open": 6.5,
+          "edge": 1.1,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Eastern Washington",
-            "ifWin": 0.071,
-            "ifLose": 0.031,
-            "swing": 0.04,
-            "now": 0.0604
+            "ifWin": 0.0578,
+            "ifLose": 0.0238,
+            "swing": 0.034,
+            "now": 0.0486
           }
         },
         {
@@ -2147,20 +911,20 @@
           "conferences": [
             "Big West"
           ],
-          "predicted": -13.0,
-          "homeWinProbability": 0.119,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -12.9,
+          "homeWinProbability": 0.12,
+          "market": -9.5,
+          "open": -9.5,
+          "edge": -3.4,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "away",
             "team": "UC Irvine",
-            "ifWin": 0.3452,
-            "ifLose": 0.2133,
-            "swing": 0.1319,
-            "now": 0.3238
+            "ifWin": 0.3529,
+            "ifLose": 0.2101,
+            "swing": 0.1428,
+            "now": 0.3314
           }
         },
         {
@@ -2175,20 +939,22 @@
           "conferences": [
             "CUSA"
           ],
-          "predicted": 1.0,
-          "homeWinProbability": 0.538,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": 1.1,
+          "homeWinProbability": 0.539,
+          "market": -2.5,
+          "open": -1.5,
+          "edge": 2.6,
           "played": false,
-          "tracked": {},
+          "tracked": {
+            "dog": "Kennesaw State"
+          },
           "stake": {
             "side": "away",
             "team": "Western Kentucky",
-            "ifWin": 0.3195,
-            "ifLose": 0.1747,
-            "swing": 0.1448,
-            "now": 0.2436
+            "ifWin": 0.3108,
+            "ifLose": 0.1922,
+            "swing": 0.1186,
+            "now": 0.2476
           }
         },
         {
@@ -2204,19 +970,19 @@
             "American"
           ],
           "predicted": -2.5,
-          "homeWinProbability": 0.409,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.412,
+          "market": -2.5,
+          "open": -2.5,
+          "edge": 0.0,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "away",
             "team": "Charlotte",
-            "ifWin": 0.0537,
-            "ifLose": 0.0291,
-            "swing": 0.0246,
-            "now": 0.0432
+            "ifWin": 0.0488,
+            "ifLose": 0.0251,
+            "swing": 0.0237,
+            "now": 0.0388
           }
         },
         {
@@ -2232,19 +998,19 @@
             "Big Sky"
           ],
           "predicted": 4.1,
-          "homeWinProbability": 0.645,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "homeWinProbability": 0.647,
+          "market": 5.5,
+          "open": 5.5,
+          "edge": -1.4,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Montana",
-            "ifWin": 0.1212,
-            "ifLose": 0.0571,
-            "swing": 0.0641,
-            "now": 0.0972
+            "ifWin": 0.1272,
+            "ifLose": 0.0563,
+            "swing": 0.0709,
+            "now": 0.101
           }
         },
         {
@@ -2259,20 +1025,20 @@
           "conferences": [
             "Big East"
           ],
-          "predicted": -12.6,
+          "predicted": -12.5,
           "homeWinProbability": 0.127,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": -8.5,
+          "open": -9.5,
+          "edge": -3.0,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Butler",
-            "ifWin": 0.2471,
-            "ifLose": 0.0781,
-            "swing": 0.169,
-            "now": 0.1046
+            "ifWin": 0.2519,
+            "ifLose": 0.0854,
+            "swing": 0.1665,
+            "now": 0.1122
           }
         },
         {
@@ -2288,20 +1054,20 @@
             "Ivy",
             "Pac-12"
           ],
-          "predicted": 25.7,
+          "predicted": 25.8,
           "homeWinProbability": 0.99,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 32.5,
+          "open": 33.5,
+          "edge": -7.7,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "home",
             "team": "Gonzaga",
-            "ifWin": 0.8278,
-            "ifLose": 0.5761,
-            "swing": 0.2517,
-            "now": 0.8232
+            "ifWin": 0.8174,
+            "ifLose": 0.5948,
+            "swing": 0.2226,
+            "now": 0.8122
           }
         },
         {
@@ -2318,18 +1084,50 @@
           ],
           "predicted": 14.4,
           "homeWinProbability": 0.905,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "market": 9.5,
+          "open": 9.5,
+          "edge": 4.9,
           "played": false,
-          "tracked": {},
+          "tracked": {
+            "fade": [
+              "North Texas"
+            ]
+          },
           "stake": {
             "side": "home",
             "team": "Wichita State",
             "ifWin": 0.3303,
-            "ifLose": 0.1795,
-            "swing": 0.1508,
-            "now": 0.31
+            "ifLose": 0.2096,
+            "swing": 0.1207,
+            "now": 0.3148
+          }
+        },
+        {
+          "id": 373313,
+          "date": "2026-12-31",
+          "dateLabel": "Thu, Dec 31",
+          "time": "8:00\u202fPM ET",
+          "sort": "2000",
+          "home": "Idaho",
+          "away": "Utah Tech",
+          "neutral": false,
+          "conferences": [
+            "Big Sky"
+          ],
+          "predicted": 5.3,
+          "homeWinProbability": 0.685,
+          "market": 6.5,
+          "open": 6.5,
+          "edge": -1.2,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "home",
+            "team": "Idaho",
+            "ifWin": 0.126,
+            "ifLose": 0.0761,
+            "swing": 0.0499,
+            "now": 0.1088
           }
         },
         {
@@ -2344,20 +1142,20 @@
           "conferences": [
             "OVC"
           ],
-          "predicted": -8.5,
-          "homeWinProbability": 0.219,
-          "market": null,
-          "open": null,
-          "edge": null,
+          "predicted": -8.4,
+          "homeWinProbability": 0.223,
+          "market": -8.5,
+          "open": -8.5,
+          "edge": 0.1,
           "played": false,
           "tracked": {},
           "stake": {
             "side": "away",
             "team": "Tennessee State",
-            "ifWin": 0.4077,
-            "ifLose": 0.2511,
-            "swing": 0.1566,
-            "now": 0.3658
+            "ifWin": 0.3903,
+            "ifLose": 0.2483,
+            "swing": 0.142,
+            "now": 0.353
           }
         },
         {
@@ -2374,6 +1172,40 @@
           ],
           "predicted": -13.3,
           "homeWinProbability": 0.113,
+          "market": -9.5,
+          "open": -7.5,
+          "edge": -5.8,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "away",
+            "team": "UC Santa Barbara",
+            "ifWin": 0.4165,
+            "ifLose": 0.2748,
+            "swing": 0.1417,
+            "now": 0.395
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "label": "Fri, Jan 1",
+      "games": [
+        {
+          "id": 376292,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "2:00\u202fPM ET",
+          "sort": "1400",
+          "home": "Manhattan",
+          "away": "Merrimack",
+          "neutral": false,
+          "conferences": [
+            "Metro"
+          ],
+          "predicted": -4.7,
+          "homeWinProbability": 0.336,
           "market": null,
           "open": null,
           "edge": null,
@@ -2381,27 +1213,27 @@
           "tracked": {},
           "stake": {
             "side": "away",
-            "team": "UC Santa Barbara",
-            "ifWin": 0.4253,
-            "ifLose": 0.261,
-            "swing": 0.1643,
-            "now": 0.4014
+            "team": "Merrimack",
+            "ifWin": 0.217,
+            "ifLose": 0.1298,
+            "swing": 0.0872,
+            "now": 0.1868
           }
         },
         {
-          "id": 373313,
-          "date": "2026-12-31",
-          "dateLabel": "Thu, Dec 31",
-          "time": "9:00\u202fPM ET",
-          "sort": "2100",
-          "home": "Idaho",
-          "away": "Utah Tech",
+          "id": 376293,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "2:00\u202fPM ET",
+          "sort": "1400",
+          "home": "Winthrop",
+          "away": "Gardner-Webb",
           "neutral": false,
           "conferences": [
-            "Big Sky"
+            "Big South"
           ],
-          "predicted": 5.2,
-          "homeWinProbability": 0.683,
+          "predicted": 12.0,
+          "homeWinProbability": 0.862,
           "market": null,
           "open": null,
           "edge": null,
@@ -2409,36 +1241,315 @@
           "tracked": {},
           "stake": {
             "side": "home",
-            "team": "Idaho",
-            "ifWin": 0.1323,
-            "ifLose": 0.0562,
-            "swing": 0.0761,
-            "now": 0.1068
+            "team": "Winthrop",
+            "ifWin": 0.0223,
+            "ifLose": 0.0043,
+            "swing": 0.018,
+            "now": 0.019
+          }
+        },
+        {
+          "id": 376294,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "2:00\u202fPM ET",
+          "sort": "1400",
+          "home": "Marist",
+          "away": "Canisius",
+          "neutral": false,
+          "conferences": [
+            "Metro"
+          ],
+          "predicted": 15.5,
+          "homeWinProbability": 0.92,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "home",
+            "team": "Marist",
+            "ifWin": 0.0618,
+            "ifLose": 0.0294,
+            "swing": 0.0324,
+            "now": 0.0578
+          }
+        },
+        {
+          "id": 376285,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "2:00\u202fPM ET",
+          "sort": "1400",
+          "home": "South Carolina Upstate",
+          "away": "UNC Asheville",
+          "neutral": false,
+          "conferences": [
+            "Big South"
+          ],
+          "predicted": -3.6,
+          "homeWinProbability": 0.373,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "away",
+            "team": "UNC Asheville",
+            "ifWin": 0.0108,
+            "ifLose": 0.0072,
+            "swing": 0.0036,
+            "now": 0.0094
+          }
+        },
+        {
+          "id": 376290,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "2:00\u202fPM ET",
+          "sort": "1400",
+          "home": "Quinnipiac",
+          "away": "Saint Peter's",
+          "neutral": false,
+          "conferences": [
+            "Metro"
+          ],
+          "predicted": 5.1,
+          "homeWinProbability": 0.678,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "home",
+            "team": "Quinnipiac",
+            "ifWin": 0.0579,
+            "ifLose": 0.0221,
+            "swing": 0.0358,
+            "now": 0.0456
+          }
+        },
+        {
+          "id": 376291,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "2:00\u202fPM ET",
+          "sort": "1400",
+          "home": "Sacred Heart",
+          "away": "Niagara",
+          "neutral": false,
+          "conferences": [
+            "Metro"
+          ],
+          "predicted": 6.2,
+          "homeWinProbability": 0.714,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "home",
+            "team": "Sacred Heart",
+            "ifWin": 0.0294,
+            "ifLose": 0.0043,
+            "swing": 0.0251,
+            "now": 0.0212
+          }
+        },
+        {
+          "id": 376295,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "3:00\u202fPM ET",
+          "sort": "1500",
+          "home": "Siena",
+          "away": "Iona",
+          "neutral": false,
+          "conferences": [
+            "Metro"
+          ],
+          "predicted": 9.6,
+          "homeWinProbability": 0.808,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "home",
+            "team": "Siena",
+            "ifWin": 0.4295,
+            "ifLose": 0.3047,
+            "swing": 0.1248,
+            "now": 0.4016
+          }
+        },
+        {
+          "id": 376289,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "Murray State",
+          "away": "Drake",
+          "neutral": false,
+          "conferences": [
+            "MVC"
+          ],
+          "predicted": 17.6,
+          "homeWinProbability": 0.945,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "home",
+            "team": "Murray State",
+            "ifWin": 0.6207,
+            "ifLose": 0.4931,
+            "swing": 0.1276,
+            "now": 0.6096
+          }
+        },
+        {
+          "id": 376286,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "4:00\u202fPM ET",
+          "sort": "1600",
+          "home": "Radford",
+          "away": "Presbyterian",
+          "neutral": false,
+          "conferences": [
+            "Big South"
+          ],
+          "predicted": 1.3,
+          "homeWinProbability": 0.546,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "away",
+            "team": "Presbyterian",
+            "ifWin": 0.0676,
+            "ifLose": 0.0406,
+            "swing": 0.027,
+            "now": 0.0528
+          }
+        },
+        {
+          "id": 376288,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "5:00\u202fPM ET",
+          "sort": "1700",
+          "home": "Belmont",
+          "away": "UIC",
+          "neutral": false,
+          "conferences": [
+            "MVC"
+          ],
+          "predicted": 2.6,
+          "homeWinProbability": 0.592,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "away",
+            "team": "UIC",
+            "ifWin": 0.0671,
+            "ifLose": 0.033,
+            "swing": 0.0341,
+            "now": 0.0472
+          }
+        },
+        {
+          "id": 376287,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "5:00\u202fPM ET",
+          "sort": "1700",
+          "home": "Longwood",
+          "away": "Charleston Southern",
+          "neutral": false,
+          "conferences": [
+            "Big South"
+          ],
+          "predicted": 5.1,
+          "homeWinProbability": 0.679,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "home",
+            "team": "Longwood",
+            "ifWin": 0.0393,
+            "ifLose": 0.0184,
+            "swing": 0.0209,
+            "now": 0.032
+          }
+        },
+        {
+          "id": 376296,
+          "date": "2027-01-01",
+          "dateLabel": "Fri, Jan 1",
+          "time": "7:00\u202fPM ET",
+          "sort": "1900",
+          "home": "Rider",
+          "away": "Fairfield",
+          "neutral": false,
+          "conferences": [
+            "Metro"
+          ],
+          "predicted": -10.2,
+          "homeWinProbability": 0.176,
+          "market": null,
+          "open": null,
+          "edge": null,
+          "played": false,
+          "tracked": {},
+          "stake": {
+            "side": "away",
+            "team": "Fairfield",
+            "ifWin": 0.1214,
+            "ifLose": 0.0532,
+            "swing": 0.0682,
+            "now": 0.107
           }
         }
       ]
     }
   ],
   "watch": [
-    376251,
-    376257,
-    376249,
-    376252,
-    376259,
-    376244,
-    376253,
-    376260,
-    378310,
-    376250,
-    376246,
-    376264,
-    378308,
-    376243
+    376268,
+    376271,
+    373327,
+    376283,
+    373332,
+    376282,
+    373317,
+    376278,
+    373311,
+    378324,
+    373324,
+    376274,
+    373321
   ],
   "watchKind": "stakes",
   "results": [],
   "fcs": [],
-  "games": 43,
+  "games": 41,
   "fades": {
     "Florida A&M": {
       "covers": 2,
@@ -2470,12 +1581,6 @@
       "coverRate": 0.214,
       "againstSpread": -8.3
     },
-    "Ohio State": {
-      "covers": 3,
-      "misses": 11,
-      "coverRate": 0.214,
-      "againstSpread": -2.7
-    },
     "Arkansas-Pine Bluff": {
       "covers": 3,
       "misses": 9,
@@ -2494,12 +1599,6 @@
       "coverRate": 0.25,
       "againstSpread": -6.2
     },
-    "Navy": {
-      "covers": 3,
-      "misses": 9,
-      "coverRate": 0.25,
-      "againstSpread": -5.8
-    },
     "Yale": {
       "covers": 3,
       "misses": 9,
@@ -2512,17 +1611,17 @@
       "coverRate": 0.25,
       "againstSpread": -2.5
     },
+    "Ohio State": {
+      "covers": 4,
+      "misses": 11,
+      "coverRate": 0.267,
+      "againstSpread": -2.0
+    },
     "Hampton": {
       "covers": 3,
       "misses": 8,
       "coverRate": 0.273,
       "againstSpread": -5.8
-    },
-    "East Carolina": {
-      "covers": 3,
-      "misses": 8,
-      "coverRate": 0.273,
-      "againstSpread": -4.6
     },
     "Saint Peter's": {
       "covers": 3,
@@ -2535,6 +1634,12 @@
       "misses": 8,
       "coverRate": 0.273,
       "againstSpread": -4.2
+    },
+    "Detroit Mercy": {
+      "covers": 3,
+      "misses": 8,
+      "coverRate": 0.273,
+      "againstSpread": -3.8
     },
     "Oklahoma": {
       "covers": 4,
@@ -2554,7 +1659,7 @@
       "coverRate": 0.286,
       "againstSpread": -5.7
     },
-    "Providence": {
+    "UAB": {
       "covers": 4,
       "misses": 10,
       "coverRate": 0.286,
@@ -2565,18 +1670,6 @@
       "misses": 10,
       "coverRate": 0.286,
       "againstSpread": -4.6
-    },
-    "Georgia Tech": {
-      "covers": 4,
-      "misses": 10,
-      "coverRate": 0.286,
-      "againstSpread": -3.0
-    },
-    "Detroit Mercy": {
-      "covers": 3,
-      "misses": 7,
-      "coverRate": 0.3,
-      "againstSpread": -3.9
     },
     "Ball State": {
       "covers": 3,
@@ -2596,29 +1689,23 @@
       "coverRate": 0.3,
       "againstSpread": -0.9
     },
-    "Robert Morris": {
+    "Duquesne": {
       "covers": 4,
       "misses": 9,
       "coverRate": 0.308,
-      "againstSpread": -7.2
+      "againstSpread": -5.4
     },
-    "UAB": {
+    "Navy": {
       "covers": 4,
       "misses": 9,
       "coverRate": 0.308,
-      "againstSpread": -4.5
+      "againstSpread": -5.0
     },
-    "Michigan": {
+    "Little Rock": {
       "covers": 4,
       "misses": 9,
       "coverRate": 0.308,
-      "againstSpread": -4.0
-    },
-    "Georgetown": {
-      "covers": 4,
-      "misses": 9,
-      "coverRate": 0.308,
-      "againstSpread": -2.7
+      "againstSpread": -3.8
     },
     "Rider": {
       "covers": 4,
@@ -2632,6 +1719,12 @@
       "coverRate": 0.308,
       "againstSpread": -2.0
     },
+    "Oregon": {
+      "covers": 4,
+      "misses": 9,
+      "coverRate": 0.308,
+      "againstSpread": -0.9
+    },
     "Bradley": {
       "covers": 4,
       "misses": 8,
@@ -2643,6 +1736,12 @@
       "misses": 10,
       "coverRate": 0.333,
       "againstSpread": -4.6
+    },
+    "East Carolina": {
+      "covers": 4,
+      "misses": 8,
+      "coverRate": 0.333,
+      "againstSpread": -4.1
     },
     "Nicholls": {
       "covers": 4,
@@ -2662,23 +1761,29 @@
       "coverRate": 0.333,
       "againstSpread": -3.9
     },
-    "Duquesne": {
-      "covers": 4,
-      "misses": 8,
-      "coverRate": 0.333,
-      "againstSpread": -3.8
-    },
     "New Orleans": {
       "covers": 4,
       "misses": 8,
       "coverRate": 0.333,
       "againstSpread": -3.8
     },
-    "Little Rock": {
+    "Providence": {
+      "covers": 5,
+      "misses": 10,
+      "coverRate": 0.333,
+      "againstSpread": -2.8
+    },
+    "Georgia Tech": {
+      "covers": 5,
+      "misses": 10,
+      "coverRate": 0.333,
+      "againstSpread": -2.8
+    },
+    "New Haven": {
       "covers": 4,
       "misses": 8,
       "coverRate": 0.333,
-      "againstSpread": -3.7
+      "againstSpread": -2.5
     },
     "Marist": {
       "covers": 4,
@@ -2699,12 +1804,6 @@
       "againstSpread": -0.9
     },
     "North Carolina Central": {
-      "covers": 4,
-      "misses": 8,
-      "coverRate": 0.333,
-      "againstSpread": -0.2
-    },
-    "Oregon": {
       "covers": 4,
       "misses": 8,
       "coverRate": 0.333,
