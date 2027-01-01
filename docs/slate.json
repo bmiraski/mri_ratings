@@ -1133,9 +1133,9 @@
           "home": "Nebraska",
           "away": "Florida",
           "neutral": true,
-          "predicted": -1.6,
-          "homeWinProbability": 0.463,
-          "played": false,
+          "predicted": -1.9,
+          "homeWinProbability": 0.455,
+          "played": true,
           "event": {
             "kind": "bowl",
             "name": "ReliaQuest Bowl",
@@ -1146,8 +1146,13 @@
           "market": -1.5,
           "open": -2.5,
           "total": 48.5,
-          "edge": 0.9,
-          "flagged": false
+          "result": {
+            "homeScore": 22,
+            "awayScore": 18,
+            "modelCorrect": false,
+            "modelError": 5.9,
+            "marketError": 5.5
+          }
         },
         {
           "id": 401874396,
@@ -1159,9 +1164,9 @@
           "home": "UCLA",
           "away": "SMU",
           "neutral": true,
-          "predicted": 6.6,
-          "homeWinProbability": 0.655,
-          "played": false,
+          "predicted": 6.1,
+          "homeWinProbability": 0.645,
+          "played": true,
           "event": {
             "kind": "bowl",
             "name": "Old El Paso Sun Bowl",
@@ -1172,8 +1177,13 @@
           "market": 10.5,
           "open": 4.5,
           "total": 48.5,
-          "edge": 2.1,
-          "flagged": false
+          "result": {
+            "homeScore": 30,
+            "awayScore": 0,
+            "modelCorrect": true,
+            "modelError": 23.9,
+            "marketError": 19.5
+          }
         },
         {
           "id": 401874430,
@@ -1185,9 +1195,9 @@
           "home": "Ole Miss",
           "away": "USC",
           "neutral": true,
-          "predicted": 1.1,
-          "homeWinProbability": 0.527,
-          "played": false,
+          "predicted": 1.4,
+          "homeWinProbability": 0.534,
+          "played": true,
           "event": {
             "kind": "bowl",
             "name": "Las Vegas Bowl Presented by AWM",
@@ -1195,11 +1205,16 @@
             "label": "Las Vegas Bowl Presented by AWM",
             "detail": "Las Vegas Bowl Presented by AWM"
           },
-          "market": 6.0,
+          "market": 7.5,
           "open": -1.5,
-          "total": 69.5,
-          "edge": 2.6,
-          "flagged": false
+          "total": 71.5,
+          "result": {
+            "homeScore": 35,
+            "awayScore": 24,
+            "modelCorrect": true,
+            "modelError": 9.6,
+            "marketError": 3.5
+          }
         },
         {
           "id": 401874431,
@@ -1211,9 +1226,9 @@
           "home": "Missouri",
           "away": "Baylor",
           "neutral": true,
-          "predicted": 3.9,
-          "homeWinProbability": 0.594,
-          "played": false,
+          "predicted": 4.4,
+          "homeWinProbability": 0.604,
+          "played": true,
           "event": {
             "kind": "bowl",
             "name": "Kinder's Texas Bowl",
@@ -1221,11 +1236,16 @@
             "label": "Kinder's Texas Bowl",
             "detail": "Kinder's Texas Bowl"
           },
-          "market": 2.5,
+          "market": 3.0,
           "open": 6.5,
-          "total": 44.5,
-          "edge": -2.6,
-          "flagged": false
+          "total": 45.5,
+          "result": {
+            "homeScore": 31,
+            "awayScore": 28,
+            "modelCorrect": true,
+            "modelError": 1.4,
+            "marketError": 0.0
+          }
         }
       ]
     },
@@ -1243,8 +1263,8 @@
           "home": "Notre Dame",
           "away": "Iowa",
           "neutral": true,
-          "predicted": 10.9,
-          "homeWinProbability": 0.745,
+          "predicted": 10.7,
+          "homeWinProbability": 0.742,
           "played": false,
           "event": {
             "kind": "cfp",
@@ -1259,16 +1279,16 @@
           },
           "market": 10.5,
           "open": 10.0,
-          "total": 43.5,
-          "edge": 0.9,
+          "total": 44.5,
+          "edge": 0.7,
           "flagged": false,
           "stake": {
             "side": "home",
-            "ifWin": 0.2913,
+            "ifWin": 0.2871,
             "ifLose": 0.0,
-            "swing": 0.2913,
+            "swing": 0.2871,
             "team": "Notre Dame",
-            "now": 0.2178
+            "now": 0.2137
           }
         },
         {
@@ -1281,8 +1301,8 @@
           "home": "Georgia",
           "away": "BYU",
           "neutral": true,
-          "predicted": 17.9,
-          "homeWinProbability": 0.861,
+          "predicted": 18.0,
+          "homeWinProbability": 0.862,
           "played": false,
           "event": {
             "kind": "cfp",
@@ -1298,15 +1318,15 @@
           "market": 17.5,
           "open": 17.5,
           "total": 49.5,
-          "edge": 0.4,
+          "edge": 0.5,
           "flagged": false,
           "stake": {
             "side": "home",
-            "ifWin": 0.522,
+            "ifWin": 0.5239,
             "ifLose": 0.0,
-            "swing": 0.522,
+            "swing": 0.5239,
             "team": "Georgia",
-            "now": 0.4496
+            "now": 0.4516
           }
         },
         {
@@ -1319,8 +1339,8 @@
           "home": "Wake Forest",
           "away": "Texas",
           "neutral": true,
-          "predicted": -9.4,
-          "homeWinProbability": 0.284,
+          "predicted": -9.6,
+          "homeWinProbability": 0.28,
           "played": false,
           "event": {
             "kind": "cfp",
@@ -1335,16 +1355,16 @@
           },
           "market": -3.5,
           "open": -3.5,
-          "total": 43.5,
-          "edge": -5.9,
+          "total": 45.5,
+          "edge": -6.1,
           "flagged": true,
           "stake": {
             "side": "away",
-            "ifWin": 0.2082,
+            "ifWin": 0.2099,
             "ifLose": 0.0,
-            "swing": 0.2082,
+            "swing": 0.2099,
             "team": "Texas",
-            "now": 0.1483
+            "now": 0.1504
           }
         }
       ]
@@ -1373,9 +1393,9 @@
             "label": "Ethos Citrus Bowl",
             "detail": "Ethos Citrus Bowl"
           },
-          "market": -2.5,
+          "market": -1.5,
           "open": -5.5,
-          "total": 38.5,
+          "total": 37.5,
           "edge": 0.4,
           "flagged": false
         },
@@ -1399,9 +1419,9 @@
             "label": "SERVPRO First Responder Bowl",
             "detail": "SERVPRO First Responder Bowl"
           },
-          "market": -10.5,
+          "market": -11.5,
           "open": 2.5,
-          "total": 55.5,
+          "total": 54.5,
           "edge": -4.9,
           "flagged": true
         },
@@ -1441,8 +1461,8 @@
           "home": "LSU",
           "away": "Iowa State",
           "neutral": true,
-          "predicted": 18.4,
-          "homeWinProbability": 0.868,
+          "predicted": 18.5,
+          "homeWinProbability": 0.869,
           "played": false,
           "event": {
             "kind": "bowl",
@@ -1454,7 +1474,7 @@
           "market": 7.0,
           "open": 6.5,
           "total": 52.5,
-          "edge": 11.9,
+          "edge": 12.0,
           "flagged": true
         }
       ]

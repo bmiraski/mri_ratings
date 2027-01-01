@@ -5419,7 +5419,12 @@
    "side": "home",
    "team": "Wichita State",
    "faded": "North Texas",
-   "fadedRecord": "3-9"
+   "fadedRecord": "3-9",
+   "actual": 2.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 9.5,
+   "clv": 0.0
   },
   {
    "game_id": 376281,
@@ -5431,7 +5436,12 @@
    "loggedAt": "2026-12-31T16:11:05Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Eastern Kentucky"
+   "team": "Eastern Kentucky",
+   "actual": -1.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 1.5,
+   "clv": 0.0
   },
   {
    "game_id": 376276,
@@ -5443,7 +5453,12 @@
    "loggedAt": "2026-12-31T16:11:05Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Cal Poly"
+   "team": "Cal Poly",
+   "actual": -3.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 1.5,
+   "clv": 0.0
   },
   {
    "game_id": 373324,
@@ -5455,7 +5470,12 @@
    "loggedAt": "2026-12-31T16:11:05Z",
    "strategy": "dog",
    "side": "home",
-   "team": "Kennesaw State"
+   "team": "Kennesaw State",
+   "actual": -4.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -1.5,
+   "clv": 1.0
   },
   {
    "game_id": 373322,
@@ -5469,7 +5489,12 @@
    "side": "home",
    "team": "Eastern Illinois",
    "faded": "Southeast Missouri State",
-   "fadedRecord": "3-8"
+   "fadedRecord": "3-8",
+   "actual": -24.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": -4.5,
+   "clv": 0.0
   },
   {
    "game_id": 376275,
@@ -5483,7 +5508,12 @@
    "side": "home",
    "team": "Cal State Fullerton",
    "faded": "UC San Diego",
-   "fadedRecord": "2-8"
+   "fadedRecord": "2-8",
+   "actual": -9.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 6.5,
+   "clv": 0.0
   },
   {
    "game_id": 376272,
@@ -5495,7 +5525,12 @@
    "loggedAt": "2026-12-31T16:11:05Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Marquette"
+   "team": "Marquette",
+   "actual": 10.0,
+   "result": "loss",
+   "units": -1.0,
+   "close": 1.5,
+   "clv": 1.0
   },
   {
    "game_id": 373325,
@@ -5507,7 +5542,80 @@
    "loggedAt": "2026-12-31T16:11:05Z",
    "strategy": "dog",
    "side": "away",
-   "team": "Middle Tennessee"
+   "team": "Middle Tennessee",
+   "actual": 1.0,
+   "result": "win",
+   "units": 0.909,
+   "close": 1.5,
+   "clv": 1.0
+  },
+  {
+   "game_id": 376293,
+   "day": "2027-01-01",
+   "home": "Winthrop",
+   "away": "Gardner-Webb",
+   "predicted": 11.8,
+   "taken": 5.5,
+   "loggedAt": "2027-01-01T16:31:09Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Gardner-Webb",
+   "faded": "Winthrop",
+   "fadedRecord": "4-8"
+  },
+  {
+   "game_id": 376288,
+   "day": "2027-01-01",
+   "home": "Belmont",
+   "away": "UIC",
+   "predicted": 2.1,
+   "taken": -1.5,
+   "loggedAt": "2027-01-01T16:31:09Z",
+   "strategy": "dog",
+   "side": "home",
+   "team": "Belmont"
+  },
+  {
+   "game_id": 376294,
+   "day": "2027-01-01",
+   "home": "Marist",
+   "away": "Canisius",
+   "predicted": 15.4,
+   "taken": 13.5,
+   "loggedAt": "2027-01-01T16:31:09Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Canisius",
+   "faded": "Marist",
+   "fadedRecord": "4-8"
+  },
+  {
+   "game_id": 376296,
+   "day": "2027-01-01",
+   "home": "Rider",
+   "away": "Fairfield",
+   "predicted": -10.3,
+   "taken": -8.5,
+   "loggedAt": "2027-01-01T16:31:09Z",
+   "strategy": "fade",
+   "side": "away",
+   "team": "Fairfield",
+   "faded": "Rider",
+   "fadedRecord": "4-9"
+  },
+  {
+   "game_id": 376290,
+   "day": "2027-01-01",
+   "home": "Quinnipiac",
+   "away": "Saint Peter's",
+   "predicted": 5.0,
+   "taken": 3.5,
+   "loggedAt": "2027-01-01T16:31:09Z",
+   "strategy": "fade",
+   "side": "home",
+   "team": "Quinnipiac",
+   "faded": "Saint Peter's",
+   "fadedRecord": "3-8"
   }
  ]
 }
