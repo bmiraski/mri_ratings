@@ -3,8 +3,8 @@
  "season": 2027,
  "week": null,
  "date": "2027-01-01",
- "updated": "2027-01-02T00:01:34Z",
- "updatedLabel": "7:01 PM ET",
+ "updated": "2027-01-02T00:06:40Z",
+ "updatedLabel": "7:06 PM ET",
  "games": {
   "376285": {
    "status": "completed",
@@ -106,10 +106,10 @@
    "upset": null
   },
   "376288": {
-   "status": "in_progress",
-   "label": "2nd 0:00",
-   "period": 2,
-   "clock": "0:00",
+   "status": "completed",
+   "label": "Final",
+   "period": null,
+   "clock": null,
    "home": 78,
    "away": 66,
    "possession": null,
@@ -118,13 +118,24 @@
   },
   "376287": {
    "status": "in_progress",
-   "label": "2nd 1:48",
+   "label": "2nd 0:34",
    "period": 2,
-   "clock": "1:48",
+   "clock": "0:34",
    "home": 70,
    "away": 71,
    "possession": null,
-   "homeWinProbability": 0.37,
+   "homeWinProbability": 0.239,
+   "upset": null
+  },
+  "376296": {
+   "status": "in_progress",
+   "label": "1st 18:41",
+   "period": 1,
+   "clock": "18:41",
+   "home": 0,
+   "away": 3,
+   "possession": null,
+   "homeWinProbability": 0.115,
    "upset": null
   }
  }
